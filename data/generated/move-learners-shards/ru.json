@@ -1,0 +1,88 @@
+{
+  "ruination": {
+    "moveId": "ruination",
+    "moveName": "大灾难",
+    "type": "dark",
+    "category": "special",
+    "basePower": 0,
+    "accuracy": 90,
+    "alwaysHits": false,
+    "shortDescription": "引发毁灭性的灾厄，使对手的ＨＰ减半。",
+    "description": "Deals damage to the target equal to half of its current HP, rounded down, but not less than 1 HP.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "对目标造成目标当前ＨＰ1⁄2（向下取整）的伤害。该招式无法对没有效果的属性的宝可梦造成伤害，但忽略其他属性相克和属性一致加成。\n目标当前ＨＰ过低时，至少造成1伤害。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "wochien",
+        "name": "古简蜗",
+        "dexNumber": 1001,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "chienpao",
+        "name": "古剑豹",
+        "dexNumber": 1002,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "tinglu",
+        "name": "古鼎鹿",
+        "dexNumber": 1003,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "chiyu",
+        "name": "古玉鱼",
+        "dexNumber": 1004,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

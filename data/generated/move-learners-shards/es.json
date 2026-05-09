@@ -1,0 +1,45 @@
+{
+  "esperwing": {
+    "moveId": "esperwing",
+    "moveName": "气场之翼",
+    "type": "psychic",
+    "category": "special",
+    "basePower": 80,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "用经过气场强化的翅膀撕裂对手。容易击中要害。会提高自己的速度。",
+    "description": "Has a 100% chance to raise the user's Speed by 1 stage and a higher chance for a critical hit.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。击中要害率比大部分招式高1级。\n令使用者的速度提升1级。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "braviary",
+        "name": "勇士雄鹰",
+        "dexNumber": 628,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "flying"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": false,
+        "forms": [
+          {
+            "name": "Hisui",
+            "slug": "braviary-hisui"
+          }
+        ]
+      }
+    ]
+  }
+}

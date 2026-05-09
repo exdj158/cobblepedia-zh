@@ -1,0 +1,4816 @@
+{
+  "slug": "raichu",
+  "name": "雷丘",
+  "dexNumber": 26,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "electric"
+  ],
+  "abilities": [
+    {
+      "id": "static",
+      "hidden": false,
+      "label": "Static",
+      "slot": "first"
+    },
+    {
+      "id": "lightningrod",
+      "hidden": true,
+      "label": "Lightningrod",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "field",
+    "fairy"
+  ],
+  "labels": [
+    "gen1",
+    "kantonian_form"
+  ],
+  "aspects": [],
+  "aliases": [
+    "alola",
+    "raichu",
+    "阿罗拉的样子",
+    "雷丘",
+    "雷丘 alola",
+    "雷丘 阿罗拉的样子"
+  ],
+  "maleRatio": 0.5,
+  "height": 8,
+  "weight": 300,
+  "catchRate": 75,
+  "baseExperienceYield": 243,
+  "baseFriendship": 50,
+  "eggCycles": 10,
+  "baseStats": {
+    "hp": 60,
+    "attack": 90,
+    "defence": 55,
+    "special_attack": 90,
+    "special_defence": 80,
+    "speed": 110
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 3
+  },
+  "preEvolution": {
+    "raw": "pikachu",
+    "slug": "pikachu",
+    "aspectTokens": []
+  },
+  "evolutions": [],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "pikachu",
+        "slug": "pikachu",
+        "name": "皮卡丘",
+        "dexNumber": 25,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "pikachu-alolabias",
+        "slug": "pikachu",
+        "name": "皮卡丘",
+        "dexNumber": 25,
+        "formSlug": "pikachu-alolabias",
+        "formName": "阿罗拉趋异的样子"
+      },
+      {
+        "nodeId": "raichu",
+        "slug": "raichu",
+        "name": "雷丘",
+        "dexNumber": 26,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "raichu-alola",
+        "slug": "raichu",
+        "name": "雷丘",
+        "dexNumber": 26,
+        "formSlug": "raichu-alola",
+        "formName": "阿罗拉的样子"
+      },
+      {
+        "nodeId": "pichu",
+        "slug": "pichu",
+        "name": "皮丘",
+        "dexNumber": 172,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "pichu-alolabias",
+        "slug": "pichu",
+        "name": "皮丘",
+        "dexNumber": 172,
+        "formSlug": "pichu-alolabias",
+        "formName": "阿罗拉趋异的样子"
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "pichu",
+        "toNodeId": "pikachu",
+        "fromSlug": "pichu",
+        "toSlug": "pikachu",
+        "method": "level_up",
+        "requirementText": [
+          "亲密度 160+"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "pichu-alolabias",
+        "toNodeId": "pikachu",
+        "fromSlug": "pichu",
+        "toSlug": "pikachu",
+        "method": "level_up",
+        "requirementText": [
+          "亲密度 160+"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "pikachu",
+        "toNodeId": "raichu",
+        "fromSlug": "pikachu",
+        "toSlug": "raichu",
+        "method": "item_interact",
+        "requirementText": [
+          "使用雷之石",
+          "非群系：Evolution Regional Pikachu Alolabiome"
+        ],
+        "requirementItemIds": [
+          "thunder_stone",
+          null
+        ]
+      },
+      {
+        "fromNodeId": "pikachu-alolabias",
+        "toNodeId": "raichu-alola",
+        "fromSlug": "pikachu",
+        "toSlug": "raichu",
+        "method": "item_interact",
+        "requirementText": [
+          "使用雷之石",
+          "非群系：Evolution Regional Pikachu Kantobiome"
+        ],
+        "requirementItemIds": [
+          "thunder_stone",
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "pikachu-alolabias",
+      "pichu",
+      "pichu-alolabias"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "special:heartstamp",
+      "moveId": "heartstamp",
+      "moveName": "爱心印章",
+      "type": "psychic",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:megapunch",
+      "moveId": "megapunch",
+      "moveName": "百万吨重拳",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:megakick",
+      "moveId": "megakick",
+      "moveName": "百万吨重踢",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:return",
+      "moveId": "return",
+      "moveName": "报恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:dynamicpunch",
+      "moveId": "dynamicpunch",
+      "moveName": "爆裂拳",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:defensecurl",
+      "moveId": "defensecurl",
+      "moveName": "变圆",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:nuzzle",
+      "moveId": "nuzzle",
+      "moveName": "蹭蹭脸颊",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:sing",
+      "moveId": "sing",
+      "moveName": "唱歌",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:uproar",
+      "moveId": "uproar",
+      "moveName": "吵闹",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:charge",
+      "moveId": "charge",
+      "moveName": "充电",
+      "type": "electric",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:charge",
+      "moveId": "charge",
+      "moveName": "充电",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:chargebeam",
+      "moveId": "chargebeam",
+      "moveName": "充电光束",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:surf",
+      "moveId": "surf",
+      "moveName": "冲浪",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:bestow",
+      "moveId": "bestow",
+      "moveName": "传递礼物",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:grassknot",
+      "moveId": "grassknot",
+      "moveName": "打草结",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:thunder",
+      "moveId": "thunder",
+      "moveName": "打雷",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunder",
+      "moveId": "thunder",
+      "moveName": "打雷",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:seismictoss",
+      "moveId": "seismictoss",
+      "moveName": "地球上投",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:submission",
+      "moveId": "submission",
+      "moveName": "地狱翻滚",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:thunderwave",
+      "moveId": "thunderwave",
+      "moveName": "电磁波",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderwave",
+      "moveId": "thunderwave",
+      "moveName": "电磁波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:zapcannon",
+      "moveId": "zapcannon",
+      "moveName": "电磁炮",
+      "type": "electric",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:magnetrise",
+      "moveId": "magnetrise",
+      "moveName": "电磁飘浮",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:magnetrise",
+      "moveId": "magnetrise",
+      "moveName": "电磁飘浮",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:spark",
+      "moveId": "spark",
+      "moveName": "电光",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:quickattack",
+      "moveId": "quickattack",
+      "moveName": "电光一闪",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:thundershock",
+      "moveId": "thundershock",
+      "moveName": "电击",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:shockwave",
+      "moveId": "shockwave",
+      "moveName": "电击波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:shockwave",
+      "moveId": "shockwave",
+      "moveName": "电击波",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:risingvoltage",
+      "moveId": "risingvoltage",
+      "moveName": "电力上升",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:risingvoltage",
+      "moveId": "risingvoltage",
+      "moveName": "电力上升",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electricterrain",
+      "moveId": "electricterrain",
+      "moveName": "电气场地",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:electroball",
+      "moveId": "electroball",
+      "moveName": "电球",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroball",
+      "moveId": "electroball",
+      "moveName": "电球",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doublekick",
+      "moveId": "doublekick",
+      "moveName": "二连踢",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:reflect",
+      "moveId": "reflect",
+      "moveName": "反射壁",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:discharge",
+      "moveId": "discharge",
+      "moveName": "放电",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:fly",
+      "moveId": "fly",
+      "moveName": "飞翔",
+      "type": "flying",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:rage",
+      "moveId": "rage",
+      "moveName": "愤怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:wildcharge",
+      "moveId": "wildcharge",
+      "moveName": "疯狂伏特",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:wildcharge",
+      "moveId": "wildcharge",
+      "moveName": "疯狂伏特",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:volttackle",
+      "moveId": "volttackle",
+      "moveName": "伏特攻击",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:volttackle",
+      "moveId": "volttackle",
+      "moveName": "伏特攻击",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:voltswitch",
+      "moveId": "voltswitch",
+      "moveName": "伏特替换",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:agility",
+      "moveId": "agility",
+      "moveName": "高速移动",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:agility",
+      "moveId": "agility",
+      "moveName": "高速移动",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:strength",
+      "moveId": "strength",
+      "moveName": "怪力",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:eerieimpulse",
+      "moveId": "eerieimpulse",
+      "moveName": "怪异电波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:nastyplot",
+      "moveId": "nastyplot",
+      "moveName": "诡计",
+      "type": "dark",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:nastyplot",
+      "moveId": "nastyplot",
+      "moveName": "诡计",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:yawn",
+      "moveId": "yawn",
+      "moveName": "哈欠",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:playnice",
+      "moveId": "playnice",
+      "moveName": "和睦相处",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:happyhour",
+      "moveId": "happyhour",
+      "moveName": "欢乐时光",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:refresh",
+      "moveId": "refresh",
+      "moveName": "焕然一新",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:echoedvoice",
+      "moveId": "echoedvoice",
+      "moveName": "回声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:skullbash",
+      "moveId": "skullbash",
+      "moveName": "火箭头锤",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:fakeout",
+      "moveId": "fakeout",
+      "moveName": "击掌奇袭",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:faketears",
+      "moveId": "faketears",
+      "moveName": "假哭",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:growl",
+      "moveId": "growl",
+      "moveName": "叫声",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:toxic",
+      "moveId": "toxic",
+      "moveName": "剧毒",
+      "type": "poison",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:payday",
+      "moveId": "payday",
+      "moveName": "聚宝功",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:detect",
+      "moveId": "detect",
+      "moveName": "看穿",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:followme",
+      "moveId": "followme",
+      "moveName": "看我嘛",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:upperhand",
+      "moveId": "upperhand",
+      "moveName": "快手还击",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:brutalswing",
+      "moveId": "brutalswing",
+      "moveName": "狂舞挥打",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:thunderpunch",
+      "moveId": "thunderpunch",
+      "moveName": "雷电拳",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderpunch",
+      "moveId": "thunderpunch",
+      "moveName": "雷电拳",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:thunderpunch",
+      "moveId": "thunderpunch",
+      "moveName": "雷电拳",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:present",
+      "moveId": "present",
+      "moveName": "礼物",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:doubleslap",
+      "moveId": "doubleslap",
+      "moveName": "连环巴掌",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:round",
+      "moveId": "round",
+      "moveName": "轮唱",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:disarmingvoice",
+      "moveId": "disarmingvoice",
+      "moveName": "魅惑之声",
+      "type": "fairy",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:disarmingvoice",
+      "moveId": "disarmingvoice",
+      "moveName": "魅惑之声",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:alluringvoice",
+      "moveId": "alluringvoice",
+      "moveName": "魅诱之声",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:attract",
+      "moveId": "attract",
+      "moveName": "迷人",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:secretpower",
+      "moveId": "secretpower",
+      "moveName": "秘密之力",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:confide",
+      "moveId": "confide",
+      "moveName": "密语",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:calmmind",
+      "moveId": "calmmind",
+      "moveName": "冥想",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mimic",
+      "moveId": "mimic",
+      "moveName": "模仿",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:tickle",
+      "moveId": "tickle",
+      "moveName": "挠痒",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:knockoff",
+      "moveId": "knockoff",
+      "moveName": "拍落",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:knockoff",
+      "moveId": "knockoff",
+      "moveName": "拍落",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:brickbreak",
+      "moveId": "brickbreak",
+      "moveName": "劈瓦",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:wish",
+      "moveId": "wish",
+      "moveName": "祈愿",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:trailblaze",
+      "moveId": "trailblaze",
+      "moveName": "起草",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:reversal",
+      "moveId": "reversal",
+      "moveName": "起死回生",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:frustration",
+      "moveId": "frustration",
+      "moveName": "迁怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:holdhands",
+      "moveId": "holdhands",
+      "moveName": "牵手",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:celebrate",
+      "moveId": "celebrate",
+      "moveName": "庆祝",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:bide",
+      "moveId": "bide",
+      "moveName": "忍耐",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:charm",
+      "moveId": "charm",
+      "moveName": "撒娇",
+      "type": "fairy",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:charm",
+      "moveId": "charm",
+      "moveName": "撒娇",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flash",
+      "moveId": "flash",
+      "moveName": "闪光",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:safeguard",
+      "moveId": "safeguard",
+      "moveName": "神秘守护",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:extremespeed",
+      "moveId": "extremespeed",
+      "moveName": "神速",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "5:thunderbolt",
+      "moveId": "thunderbolt",
+      "moveName": "十万伏特",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 5,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderbolt",
+      "moveId": "thunderbolt",
+      "moveName": "十万伏特",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:thunderbolt",
+      "moveId": "thunderbolt",
+      "moveName": "十万伏特",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:slam",
+      "moveId": "slam",
+      "moveName": "摔打",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:counter",
+      "moveId": "counter",
+      "moveName": "双倍奉还",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:speedswap",
+      "moveId": "speedswap",
+      "moveName": "速度互换",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rocksmash",
+      "moveId": "rocksmash",
+      "moveName": "碎岩",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rocksmash",
+      "moveId": "rocksmash",
+      "moveName": "碎岩",
+      "type": "fighting",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bodyslam",
+      "moveId": "bodyslam",
+      "moveName": "泰山压顶",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:sweetkiss",
+      "moveId": "sweetkiss",
+      "moveName": "天使之吻",
+      "type": "fairy",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:sweetscent",
+      "moveId": "sweetscent",
+      "moveName": "甜甜香气",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:fling",
+      "moveId": "fling",
+      "moveName": "投掷",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dig",
+      "moveId": "dig",
+      "moveName": "挖洞",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:drainingkiss",
+      "moveId": "drainingkiss",
+      "moveName": "吸取之吻",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thief",
+      "moveId": "thief",
+      "moveName": "小偷",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:luckychant",
+      "moveId": "luckychant",
+      "moveName": "幸运咒语",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:swagger",
+      "moveId": "swagger",
+      "moveName": "虚张声势",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:feint",
+      "moveId": "feint",
+      "moveName": "佯攻",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:teeterdance",
+      "moveId": "teeterdance",
+      "moveName": "摇晃舞",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tailwhip",
+      "moveId": "tailwhip",
+      "moveName": "摇尾巴",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:captivate",
+      "moveId": "captivate",
+      "moveName": "诱惑",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:babydolleyes",
+      "moveId": "babydolleyes",
+      "moveName": "圆瞳",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:babydolleyes",
+      "moveId": "babydolleyes",
+      "moveName": "圆瞳",
+      "type": "fairy",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:encore",
+      "moveId": "encore",
+      "moveName": "再来一次",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:lastresort",
+      "moveId": "lastresort",
+      "moveName": "珍藏",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:lastresort",
+      "moveId": "lastresort",
+      "moveName": "珍藏",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:focusblast",
+      "moveId": "focusblast",
+      "moveName": "真气弹",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:focuspunch",
+      "moveId": "focuspunch",
+      "moveName": "真气拳",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:focuspunch",
+      "moveId": "focuspunch",
+      "moveName": "真气拳",
+      "type": "fighting",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:flail",
+      "moveId": "flail",
+      "moveName": "抓狂",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:naturalgift",
+      "moveId": "naturalgift",
+      "moveName": "自然之恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "raichu-1",
+      "sourceFile": "0026_raichu.json",
+      "pokemon": {
+        "raw": "raichu",
+        "slug": "raichu",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "27-49",
+      "levelMin": 27,
+      "levelMax": 49,
+      "weight": 0.048,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Forest",
+        "Cherry Grove"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_forest"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:is_spooky"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        }
+      ],
+      "raw": {
+        "id": "raichu-1",
+        "pokemon": "raichu",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "27-49",
+        "weight": 0.048,
+        "weightMultiplier": {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_forest"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_spooky"
+          ]
+        }
+      }
+    },
+    {
+      "id": "raichu-alolan-2",
+      "sourceFile": "0026_raichu.json",
+      "pokemon": {
+        "raw": "raichu alolan",
+        "slug": "raichu",
+        "aspectTokens": [
+          "alolan"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "27-49",
+      "levelMin": 27,
+      "levelMax": 49,
+      "weight": 0.016,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Beach",
+        "Dune Beach",
+        "Skyroot Forest",
+        "Skyroot Woodland",
+        "Is Tropical Island",
+        "Tropics"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_beach",
+          "aether:skyroot_forest",
+          "aether:skyroot_woodland",
+          "#cobblemon:is_tropical_island"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:is_freezing"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        }
+      ],
+      "raw": {
+        "id": "raichu-alolan-2",
+        "pokemon": "raichu alolan",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "27-49",
+        "weight": 0.016,
+        "weightMultiplier": {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_beach",
+            "aether:skyroot_forest",
+            "aether:skyroot_woodland",
+            "#cobblemon:is_tropical_island"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_freezing"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "阿罗拉的样子",
+      "slug": "raichu-alola",
+      "aspects": [
+        "alolan"
+      ],
+      "labels": [
+        "gen7",
+        "alolan_form"
+      ],
+      "types": [
+        "electric",
+        "psychic"
+      ],
+      "maleRatio": 0.5,
+      "height": 7,
+      "weight": 210,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {
+        "hp": 60,
+        "attack": 85,
+        "defence": 50,
+        "special_attack": 95,
+        "special_defence": 85,
+        "speed": 110
+      },
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [
+        {
+          "id": "surgesurfer",
+          "hidden": false,
+          "label": "Surgesurfer",
+          "slot": "first"
+        },
+        {
+          "id": "surgesurfer",
+          "hidden": true,
+          "label": "Surgesurfer",
+          "slot": "hidden"
+        }
+      ],
+      "moves": [
+        {
+          "raw": "1:psychic",
+          "moveId": "psychic",
+          "moveName": "精神强念",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:thundershock",
+          "moveId": "thundershock",
+          "moveName": "电击",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:tailwhip",
+          "moveId": "tailwhip",
+          "moveName": "摇尾巴",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:quickattack",
+          "moveId": "quickattack",
+          "moveName": "电光一闪",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:thunderwave",
+          "moveId": "thunderwave",
+          "moveName": "电磁波",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:thunder",
+          "moveId": "thunder",
+          "moveName": "打雷",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:lightscreen",
+          "moveId": "lightscreen",
+          "moveName": "光墙",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:playnice",
+          "moveId": "playnice",
+          "moveName": "和睦相处",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:sweetkiss",
+          "moveId": "sweetkiss",
+          "moveName": "天使之吻",
+          "type": "fairy",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:nuzzle",
+          "moveId": "nuzzle",
+          "moveName": "蹭蹭脸颊",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:nastyplot",
+          "moveId": "nastyplot",
+          "moveName": "诡计",
+          "type": "dark",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:charm",
+          "moveId": "charm",
+          "moveName": "撒娇",
+          "type": "fairy",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:doubleteam",
+          "moveId": "doubleteam",
+          "moveName": "影子分身",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:electroball",
+          "moveId": "electroball",
+          "moveName": "电球",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:feint",
+          "moveId": "feint",
+          "moveName": "佯攻",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:spark",
+          "moveId": "spark",
+          "moveName": "电光",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:agility",
+          "moveId": "agility",
+          "moveName": "高速移动",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:slam",
+          "moveId": "slam",
+          "moveName": "摔打",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:discharge",
+          "moveId": "discharge",
+          "moveName": "放电",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "1:growl",
+          "moveId": "growl",
+          "moveName": "叫声",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "5:thunderbolt",
+          "moveId": "thunderbolt",
+          "moveName": "十万伏特",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 5,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:bestow",
+          "moveId": "bestow",
+          "moveName": "传递礼物",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:bide",
+          "moveId": "bide",
+          "moveName": "忍耐",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:charge",
+          "moveId": "charge",
+          "moveName": "充电",
+          "type": "electric",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:disarmingvoice",
+          "moveId": "disarmingvoice",
+          "moveName": "魅惑之声",
+          "type": "fairy",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:doubleslap",
+          "moveId": "doubleslap",
+          "moveName": "连环巴掌",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:fakeout",
+          "moveId": "fakeout",
+          "moveName": "击掌奇袭",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:flail",
+          "moveId": "flail",
+          "moveName": "抓狂",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:luckychant",
+          "moveId": "luckychant",
+          "moveName": "幸运咒语",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:present",
+          "moveId": "present",
+          "moveName": "礼物",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:tickle",
+          "moveId": "tickle",
+          "moveName": "挠痒",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "egg:wish",
+          "moveId": "wish",
+          "moveName": "祈愿",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:agility",
+          "moveId": "agility",
+          "moveName": "高速移动",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:alluringvoice",
+          "moveId": "alluringvoice",
+          "moveName": "魅诱之声",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:allyswitch",
+          "moveId": "allyswitch",
+          "moveName": "交换场地",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:bodyslam",
+          "moveId": "bodyslam",
+          "moveName": "泰山压顶",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:brickbreak",
+          "moveId": "brickbreak",
+          "moveName": "劈瓦",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:calmmind",
+          "moveId": "calmmind",
+          "moveName": "冥想",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:charge",
+          "moveId": "charge",
+          "moveName": "充电",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:chargebeam",
+          "moveId": "chargebeam",
+          "moveName": "充电光束",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:charm",
+          "moveId": "charm",
+          "moveName": "撒娇",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:dig",
+          "moveId": "dig",
+          "moveName": "挖洞",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:disarmingvoice",
+          "moveId": "disarmingvoice",
+          "moveName": "魅惑之声",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:doubleteam",
+          "moveId": "doubleteam",
+          "moveName": "影子分身",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:drainingkiss",
+          "moveId": "drainingkiss",
+          "moveName": "吸取之吻",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:echoedvoice",
+          "moveId": "echoedvoice",
+          "moveName": "回声",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:eerieimpulse",
+          "moveId": "eerieimpulse",
+          "moveName": "怪异电波",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:electricterrain",
+          "moveId": "electricterrain",
+          "moveName": "电气场地",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:electroball",
+          "moveId": "electroball",
+          "moveName": "电球",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:electroweb",
+          "moveId": "electroweb",
+          "moveName": "电网",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:encore",
+          "moveId": "encore",
+          "moveName": "再来一次",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:endeavor",
+          "moveId": "endeavor",
+          "moveName": "蛮干",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:endure",
+          "moveId": "endure",
+          "moveName": "挺住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:expandingforce",
+          "moveId": "expandingforce",
+          "moveName": "广域战力",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:facade",
+          "moveId": "facade",
+          "moveName": "硬撑",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:faketears",
+          "moveId": "faketears",
+          "moveName": "假哭",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:fling",
+          "moveId": "fling",
+          "moveName": "投掷",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:focusblast",
+          "moveId": "focusblast",
+          "moveName": "真气弹",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:focuspunch",
+          "moveId": "focuspunch",
+          "moveName": "真气拳",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:grassknot",
+          "moveId": "grassknot",
+          "moveName": "打草结",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:knockoff",
+          "moveId": "knockoff",
+          "moveName": "拍落",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:laserfocus",
+          "moveId": "laserfocus",
+          "moveName": "磨砺",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:lightscreen",
+          "moveId": "lightscreen",
+          "moveName": "光墙",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:magiccoat",
+          "moveId": "magiccoat",
+          "moveName": "魔法反射",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:magicroom",
+          "moveId": "magicroom",
+          "moveName": "魔法空间",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:magnetrise",
+          "moveId": "magnetrise",
+          "moveName": "电磁飘浮",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:megakick",
+          "moveId": "megakick",
+          "moveName": "百万吨重踢",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:megapunch",
+          "moveId": "megapunch",
+          "moveName": "百万吨重拳",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:nastyplot",
+          "moveId": "nastyplot",
+          "moveName": "诡计",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:payday",
+          "moveId": "payday",
+          "moveName": "聚宝功",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:playrough",
+          "moveId": "playrough",
+          "moveName": "嬉闹",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:protect",
+          "moveId": "protect",
+          "moveName": "守住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:psychic",
+          "moveId": "psychic",
+          "moveName": "精神强念",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:psychicnoise",
+          "moveId": "psychicnoise",
+          "moveName": "精神噪音",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:psychicterrain",
+          "moveId": "psychicterrain",
+          "moveName": "精神场地",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:psyshock",
+          "moveId": "psyshock",
+          "moveName": "精神冲击",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:raindance",
+          "moveId": "raindance",
+          "moveName": "求雨",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:recycle",
+          "moveId": "recycle",
+          "moveName": "回收利用",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:reflect",
+          "moveId": "reflect",
+          "moveName": "反射壁",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:reversal",
+          "moveId": "reversal",
+          "moveName": "起死回生",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:risingvoltage",
+          "moveId": "risingvoltage",
+          "moveName": "电力上升",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:safeguard",
+          "moveId": "safeguard",
+          "moveName": "神秘守护",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:shockwave",
+          "moveId": "shockwave",
+          "moveName": "电击波",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:signalbeam",
+          "moveId": "signalbeam",
+          "moveName": "信号光束",
+          "type": "bug",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:skillswap",
+          "moveId": "skillswap",
+          "moveName": "特性互换",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:speedswap",
+          "moveId": "speedswap",
+          "moveName": "速度互换",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:storedpower",
+          "moveId": "storedpower",
+          "moveName": "辅助力量",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:substitute",
+          "moveId": "substitute",
+          "moveName": "替身",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:surf",
+          "moveId": "surf",
+          "moveName": "冲浪",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:telekinesis",
+          "moveId": "telekinesis",
+          "moveName": "意念移物",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:terablast",
+          "moveId": "terablast",
+          "moveName": "太晶爆发",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:thief",
+          "moveId": "thief",
+          "moveName": "小偷",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:thunder",
+          "moveId": "thunder",
+          "moveName": "打雷",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:thunderbolt",
+          "moveId": "thunderbolt",
+          "moveName": "十万伏特",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:thunderpunch",
+          "moveId": "thunderpunch",
+          "moveName": "雷电拳",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:thunderwave",
+          "moveId": "thunderwave",
+          "moveName": "电磁波",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:trailblaze",
+          "moveId": "trailblaze",
+          "moveName": "起草",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:upperhand",
+          "moveId": "upperhand",
+          "moveName": "快手还击",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:voltswitch",
+          "moveId": "voltswitch",
+          "moveName": "伏特替换",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:volttackle",
+          "moveId": "volttackle",
+          "moveName": "伏特攻击",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tm:wildcharge",
+          "moveId": "wildcharge",
+          "moveName": "疯狂伏特",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:allyswitch",
+          "moveId": "allyswitch",
+          "moveName": "交换场地",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:electroweb",
+          "moveId": "electroweb",
+          "moveName": "电网",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:endeavor",
+          "moveId": "endeavor",
+          "moveName": "蛮干",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:expandingforce",
+          "moveId": "expandingforce",
+          "moveName": "广域战力",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:focuspunch",
+          "moveId": "focuspunch",
+          "moveName": "真气拳",
+          "type": "fighting",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:knockoff",
+          "moveId": "knockoff",
+          "moveName": "拍落",
+          "type": "dark",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:laserfocus",
+          "moveId": "laserfocus",
+          "moveName": "磨砺",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:lastresort",
+          "moveId": "lastresort",
+          "moveName": "珍藏",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:magiccoat",
+          "moveId": "magiccoat",
+          "moveName": "魔法反射",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:magicroom",
+          "moveId": "magicroom",
+          "moveName": "魔法空间",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:magnetrise",
+          "moveId": "magnetrise",
+          "moveName": "电磁飘浮",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:playrough",
+          "moveId": "playrough",
+          "moveName": "嬉闹",
+          "type": "fairy",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:psychic",
+          "moveId": "psychic",
+          "moveName": "精神强念",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:recycle",
+          "moveId": "recycle",
+          "moveName": "回收利用",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:risingvoltage",
+          "moveId": "risingvoltage",
+          "moveName": "电力上升",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:shockwave",
+          "moveId": "shockwave",
+          "moveName": "电击波",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:signalbeam",
+          "moveId": "signalbeam",
+          "moveName": "信号光束",
+          "type": "bug",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:skillswap",
+          "moveId": "skillswap",
+          "moveName": "特性互换",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:telekinesis",
+          "moveId": "telekinesis",
+          "moveName": "意念移物",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:thunderbolt",
+          "moveId": "thunderbolt",
+          "moveName": "十万伏特",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:thunderpunch",
+          "moveId": "thunderpunch",
+          "moveName": "雷电拳",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:volttackle",
+          "moveId": "volttackle",
+          "moveName": "伏特攻击",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "tutor:wildcharge",
+          "moveId": "wildcharge",
+          "moveName": "疯狂伏特",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:attract",
+          "moveId": "attract",
+          "moveName": "迷人",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:captivate",
+          "moveId": "captivate",
+          "moveName": "诱惑",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:confide",
+          "moveId": "confide",
+          "moveName": "密语",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:counter",
+          "moveId": "counter",
+          "moveName": "双倍奉还",
+          "type": "fighting",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:curse",
+          "moveId": "curse",
+          "moveName": "诅咒",
+          "type": "ghost",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:defensecurl",
+          "moveId": "defensecurl",
+          "moveName": "变圆",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:detect",
+          "moveId": "detect",
+          "moveName": "看穿",
+          "type": "fighting",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:doubleedge",
+          "moveId": "doubleedge",
+          "moveName": "舍身冲撞",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:doublekick",
+          "moveId": "doublekick",
+          "moveName": "二连踢",
+          "type": "fighting",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:dynamicpunch",
+          "moveId": "dynamicpunch",
+          "moveName": "爆裂拳",
+          "type": "fighting",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:frustration",
+          "moveId": "frustration",
+          "moveName": "迁怒",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:futuresight",
+          "moveId": "futuresight",
+          "moveName": "预知未来",
+          "type": "psychic",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:headbutt",
+          "moveId": "headbutt",
+          "moveName": "头锤",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:hiddenpower",
+          "moveId": "hiddenpower",
+          "moveName": "觉醒力量",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:mimic",
+          "moveId": "mimic",
+          "moveName": "模仿",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:mudslap",
+          "moveId": "mudslap",
+          "moveName": "掷泥",
+          "type": "ground",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:naturalgift",
+          "moveId": "naturalgift",
+          "moveName": "自然之恩",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:rage",
+          "moveId": "rage",
+          "moveName": "愤怒",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:return",
+          "moveId": "return",
+          "moveName": "报恩",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:round",
+          "moveId": "round",
+          "moveName": "轮唱",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:secretpower",
+          "moveId": "secretpower",
+          "moveName": "秘密之力",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:seismictoss",
+          "moveId": "seismictoss",
+          "moveName": "地球上投",
+          "type": "fighting",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:skullbash",
+          "moveId": "skullbash",
+          "moveName": "火箭头锤",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:snore",
+          "moveId": "snore",
+          "moveName": "打鼾",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:submission",
+          "moveId": "submission",
+          "moveName": "地狱翻滚",
+          "type": "fighting",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:swagger",
+          "moveId": "swagger",
+          "moveName": "虚张声势",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:teleport",
+          "moveId": "teleport",
+          "moveName": "瞬间移动",
+          "type": "psychic",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:toxic",
+          "moveId": "toxic",
+          "moveName": "剧毒",
+          "type": "poison",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:uproar",
+          "moveId": "uproar",
+          "moveName": "吵闹",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "legacy:zapcannon",
+          "moveId": "zapcannon",
+          "moveName": "电磁炮",
+          "type": "electric",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:celebrate",
+          "moveId": "celebrate",
+          "moveName": "庆祝",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:endeavor",
+          "moveId": "endeavor",
+          "moveName": "蛮干",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:extremespeed",
+          "moveId": "extremespeed",
+          "moveName": "神速",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:fly",
+          "moveId": "fly",
+          "moveName": "飞翔",
+          "type": "flying",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:followme",
+          "moveId": "followme",
+          "moveName": "看我嘛",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:happyhour",
+          "moveId": "happyhour",
+          "moveName": "欢乐时光",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:heartstamp",
+          "moveId": "heartstamp",
+          "moveName": "爱心印章",
+          "type": "psychic",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:holdhands",
+          "moveId": "holdhands",
+          "moveName": "牵手",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:lastresort",
+          "moveId": "lastresort",
+          "moveName": "珍藏",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:refresh",
+          "moveId": "refresh",
+          "moveName": "焕然一新",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:sing",
+          "moveId": "sing",
+          "moveName": "唱歌",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:sweetscent",
+          "moveId": "sweetscent",
+          "moveName": "甜甜香气",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:teeterdance",
+          "moveId": "teeterdance",
+          "moveName": "摇晃舞",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        },
+        {
+          "raw": "special:yawn",
+          "moveId": "yawn",
+          "moveName": "哈欠",
+          "type": "normal",
+          "sourceType": "special",
+          "sourceValue": null,
+          "fromForm": "Alola",
+          "fromFormSlug": "raichu-alola"
+        }
+      ],
+      "evolutions": [],
+      "raw": {
+        "name": "Alola",
+        "primaryType": "electric",
+        "secondaryType": "psychic",
+        "maleRatio": 0.5,
+        "height": 7,
+        "weight": 210,
+        "pokedex": [
+          "cobblemon.species.raichu-alola.desc"
+        ],
+        "labels": [
+          "gen7",
+          "alolan_form"
+        ],
+        "aspects": [
+          "alolan"
+        ],
+        "abilities": [
+          "surgesurfer",
+          "h:surgesurfer"
+        ],
+        "baseStats": {
+          "hp": 60,
+          "attack": 85,
+          "defence": 50,
+          "special_attack": 95,
+          "special_defence": 85,
+          "speed": 110
+        },
+        "hitbox": {
+          "width": 0.8,
+          "height": 1.75,
+          "fixed": false
+        },
+        "behaviour": {
+          "resting": {
+            "canSleep": true,
+            "light": "0-4",
+            "drowsyChance": 0.0333,
+            "rouseChance": 0.0042
+          },
+          "moving": {
+            "swim": {
+              "canWalkOnWater": true,
+              "swimSpeed": 0.25,
+              "avoidsWater": true
+            },
+            "fly": {
+              "canFly": true,
+              "flySpeedHorizontal": 0.25
+            }
+          },
+          "herd": {
+            "maxSize": "6",
+            "toleratedLeaders": [
+              {
+                "pokemon": "raichu",
+                "tier": 1
+              }
+            ]
+          },
+          "combat": {
+            "willDefendOwner": true
+          }
+        },
+        "moves": [
+          "1:psychic",
+          "1:thundershock",
+          "1:tailwhip",
+          "1:quickattack",
+          "1:thunderwave",
+          "1:thunder",
+          "1:lightscreen",
+          "1:irontail",
+          "1:playnice",
+          "1:sweetkiss",
+          "1:nuzzle",
+          "1:nastyplot",
+          "1:charm",
+          "1:doubleteam",
+          "1:electroball",
+          "1:feint",
+          "1:spark",
+          "1:agility",
+          "1:slam",
+          "1:discharge",
+          "1:growl",
+          "5:thunderbolt",
+          "egg:bestow",
+          "egg:bide",
+          "egg:charge",
+          "egg:disarmingvoice",
+          "egg:doubleslap",
+          "egg:fakeout",
+          "egg:flail",
+          "egg:luckychant",
+          "egg:present",
+          "egg:tickle",
+          "egg:wish",
+          "tm:agility",
+          "tm:alluringvoice",
+          "tm:allyswitch",
+          "tm:bodyslam",
+          "tm:brickbreak",
+          "tm:calmmind",
+          "tm:charge",
+          "tm:chargebeam",
+          "tm:charm",
+          "tm:covet",
+          "tm:dig",
+          "tm:disarmingvoice",
+          "tm:doubleteam",
+          "tm:drainingkiss",
+          "tm:echoedvoice",
+          "tm:eerieimpulse",
+          "tm:electricterrain",
+          "tm:electroball",
+          "tm:electroweb",
+          "tm:encore",
+          "tm:endeavor",
+          "tm:endure",
+          "tm:expandingforce",
+          "tm:facade",
+          "tm:faketears",
+          "tm:fling",
+          "tm:focusblast",
+          "tm:focuspunch",
+          "tm:gigaimpact",
+          "tm:grassknot",
+          "tm:helpinghand",
+          "tm:hyperbeam",
+          "tm:irontail",
+          "tm:knockoff",
+          "tm:laserfocus",
+          "tm:lightscreen",
+          "tm:magiccoat",
+          "tm:magicroom",
+          "tm:magnetrise",
+          "tm:megakick",
+          "tm:megapunch",
+          "tm:nastyplot",
+          "tm:payday",
+          "tm:playrough",
+          "tm:protect",
+          "tm:psychic",
+          "tm:psychicnoise",
+          "tm:psychicterrain",
+          "tm:psyshock",
+          "tm:raindance",
+          "tm:recycle",
+          "tm:reflect",
+          "tm:rest",
+          "tm:reversal",
+          "tm:risingvoltage",
+          "tm:safeguard",
+          "tm:shockwave",
+          "tm:signalbeam",
+          "tm:skillswap",
+          "tm:sleeptalk",
+          "tm:speedswap",
+          "tm:storedpower",
+          "tm:substitute",
+          "tm:surf",
+          "tm:swift",
+          "tm:takedown",
+          "tm:telekinesis",
+          "tm:terablast",
+          "tm:thief",
+          "tm:thunder",
+          "tm:thunderbolt",
+          "tm:thunderpunch",
+          "tm:thunderwave",
+          "tm:trailblaze",
+          "tm:upperhand",
+          "tm:voltswitch",
+          "tm:volttackle",
+          "tm:wildcharge",
+          "tutor:allyswitch",
+          "tutor:covet",
+          "tutor:electroweb",
+          "tutor:endeavor",
+          "tutor:expandingforce",
+          "tutor:focuspunch",
+          "tutor:gigaimpact",
+          "tutor:helpinghand",
+          "tutor:hyperbeam",
+          "tutor:irontail",
+          "tutor:knockoff",
+          "tutor:laserfocus",
+          "tutor:lastresort",
+          "tutor:magiccoat",
+          "tutor:magicroom",
+          "tutor:magnetrise",
+          "tutor:playrough",
+          "tutor:psychic",
+          "tutor:recycle",
+          "tutor:rest",
+          "tutor:risingvoltage",
+          "tutor:shockwave",
+          "tutor:signalbeam",
+          "tutor:skillswap",
+          "tutor:sleeptalk",
+          "tutor:swift",
+          "tutor:telekinesis",
+          "tutor:thunderbolt",
+          "tutor:thunderpunch",
+          "tutor:volttackle",
+          "tutor:wildcharge",
+          "legacy:attract",
+          "legacy:captivate",
+          "legacy:confide",
+          "legacy:counter",
+          "legacy:curse",
+          "legacy:defensecurl",
+          "legacy:detect",
+          "legacy:doubleedge",
+          "legacy:doublekick",
+          "legacy:dynamicpunch",
+          "legacy:frustration",
+          "legacy:futuresight",
+          "legacy:headbutt",
+          "legacy:hiddenpower",
+          "legacy:mimic",
+          "legacy:mudslap",
+          "legacy:naturalgift",
+          "legacy:rage",
+          "legacy:return",
+          "legacy:round",
+          "legacy:secretpower",
+          "legacy:seismictoss",
+          "legacy:skullbash",
+          "legacy:snore",
+          "legacy:submission",
+          "legacy:swagger",
+          "legacy:teleport",
+          "legacy:toxic",
+          "legacy:uproar",
+          "legacy:zapcannon",
+          "special:celebrate",
+          "special:endeavor",
+          "special:extremespeed",
+          "special:fly",
+          "special:followme",
+          "special:happyhour",
+          "special:heartstamp",
+          "special:holdhands",
+          "special:lastresort",
+          "special:refresh",
+          "special:sing",
+          "special:sweetscent",
+          "special:teeterdance",
+          "special:yawn"
+        ],
+        "preEvolution": "pikachu",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    }
+  ],
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "cobblemon:light_ball",
+        "percentage": 10
+      },
+      {
+        "item": "cobblemon:thunder_stone",
+        "percentage": 10
+      },
+      {
+        "item": "cobblemon:oran_berry",
+        "percentage": 10
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 26,
+    "name": "Raichu",
+    "primaryType": "electric",
+    "maleRatio": 0.5,
+    "height": 8,
+    "weight": 300,
+    "pokedex": [
+      "cobblemon.species.raichu.desc"
+    ],
+    "labels": [
+      "gen1",
+      "kantonian_form"
+    ],
+    "aspects": [],
+    "abilities": [
+      "static",
+      "h:lightningrod"
+    ],
+    "eggGroups": [
+      "field",
+      "fairy"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 90,
+      "defence": 55,
+      "special_attack": 90,
+      "special_defence": 80,
+      "speed": 110
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 3
+    },
+    "baseExperienceYield": 243,
+    "experienceGroup": "medium_fast",
+    "catchRate": 75,
+    "eggCycles": 10,
+    "baseFriendship": 50,
+    "features": [
+      "alolan"
+    ],
+    "baseScale": 0.75,
+    "hitbox": {
+      "width": 0.8,
+      "height": 1.5,
+      "fixed": false
+    },
+    "behaviour": {
+      "moving": {
+        "walk": {
+          "walkSpeed": 0.21
+        },
+        "swim": {
+          "avoidsWater": true
+        }
+      },
+      "resting": {
+        "canSleep": true,
+        "light": "0-4",
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "herd": {
+        "maxSize": "6",
+        "toleratedLeaders": [
+          {
+            "pokemon": "raichu",
+            "tier": 1
+          }
+        ]
+      },
+      "combat": {
+        "willDefendOwner": true
+      }
+    },
+    "drops": {
+      "amount": 3,
+      "entries": [
+        {
+          "item": "cobblemon:light_ball",
+          "percentage": 10
+        },
+        {
+          "item": "cobblemon:thunder_stone",
+          "percentage": 10
+        },
+        {
+          "item": "cobblemon:oran_berry",
+          "percentage": 10
+        }
+      ]
+    },
+    "moves": [
+      "1:thundershock",
+      "1:tailwhip",
+      "1:quickattack",
+      "1:thunderpunch",
+      "1:thunderwave",
+      "1:thunder",
+      "1:lightscreen",
+      "1:irontail",
+      "1:playnice",
+      "1:sweetkiss",
+      "1:nuzzle",
+      "1:nastyplot",
+      "1:charm",
+      "1:doubleteam",
+      "1:electroball",
+      "1:feint",
+      "1:spark",
+      "1:agility",
+      "1:slam",
+      "1:discharge",
+      "1:growl",
+      "5:thunderbolt",
+      "egg:bestow",
+      "egg:bide",
+      "egg:charge",
+      "egg:disarmingvoice",
+      "egg:doubleslap",
+      "egg:fakeout",
+      "egg:flail",
+      "egg:luckychant",
+      "egg:present",
+      "egg:tickle",
+      "egg:wish",
+      "tm:agility",
+      "tm:alluringvoice",
+      "tm:babydolleyes",
+      "tm:bodyslam",
+      "tm:brickbreak",
+      "tm:brutalswing",
+      "tm:charge",
+      "tm:chargebeam",
+      "tm:charm",
+      "tm:covet",
+      "tm:dig",
+      "tm:disarmingvoice",
+      "tm:doubleteam",
+      "tm:drainingkiss",
+      "tm:echoedvoice",
+      "tm:eerieimpulse",
+      "tm:electricterrain",
+      "tm:electroball",
+      "tm:electroweb",
+      "tm:encore",
+      "tm:endeavor",
+      "tm:endure",
+      "tm:facade",
+      "tm:faketears",
+      "tm:flash",
+      "tm:fling",
+      "tm:focusblast",
+      "tm:focuspunch",
+      "tm:gigaimpact",
+      "tm:grassknot",
+      "tm:headbutt",
+      "tm:helpinghand",
+      "tm:hyperbeam",
+      "tm:irontail",
+      "tm:knockoff",
+      "tm:laserfocus",
+      "tm:lightscreen",
+      "tm:magnetrise",
+      "tm:megakick",
+      "tm:megapunch",
+      "tm:nastyplot",
+      "tm:payday",
+      "tm:playrough",
+      "tm:protect",
+      "tm:raindance",
+      "tm:reflect",
+      "tm:rest",
+      "tm:reversal",
+      "tm:risingvoltage",
+      "tm:rocksmash",
+      "tm:rollout",
+      "tm:safeguard",
+      "tm:shockwave",
+      "tm:signalbeam",
+      "tm:sleeptalk",
+      "tm:speedswap",
+      "tm:strength",
+      "tm:substitute",
+      "tm:surf",
+      "tm:swift",
+      "tm:takedown",
+      "tm:terablast",
+      "tm:thief",
+      "tm:thunder",
+      "tm:thunderbolt",
+      "tm:thunderpunch",
+      "tm:thunderwave",
+      "tm:trailblaze",
+      "tm:upperhand",
+      "tm:voltswitch",
+      "tm:volttackle",
+      "tm:wildcharge",
+      "tutor:babydolleyes",
+      "tutor:covet",
+      "tutor:electroweb",
+      "tutor:endeavor",
+      "tutor:focuspunch",
+      "tutor:gigaimpact",
+      "tutor:helpinghand",
+      "tutor:hyperbeam",
+      "tutor:irontail",
+      "tutor:knockoff",
+      "tutor:laserfocus",
+      "tutor:lastresort",
+      "tutor:magnetrise",
+      "tutor:playrough",
+      "tutor:rest",
+      "tutor:risingvoltage",
+      "tutor:rocksmash",
+      "tutor:rollout",
+      "tutor:shockwave",
+      "tutor:signalbeam",
+      "tutor:sleeptalk",
+      "tutor:swift",
+      "tutor:thunderbolt",
+      "tutor:thunderpunch",
+      "tutor:volttackle",
+      "tutor:wildcharge",
+      "legacy:attract",
+      "legacy:calmmind",
+      "legacy:captivate",
+      "legacy:confide",
+      "legacy:counter",
+      "legacy:curse",
+      "legacy:defensecurl",
+      "legacy:detect",
+      "legacy:doubleedge",
+      "legacy:doublekick",
+      "legacy:dynamicpunch",
+      "legacy:frustration",
+      "legacy:hiddenpower",
+      "legacy:mimic",
+      "legacy:mudslap",
+      "legacy:naturalgift",
+      "legacy:rage",
+      "legacy:return",
+      "legacy:round",
+      "legacy:secretpower",
+      "legacy:seismictoss",
+      "legacy:skullbash",
+      "legacy:snore",
+      "legacy:submission",
+      "legacy:swagger",
+      "legacy:toxic",
+      "legacy:uproar",
+      "legacy:zapcannon",
+      "special:celebrate",
+      "special:endeavor",
+      "special:extremespeed",
+      "special:fly",
+      "special:followme",
+      "special:happyhour",
+      "special:heartstamp",
+      "special:holdhands",
+      "special:lastresort",
+      "special:refresh",
+      "special:sing",
+      "special:sweetscent",
+      "special:teeterdance",
+      "special:yawn"
+    ],
+    "preEvolution": "pikachu",
+    "evolutions": [],
+    "forms": [
+      {
+        "name": "Alola",
+        "primaryType": "electric",
+        "secondaryType": "psychic",
+        "maleRatio": 0.5,
+        "height": 7,
+        "weight": 210,
+        "pokedex": [
+          "cobblemon.species.raichu-alola.desc"
+        ],
+        "labels": [
+          "gen7",
+          "alolan_form"
+        ],
+        "aspects": [
+          "alolan"
+        ],
+        "abilities": [
+          "surgesurfer",
+          "h:surgesurfer"
+        ],
+        "baseStats": {
+          "hp": 60,
+          "attack": 85,
+          "defence": 50,
+          "special_attack": 95,
+          "special_defence": 85,
+          "speed": 110
+        },
+        "hitbox": {
+          "width": 0.8,
+          "height": 1.75,
+          "fixed": false
+        },
+        "behaviour": {
+          "resting": {
+            "canSleep": true,
+            "light": "0-4",
+            "drowsyChance": 0.0333,
+            "rouseChance": 0.0042
+          },
+          "moving": {
+            "swim": {
+              "canWalkOnWater": true,
+              "swimSpeed": 0.25,
+              "avoidsWater": true
+            },
+            "fly": {
+              "canFly": true,
+              "flySpeedHorizontal": 0.25
+            }
+          },
+          "herd": {
+            "maxSize": "6",
+            "toleratedLeaders": [
+              {
+                "pokemon": "raichu",
+                "tier": 1
+              }
+            ]
+          },
+          "combat": {
+            "willDefendOwner": true
+          }
+        },
+        "moves": [
+          "1:psychic",
+          "1:thundershock",
+          "1:tailwhip",
+          "1:quickattack",
+          "1:thunderwave",
+          "1:thunder",
+          "1:lightscreen",
+          "1:irontail",
+          "1:playnice",
+          "1:sweetkiss",
+          "1:nuzzle",
+          "1:nastyplot",
+          "1:charm",
+          "1:doubleteam",
+          "1:electroball",
+          "1:feint",
+          "1:spark",
+          "1:agility",
+          "1:slam",
+          "1:discharge",
+          "1:growl",
+          "5:thunderbolt",
+          "egg:bestow",
+          "egg:bide",
+          "egg:charge",
+          "egg:disarmingvoice",
+          "egg:doubleslap",
+          "egg:fakeout",
+          "egg:flail",
+          "egg:luckychant",
+          "egg:present",
+          "egg:tickle",
+          "egg:wish",
+          "tm:agility",
+          "tm:alluringvoice",
+          "tm:allyswitch",
+          "tm:bodyslam",
+          "tm:brickbreak",
+          "tm:calmmind",
+          "tm:charge",
+          "tm:chargebeam",
+          "tm:charm",
+          "tm:covet",
+          "tm:dig",
+          "tm:disarmingvoice",
+          "tm:doubleteam",
+          "tm:drainingkiss",
+          "tm:echoedvoice",
+          "tm:eerieimpulse",
+          "tm:electricterrain",
+          "tm:electroball",
+          "tm:electroweb",
+          "tm:encore",
+          "tm:endeavor",
+          "tm:endure",
+          "tm:expandingforce",
+          "tm:facade",
+          "tm:faketears",
+          "tm:fling",
+          "tm:focusblast",
+          "tm:focuspunch",
+          "tm:gigaimpact",
+          "tm:grassknot",
+          "tm:helpinghand",
+          "tm:hyperbeam",
+          "tm:irontail",
+          "tm:knockoff",
+          "tm:laserfocus",
+          "tm:lightscreen",
+          "tm:magiccoat",
+          "tm:magicroom",
+          "tm:magnetrise",
+          "tm:megakick",
+          "tm:megapunch",
+          "tm:nastyplot",
+          "tm:payday",
+          "tm:playrough",
+          "tm:protect",
+          "tm:psychic",
+          "tm:psychicnoise",
+          "tm:psychicterrain",
+          "tm:psyshock",
+          "tm:raindance",
+          "tm:recycle",
+          "tm:reflect",
+          "tm:rest",
+          "tm:reversal",
+          "tm:risingvoltage",
+          "tm:safeguard",
+          "tm:shockwave",
+          "tm:signalbeam",
+          "tm:skillswap",
+          "tm:sleeptalk",
+          "tm:speedswap",
+          "tm:storedpower",
+          "tm:substitute",
+          "tm:surf",
+          "tm:swift",
+          "tm:takedown",
+          "tm:telekinesis",
+          "tm:terablast",
+          "tm:thief",
+          "tm:thunder",
+          "tm:thunderbolt",
+          "tm:thunderpunch",
+          "tm:thunderwave",
+          "tm:trailblaze",
+          "tm:upperhand",
+          "tm:voltswitch",
+          "tm:volttackle",
+          "tm:wildcharge",
+          "tutor:allyswitch",
+          "tutor:covet",
+          "tutor:electroweb",
+          "tutor:endeavor",
+          "tutor:expandingforce",
+          "tutor:focuspunch",
+          "tutor:gigaimpact",
+          "tutor:helpinghand",
+          "tutor:hyperbeam",
+          "tutor:irontail",
+          "tutor:knockoff",
+          "tutor:laserfocus",
+          "tutor:lastresort",
+          "tutor:magiccoat",
+          "tutor:magicroom",
+          "tutor:magnetrise",
+          "tutor:playrough",
+          "tutor:psychic",
+          "tutor:recycle",
+          "tutor:rest",
+          "tutor:risingvoltage",
+          "tutor:shockwave",
+          "tutor:signalbeam",
+          "tutor:skillswap",
+          "tutor:sleeptalk",
+          "tutor:swift",
+          "tutor:telekinesis",
+          "tutor:thunderbolt",
+          "tutor:thunderpunch",
+          "tutor:volttackle",
+          "tutor:wildcharge",
+          "legacy:attract",
+          "legacy:captivate",
+          "legacy:confide",
+          "legacy:counter",
+          "legacy:curse",
+          "legacy:defensecurl",
+          "legacy:detect",
+          "legacy:doubleedge",
+          "legacy:doublekick",
+          "legacy:dynamicpunch",
+          "legacy:frustration",
+          "legacy:futuresight",
+          "legacy:headbutt",
+          "legacy:hiddenpower",
+          "legacy:mimic",
+          "legacy:mudslap",
+          "legacy:naturalgift",
+          "legacy:rage",
+          "legacy:return",
+          "legacy:round",
+          "legacy:secretpower",
+          "legacy:seismictoss",
+          "legacy:skullbash",
+          "legacy:snore",
+          "legacy:submission",
+          "legacy:swagger",
+          "legacy:teleport",
+          "legacy:toxic",
+          "legacy:uproar",
+          "legacy:zapcannon",
+          "special:celebrate",
+          "special:endeavor",
+          "special:extremespeed",
+          "special:fly",
+          "special:followme",
+          "special:happyhour",
+          "special:heartstamp",
+          "special:holdhands",
+          "special:lastresort",
+          "special:refresh",
+          "special:sing",
+          "special:sweetscent",
+          "special:teeterdance",
+          "special:yawn"
+        ],
+        "preEvolution": "pikachu",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    ]
+  }
+}

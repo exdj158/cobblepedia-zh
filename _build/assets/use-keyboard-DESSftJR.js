@@ -1,0 +1,1 @@
+import{f as d}from"./index-Bk9MuPQX.js";function w(e){const i=n=>{e.isDisabled||e.onKeyDown?.(n)},o=n=>{e.isDisabled||e.onKeyUp?.(n)};typeof window<"u"&&(window.addEventListener("keydown",i),window.addEventListener("keyup",o),d(()=>{window.removeEventListener("keydown",i),window.removeEventListener("keyup",o)}))}export{w as u};

@@ -1,0 +1,584 @@
+{
+  "slug": "wurmple",
+  "name": "刺尾虫",
+  "dexNumber": 265,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "bug"
+  ],
+  "abilities": [
+    {
+      "id": "shielddust",
+      "hidden": false,
+      "label": "Shielddust",
+      "slot": "first"
+    },
+    {
+      "id": "runaway",
+      "hidden": true,
+      "label": "Runaway",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "bug"
+  ],
+  "labels": [
+    "gen3"
+  ],
+  "aspects": [],
+  "aliases": [
+    "wurmple",
+    "刺尾虫"
+  ],
+  "maleRatio": 0.5,
+  "height": 3,
+  "weight": 36,
+  "catchRate": 255,
+  "baseExperienceYield": 56,
+  "baseFriendship": 50,
+  "eggCycles": 15,
+  "baseStats": {
+    "hp": 45,
+    "attack": 45,
+    "defence": 35,
+    "special_attack": 20,
+    "special_defence": 30,
+    "speed": 20
+  },
+  "evYield": {
+    "hp": 1,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": null,
+  "evolutions": [
+    {
+      "id": "wurmple_silcoon",
+      "variant": "level_up",
+      "result": {
+        "raw": "silcoon",
+        "slug": "silcoon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "harden"
+      ],
+      "requirementText": [
+        "7级以上",
+        "属性：wurmple cocoon_species=silcoon"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "7级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 7
+          }
+        },
+        {
+          "variant": "properties",
+          "text": "属性：wurmple cocoon_species=silcoon",
+          "raw": {
+            "variant": "properties",
+            "target": "wurmple cocoon_species=silcoon"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "wurmple_silcoon",
+        "variant": "level_up",
+        "result": "silcoon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "harden"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 7
+          },
+          {
+            "variant": "properties",
+            "target": "wurmple cocoon_species=silcoon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wurmple_cascoon",
+      "variant": "level_up",
+      "result": {
+        "raw": "cascoon",
+        "slug": "cascoon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "harden"
+      ],
+      "requirementText": [
+        "7级以上",
+        "属性：wurmple cocoon_species=cascoon"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "7级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 7
+          }
+        },
+        {
+          "variant": "properties",
+          "text": "属性：wurmple cocoon_species=cascoon",
+          "raw": {
+            "variant": "properties",
+            "target": "wurmple cocoon_species=cascoon"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "wurmple_cascoon",
+        "variant": "level_up",
+        "result": "cascoon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "harden"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 7
+          },
+          {
+            "variant": "properties",
+            "target": "wurmple cocoon_species=cascoon"
+          }
+        ]
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "wurmple",
+        "slug": "wurmple",
+        "name": "刺尾虫",
+        "dexNumber": 265,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "silcoon",
+        "slug": "silcoon",
+        "name": "甲壳茧",
+        "dexNumber": 266,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "beautifly",
+        "slug": "beautifly",
+        "name": "狩猎凤蝶",
+        "dexNumber": 267,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "cascoon",
+        "slug": "cascoon",
+        "name": "盾甲茧",
+        "dexNumber": 268,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "dustox",
+        "slug": "dustox",
+        "name": "毒粉蛾",
+        "dexNumber": 269,
+        "formSlug": null,
+        "formName": null
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "cascoon",
+        "toNodeId": "dustox",
+        "fromSlug": "cascoon",
+        "toSlug": "dustox",
+        "method": "level_up",
+        "requirementText": [
+          "10级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "silcoon",
+        "toNodeId": "beautifly",
+        "fromSlug": "silcoon",
+        "toSlug": "beautifly",
+        "method": "level_up",
+        "requirementText": [
+          "10级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "wurmple",
+        "toNodeId": "cascoon",
+        "fromSlug": "wurmple",
+        "toSlug": "cascoon",
+        "method": "level_up",
+        "requirementText": [
+          "7级以上",
+          "属性：wurmple cocoon_species=cascoon"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "wurmple",
+        "toNodeId": "silcoon",
+        "fromSlug": "wurmple",
+        "toSlug": "silcoon",
+        "method": "level_up",
+        "requirementText": [
+          "7级以上",
+          "属性：wurmple cocoon_species=silcoon"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "wurmple"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "15:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 15,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "5:poisonsting",
+      "moveId": "poisonsting",
+      "moveName": "毒针",
+      "type": "poison",
+      "sourceType": "level",
+      "sourceValue": 5,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:skittersmack",
+      "moveId": "skittersmack",
+      "moveName": "爬击",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:skittersmack",
+      "moveId": "skittersmack",
+      "moveName": "爬击",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [],
+  "forms": [],
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "minecraft:string",
+        "quantityRange": "0-1"
+      },
+      {
+        "item": "cobblemon:pecha_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 265,
+    "name": "Wurmple",
+    "primaryType": "bug",
+    "maleRatio": 0.5,
+    "height": 3,
+    "weight": 36,
+    "pokedex": [
+      "cobblemon.species.wurmple.desc"
+    ],
+    "labels": [
+      "gen3"
+    ],
+    "aspects": [],
+    "abilities": [
+      "shielddust",
+      "h:runaway"
+    ],
+    "eggGroups": [
+      "bug"
+    ],
+    "baseStats": {
+      "hp": 45,
+      "attack": 45,
+      "defence": 35,
+      "special_attack": 20,
+      "special_defence": 30,
+      "speed": 20
+    },
+    "evYield": {
+      "hp": 1,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 56,
+    "experienceGroup": "medium_fast",
+    "catchRate": 255,
+    "eggCycles": 15,
+    "baseFriendship": 50,
+    "baseScale": 0.65,
+    "hitbox": {
+      "width": 0.65,
+      "height": 0.75,
+      "fixed": false
+    },
+    "standingEyeHeight": 0.7,
+    "drops": {
+      "amount": 2,
+      "entries": [
+        {
+          "item": "minecraft:string",
+          "quantityRange": "0-1"
+        },
+        {
+          "item": "cobblemon:pecha_berry",
+          "percentage": 2.5
+        }
+      ]
+    },
+    "moves": [
+      "1:tackle",
+      "1:stringshot",
+      "5:poisonsting",
+      "15:bugbite",
+      "tm:bugbite",
+      "tm:electroweb",
+      "tm:skittersmack",
+      "tm:stringshot",
+      "tm:terablast",
+      "tutor:bugbite",
+      "tutor:electroweb",
+      "tutor:skittersmack",
+      "tutor:stringshot",
+      "legacy:snore"
+    ],
+    "evolutions": [
+      {
+        "id": "wurmple_silcoon",
+        "variant": "level_up",
+        "result": "silcoon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "harden"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 7
+          },
+          {
+            "variant": "properties",
+            "target": "wurmple cocoon_species=silcoon"
+          }
+        ]
+      },
+      {
+        "id": "wurmple_cascoon",
+        "variant": "level_up",
+        "result": "cascoon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "harden"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 7
+          },
+          {
+            "variant": "properties",
+            "target": "wurmple cocoon_species=cascoon"
+          }
+        ]
+      }
+    ],
+    "behaviour": {
+      "resting": {
+        "willSleepOnBed": true,
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "moving": {
+        "swim": {
+          "avoidsWater": true
+        }
+      },
+      "combat": {
+        "willDefendSelf": true,
+        "willDefendOwner": true,
+        "willFlee": false
+      }
+    }
+  }
+}

@@ -1,0 +1,2280 @@
+{
+  "weatherball": {
+    "moveId": "weatherball",
+    "moveName": "气象球",
+    "type": "normal",
+    "category": "special",
+    "basePower": 50,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "根据使用时的天气，招式属性和威力会改变。",
+    "description": "Power doubles if a weather condition other than Delta Stream is active, and this move's type changes to match. Ice type during Snow, Water type during Primordial Sea or Rain Dance, Rock type during Sandstorm, and Fire type during Desolate Land or Sunny Day. If the user is holding Utility Umbrella and uses Weather Ball during Primordial Sea, Rain Dance, Desolate Land, or Sunny Day, this move remains Normal type and does not double in power.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。如果有除了乱流外的天气，则该招式的属性为天气对应属性，且威力加倍。\n招式属性和威力变化：\n气象球在变为极巨招式时，虽然在菜单中仅显示为极巨攻击，但是实际使出时会根据当时的天气变化为对应属性的极巨招式或超极巨招式。\n对防弹特性的宝可梦无效。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "bulbasaur",
+        "name": "妙蛙种子",
+        "dexNumber": 1,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "ivysaur",
+        "name": "妙蛙草",
+        "dexNumber": 2,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "venusaur",
+        "name": "妙蛙花",
+        "dexNumber": 3,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "charmander",
+        "name": "小火龙",
+        "dexNumber": 4,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "charmeleon",
+        "name": "火恐龙",
+        "dexNumber": 5,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "charizard",
+        "name": "喷火龙",
+        "dexNumber": 6,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "squirtle",
+        "name": "杰尼龟",
+        "dexNumber": 7,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "wartortle",
+        "name": "卡咪龟",
+        "dexNumber": 8,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "blastoise",
+        "name": "水箭龟",
+        "dexNumber": 9,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "vulpix",
+        "name": "六尾",
+        "dexNumber": 37,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Alola",
+            "slug": "vulpix-alola"
+          }
+        ]
+      },
+      {
+        "slug": "ninetales",
+        "name": "九尾",
+        "dexNumber": 38,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Alola",
+            "slug": "ninetales-alola"
+          }
+        ]
+      },
+      {
+        "slug": "vileplume",
+        "name": "霸王花",
+        "dexNumber": 45,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "poliwag",
+        "name": "蚊香蝌蚪",
+        "dexNumber": 60,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "poliwhirl",
+        "name": "蚊香君",
+        "dexNumber": 61,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "poliwrath",
+        "name": "蚊香泳士",
+        "dexNumber": 62,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "bellsprout",
+        "name": "喇叭芽",
+        "dexNumber": 69,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "weepinbell",
+        "name": "口呆花",
+        "dexNumber": 70,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "victreebel",
+        "name": "大食花",
+        "dexNumber": 71,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "tentacruel",
+        "name": "毒刺水母",
+        "dexNumber": 73,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_3"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "slowpoke",
+        "name": "呆呆兽",
+        "dexNumber": 79,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Galar",
+            "slug": "slowpoke-galar"
+          }
+        ]
+      },
+      {
+        "slug": "slowbro",
+        "name": "呆壳兽",
+        "dexNumber": 80,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Galar",
+            "slug": "slowbro-galar"
+          }
+        ]
+      },
+      {
+        "slug": "seel",
+        "name": "小海狮",
+        "dexNumber": 86,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "dewgong",
+        "name": "白海狮",
+        "dexNumber": 87,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "cloyster",
+        "name": "刺甲贝",
+        "dexNumber": 91,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_3"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "horsea",
+        "name": "墨海马",
+        "dexNumber": 116,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "seadra",
+        "name": "海刺龙",
+        "dexNumber": 117,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lapras",
+        "name": "拉普拉斯",
+        "dexNumber": 131,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "eevee",
+        "name": "伊布",
+        "dexNumber": 133,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "vaporeon",
+        "name": "水伊布",
+        "dexNumber": 134,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "jolteon",
+        "name": "雷伊布",
+        "dexNumber": 135,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "flareon",
+        "name": "火伊布",
+        "dexNumber": 136,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "articuno",
+        "name": "急冻鸟",
+        "dexNumber": 144,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "zapdos",
+        "name": "闪电鸟",
+        "dexNumber": 145,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "moltres",
+        "name": "火焰鸟",
+        "dexNumber": 146,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "dragonair",
+        "name": "哈克龙",
+        "dexNumber": 148,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "dragonite",
+        "name": "快龙",
+        "dexNumber": 149,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "mewtwo",
+        "name": "超梦",
+        "dexNumber": 150,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "mew",
+        "name": "梦幻",
+        "dexNumber": 151,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "meganium",
+        "name": "大竺葵",
+        "dexNumber": 154,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "bellossom",
+        "name": "美丽花",
+        "dexNumber": 182,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "politoed",
+        "name": "蚊香蛙皇",
+        "dexNumber": 186,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "sunkern",
+        "name": "向日种子",
+        "dexNumber": 191,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "sunflora",
+        "name": "向日花怪",
+        "dexNumber": 192,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "espeon",
+        "name": "太阳伊布",
+        "dexNumber": 196,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "umbreon",
+        "name": "月亮伊布",
+        "dexNumber": 197,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "slowking",
+        "name": "呆呆王",
+        "dexNumber": 199,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Galar",
+            "slug": "slowking-galar"
+          }
+        ]
+      },
+      {
+        "slug": "delibird",
+        "name": "信使鸟",
+        "dexNumber": 225,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "kingdra",
+        "name": "刺龙王",
+        "dexNumber": 230,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "raikou",
+        "name": "雷公",
+        "dexNumber": 243,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "entei",
+        "name": "炎帝",
+        "dexNumber": 244,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "suicune",
+        "name": "水君",
+        "dexNumber": 245,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lugia",
+        "name": "洛奇亚",
+        "dexNumber": 249,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "hooh",
+        "name": "凤王",
+        "dexNumber": 250,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "celebi",
+        "name": "时拉比",
+        "dexNumber": 251,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "swampert",
+        "name": "巨沼怪",
+        "dexNumber": 260,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lotad",
+        "name": "莲叶童子",
+        "dexNumber": 270,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lombre",
+        "name": "莲帽小童",
+        "dexNumber": 271,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "ludicolo",
+        "name": "乐天河童",
+        "dexNumber": 272,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "nuzleaf",
+        "name": "长鼻叶",
+        "dexNumber": 274,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "shiftry",
+        "name": "狡猾天狗",
+        "dexNumber": 275,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "pelipper",
+        "name": "大嘴鸥",
+        "dexNumber": 279,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "flying",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "masquerain",
+        "name": "雨翅蛾",
+        "dexNumber": 284,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "bug",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "roselia",
+        "name": "毒蔷薇",
+        "dexNumber": 315,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "wailmer",
+        "name": "吼吼鲸",
+        "dexNumber": 320,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_2"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "wailord",
+        "name": "吼鲸王",
+        "dexNumber": 321,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_2"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "torkoal",
+        "name": "煤炭龟",
+        "dexNumber": 324,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "altaria",
+        "name": "七夕青鸟",
+        "dexNumber": 334,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "flying"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lunatone",
+        "name": "月石",
+        "dexNumber": 337,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "mineral"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "solrock",
+        "name": "太阳岩",
+        "dexNumber": 338,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "mineral"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "whiscash",
+        "name": "鲶鱼王",
+        "dexNumber": 340,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_2"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "milotic",
+        "name": "美纳斯",
+        "dexNumber": 350,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "castform",
+        "name": "飘浮泡泡",
+        "dexNumber": 351,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "amorphous",
+          "fairy"
+        ],
+        "levelUpLevels": [
+          25
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "snorunt",
+        "name": "雪童子",
+        "dexNumber": 361,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "mineral"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "glalie",
+        "name": "冰鬼护",
+        "dexNumber": 362,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "mineral"
+        ],
+        "levelUpLevels": [
+          54
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "latias",
+        "name": "拉帝亚斯",
+        "dexNumber": 380,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "latios",
+        "name": "拉帝欧斯",
+        "dexNumber": 381,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "piplup",
+        "name": "波加曼",
+        "dexNumber": 393,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "prinplup",
+        "name": "波皇子",
+        "dexNumber": 394,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "empoleon",
+        "name": "帝王拿波",
+        "dexNumber": 395,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "budew",
+        "name": "含羞苞",
+        "dexNumber": 406,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "roserade",
+        "name": "罗丝雷朵",
+        "dexNumber": 407,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "cherubi",
+        "name": "樱花宝",
+        "dexNumber": 420,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "cherrim",
+        "name": "樱花儿",
+        "dexNumber": 421,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Sunshine",
+            "slug": "cherrim-sunshine"
+          }
+        ]
+      },
+      {
+        "slug": "gastrodon",
+        "name": "海兔兽",
+        "dexNumber": 423,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "amorphous",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "drifloon",
+        "name": "飘飘球",
+        "dexNumber": 425,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "amorphous"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "drifblim",
+        "name": "随风球",
+        "dexNumber": 426,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "amorphous"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "bronzong",
+        "name": "青铜钟",
+        "dexNumber": 437,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "mineral"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "hippopotas",
+        "name": "沙河马",
+        "dexNumber": 449,
+        "methods": [
+          "legacy"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "hippowdon",
+        "name": "河马兽",
+        "dexNumber": 450,
+        "methods": [
+          "legacy"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "snover",
+        "name": "雪笠怪",
+        "dexNumber": 459,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "abomasnow",
+        "name": "暴雪王",
+        "dexNumber": 460,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "grass",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "electivire",
+        "name": "电击魔兽",
+        "dexNumber": 466,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "magmortar",
+        "name": "鸭嘴炎兽",
+        "dexNumber": 467,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "leafeon",
+        "name": "叶伊布",
+        "dexNumber": 470,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "glaceon",
+        "name": "冰伊布",
+        "dexNumber": 471,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "froslass",
+        "name": "雪妖女",
+        "dexNumber": 478,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "mineral"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "phione",
+        "name": "霏欧纳",
+        "dexNumber": 489,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "manaphy",
+        "name": "玛纳霏",
+        "dexNumber": 490,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "fairy",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "gigalith",
+        "name": "庞岩怪",
+        "dexNumber": 526,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "mineral"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "tympole",
+        "name": "圆蝌蚪",
+        "dexNumber": 535,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "palpitoad",
+        "name": "蓝蟾蜍",
+        "dexNumber": 536,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "seismitoad",
+        "name": "蟾蜍王",
+        "dexNumber": 537,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lilligant",
+        "name": "裙儿小姐",
+        "dexNumber": 549,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Hisui",
+            "slug": "lilligant-hisui"
+          }
+        ]
+      },
+      {
+        "slug": "maractus",
+        "name": "沙铃仙人掌",
+        "dexNumber": 556,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "swanna",
+        "name": "舞天鹅",
+        "dexNumber": 581,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "flying",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "vanilluxe",
+        "name": "双倍多多冰",
+        "dexNumber": 584,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "mineral"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "tornadus",
+        "name": "龙卷云",
+        "dexNumber": 641,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "thundurus",
+        "name": "雷电云",
+        "dexNumber": 642,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "reshiram",
+        "name": "莱希拉姆",
+        "dexNumber": 643,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "zekrom",
+        "name": "捷克罗姆",
+        "dexNumber": 644,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "landorus",
+        "name": "土地云",
+        "dexNumber": 645,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "kyurem",
+        "name": "酋雷姆",
+        "dexNumber": 646,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Black",
+            "slug": "kyurem-black"
+          },
+          {
+            "name": "White",
+            "slug": "kyurem-white"
+          }
+        ]
+      },
+      {
+        "slug": "greninja",
+        "name": "甲贺忍蛙",
+        "dexNumber": 658,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "vivillon",
+        "name": "彩粉蝶",
+        "dexNumber": 666,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "bug"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "clauncher",
+        "name": "铁臂枪虾",
+        "dexNumber": 692,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1",
+          "water_3"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "clawitzer",
+        "name": "钢炮臂虾",
+        "dexNumber": 693,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1",
+          "water_3"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "heliolisk",
+        "name": "光电伞蜥",
+        "dexNumber": 695,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "amaura",
+        "name": "冰雪龙",
+        "dexNumber": 698,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "aurorus",
+        "name": "冰雪巨龙",
+        "dexNumber": 699,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "sylveon",
+        "name": "仙子伊布",
+        "dexNumber": 700,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "goodra",
+        "name": "黏美龙",
+        "dexNumber": 706,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "dragon"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Hisui",
+            "slug": "goodra-hisui"
+          }
+        ]
+      },
+      {
+        "slug": "volcanion",
+        "name": "波尔凯尼恩",
+        "dexNumber": 721,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          12
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "primarina",
+        "name": "西狮海壬",
+        "dexNumber": 730,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "fomantis",
+        "name": "伪螳草",
+        "dexNumber": 753,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lurantis",
+        "name": "兰螳花",
+        "dexNumber": 754,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "shiinotic",
+        "name": "灯罩夜菇",
+        "dexNumber": 756,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "raboot",
+        "name": "腾蹴小将",
+        "dexNumber": 814,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "human_like"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "cinderace",
+        "name": "闪焰王牌",
+        "dexNumber": 815,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "human_like"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "sobble",
+        "name": "泪眼蜥",
+        "dexNumber": 816,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "drizzile",
+        "name": "变涩蜥",
+        "dexNumber": 817,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "inteleon",
+        "name": "千面避役",
+        "dexNumber": 818,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "eldegoss",
+        "name": "白蓬蓬",
+        "dexNumber": 830,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "cramorant",
+        "name": "古月鸟",
+        "dexNumber": 845,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "flying",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "frosmoth",
+        "name": "雪绒蛾",
+        "dexNumber": 873,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "bug"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "eiscue",
+        "name": "冰砌鹅",
+        "dexNumber": 875,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "field",
+          "water_1"
+        ],
+        "levelUpLevels": [
+          12
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "enamorus",
+        "name": "眷恋云",
+        "dexNumber": 905,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "smoliv",
+        "name": "迷你芙",
+        "dexNumber": 928,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "dolliv",
+        "name": "奥利纽",
+        "dexNumber": 929,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "arboliva",
+        "name": "奥利瓦",
+        "dexNumber": 930,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "armarouge",
+        "name": "红莲铠骑",
+        "dexNumber": 936,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "tadbulb",
+        "name": "光蚪仔",
+        "dexNumber": 938,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [
+          36
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "bellibolt",
+        "name": "电肚蛙",
+        "dexNumber": 939,
+        "methods": [
+          "level",
+          "tm"
+        ],
+        "eggGroups": [
+          "water_1"
+        ],
+        "levelUpLevels": [
+          36
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "wattrel",
+        "name": "电海燕",
+        "dexNumber": 940,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "flying",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "kilowattrel",
+        "name": "大电海燕",
+        "dexNumber": 941,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "flying",
+          "water_1"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "rellor",
+        "name": "虫滚泥",
+        "dexNumber": 953,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "bug"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "rabsca",
+        "name": "虫甲圣",
+        "dexNumber": 954,
+        "methods": [
+          "egg",
+          "tm"
+        ],
+        "eggGroups": [
+          "bug"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "walkingwake",
+        "name": "波荡水",
+        "dexNumber": 1009,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "gougingfire",
+        "name": "破空焰",
+        "dexNumber": 1020,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "ragingbolt",
+        "name": "猛雷鼓",
+        "dexNumber": 1021,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "terapagos",
+        "name": "太乐巴戈斯",
+        "dexNumber": 1024,
+        "methods": [
+          "tm"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

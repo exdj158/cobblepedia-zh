@@ -1,0 +1,665 @@
+{
+  "slug": "metapod",
+  "name": "铁甲蛹",
+  "dexNumber": 11,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "bug"
+  ],
+  "abilities": [
+    {
+      "id": "shedskin",
+      "hidden": false,
+      "label": "Shedskin",
+      "slot": "first"
+    },
+    {
+      "id": "shedskin",
+      "hidden": true,
+      "label": "Shedskin",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "bug"
+  ],
+  "labels": [
+    "gen1"
+  ],
+  "aspects": [],
+  "aliases": [
+    "metapod",
+    "铁甲蛹"
+  ],
+  "maleRatio": 0.5,
+  "height": 7,
+  "weight": 99,
+  "catchRate": 120,
+  "baseExperienceYield": 72,
+  "baseFriendship": 50,
+  "eggCycles": 15,
+  "baseStats": {
+    "hp": 50,
+    "attack": 20,
+    "defence": 55,
+    "special_attack": 25,
+    "special_defence": 25,
+    "speed": 30
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 2,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": {
+    "raw": "caterpie",
+    "slug": "caterpie",
+    "aspectTokens": []
+  },
+  "evolutions": [
+    {
+      "id": "metapod_butterfree",
+      "variant": "level_up",
+      "result": {
+        "raw": "butterfree",
+        "slug": "butterfree",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "gust"
+      ],
+      "requirementText": [
+        "10级以上"
+      ],
+      "requirementItemIds": [
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "10级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 10
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "metapod_butterfree",
+        "variant": "level_up",
+        "result": "butterfree",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "gust"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 10
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "caterpie",
+        "slug": "caterpie",
+        "name": "绿毛虫",
+        "dexNumber": 10,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "metapod",
+        "slug": "metapod",
+        "name": "铁甲蛹",
+        "dexNumber": 11,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "butterfree",
+        "slug": "butterfree",
+        "name": "巴大蝶",
+        "dexNumber": 12,
+        "formSlug": null,
+        "formName": null
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "caterpie",
+        "toNodeId": "metapod",
+        "fromSlug": "caterpie",
+        "toSlug": "metapod",
+        "method": "level_up",
+        "requirementText": [
+          "7级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "metapod",
+        "toNodeId": "butterfree",
+        "fromSlug": "metapod",
+        "toSlug": "butterfree",
+        "method": "level_up",
+        "requirementText": [
+          "10级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "caterpie"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "1:harden",
+      "moveId": "harden",
+      "moveName": "变硬",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irondefense",
+      "moveId": "irondefense",
+      "moveName": "铁壁",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irondefense",
+      "moveId": "irondefense",
+      "moveName": "铁壁",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "metapod-1",
+      "sourceFile": "0011_metapod.json",
+      "pokemon": {
+        "raw": "metapod",
+        "slug": "metapod",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-21",
+      "levelMin": 7,
+      "levelMax": 21,
+      "weight": 2,
+      "presets": [
+        "natural",
+        "foliage",
+        "treetop"
+      ],
+      "biomeHints": [
+        "Is Forest",
+        "Cherry Grove",
+        "Is Plains",
+        "Plains",
+        "Sunflower Plains",
+        "Skyroot Forest"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural",
+          "#cobblemon:trees"
+        ],
+        "neededNearbyBlocks": [
+          "#minecraft:leaves",
+          "#c:leaves"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_forest",
+          "#cobblemon:is_plains",
+          "aether:skyroot_forest",
+          "aether:skyroot_woodland"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:is_freezing",
+          "#cobblemon:is_spooky"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "metapod-1",
+        "pokemon": "metapod",
+        "presets": [
+          "natural",
+          "foliage",
+          "treetop"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "7-21",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_forest",
+            "#cobblemon:is_plains",
+            "aether:skyroot_forest",
+            "aether:skyroot_woodland"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_freezing",
+            "#cobblemon:is_spooky"
+          ]
+        }
+      }
+    },
+    {
+      "id": "metapod-valencian-2",
+      "sourceFile": "0011_metapod.json",
+      "pokemon": {
+        "raw": "metapod valencian",
+        "slug": "metapod",
+        "aspectTokens": [
+          "valencian"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-21",
+      "levelMin": 7,
+      "levelMax": 21,
+      "weight": 2,
+      "presets": [
+        "natural",
+        "treetop"
+      ],
+      "biomeHints": [
+        "Is Jungle",
+        "Is Tropical Island",
+        "Tropics",
+        "Tropical Beach"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural",
+          "#cobblemon:trees"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_jungle",
+          "#cobblemon:is_tropical_island"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "metapod-valencian-2",
+        "pokemon": "metapod valencian",
+        "presets": [
+          "natural",
+          "treetop"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "7-21",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_jungle",
+            "#cobblemon:is_tropical_island"
+          ]
+        }
+      }
+    },
+    {
+      "id": "metapod-valencian-3",
+      "sourceFile": "0011_metapod.json",
+      "pokemon": {
+        "raw": "metapod valencian",
+        "slug": "metapod",
+        "aspectTokens": [
+          "valencian"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-21",
+      "levelMin": 7,
+      "levelMax": 21,
+      "weight": 1,
+      "presets": [],
+      "biomeHints": [
+        "Floral Meadow"
+      ],
+      "condition": {
+        "biomes": [
+          "the_bumblezone:floral_meadow"
+        ]
+      },
+      "anticondition": {
+        "structures": [
+          "#the_bumblezone:sempiternal_sanctums"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "metapod-valencian-3",
+        "pokemon": "metapod valencian",
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "7-21",
+        "weight": 1,
+        "condition": {
+          "biomes": [
+            "the_bumblezone:floral_meadow"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#the_bumblezone:sempiternal_sanctums"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [],
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "minecraft:string",
+        "quantityRange": "0-2"
+      },
+      {
+        "item": "cobblemon:wepear_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 11,
+    "name": "Metapod",
+    "primaryType": "bug",
+    "maleRatio": 0.5,
+    "height": 7,
+    "weight": 99,
+    "pokedex": [
+      "cobblemon.species.metapod.desc"
+    ],
+    "labels": [
+      "gen1"
+    ],
+    "aspects": [],
+    "abilities": [
+      "shedskin",
+      "h:shedskin"
+    ],
+    "eggGroups": [
+      "bug"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 20,
+      "defence": 55,
+      "special_attack": 25,
+      "special_defence": 25,
+      "speed": 30
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 2,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 72,
+    "experienceGroup": "medium_fast",
+    "catchRate": 120,
+    "eggCycles": 15,
+    "baseFriendship": 50,
+    "features": [
+      "valencian"
+    ],
+    "baseScale": 0.8,
+    "hitbox": {
+      "width": 0.8,
+      "height": 0.8,
+      "fixed": false
+    },
+    "behaviour": {
+      "resting": {
+        "canSleep": true,
+        "light": "0-4",
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "moving": {
+        "walk": {
+          "canWalk": false
+        },
+        "swim": {
+          "canSwimInWater": false,
+          "avoidsWater": true
+        },
+        "canLook": false
+      },
+      "herd": {
+        "maxSize": "9"
+      },
+      "combat": {
+        "willFlee": false
+      }
+    },
+    "drops": {
+      "amount": 3,
+      "entries": [
+        {
+          "item": "minecraft:string",
+          "quantityRange": "0-2"
+        },
+        {
+          "item": "cobblemon:wepear_berry",
+          "percentage": 2.5
+        }
+      ]
+    },
+    "moves": [
+      "1:harden",
+      "1:tackle",
+      "tm:bugbite",
+      "tm:electroweb",
+      "tm:irondefense",
+      "tm:stringshot",
+      "tm:terablast",
+      "tutor:bugbite",
+      "tutor:electroweb",
+      "tutor:irondefense",
+      "tutor:stringshot",
+      "legacy:snore"
+    ],
+    "preEvolution": "caterpie",
+    "evolutions": [
+      {
+        "id": "metapod_butterfree",
+        "variant": "level_up",
+        "result": "butterfree",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "gust"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 10
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

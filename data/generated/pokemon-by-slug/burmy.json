@@ -1,0 +1,1321 @@
+{
+  "slug": "burmy",
+  "name": "结草儿",
+  "dexNumber": 412,
+  "implemented": false,
+  "isBaseCobblemonImplemented": false,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "unresolved",
+  "types": [
+    "bug"
+  ],
+  "abilities": [
+    {
+      "id": "shedskin",
+      "hidden": false,
+      "label": "Shedskin",
+      "slot": "first"
+    },
+    {
+      "id": "overcoat",
+      "hidden": true,
+      "label": "Overcoat",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "bug"
+  ],
+  "labels": [
+    "gen4"
+  ],
+  "aspects": [
+    "plant-cloak"
+  ],
+  "aliases": [
+    "burmy",
+    "sandy",
+    "trash",
+    "垃圾蓑衣",
+    "砂土蓑衣",
+    "结草儿",
+    "结草儿 sandy",
+    "结草儿 trash",
+    "结草儿 垃圾蓑衣",
+    "结草儿 砂土蓑衣"
+  ],
+  "maleRatio": 0.5,
+  "height": 2,
+  "weight": 34,
+  "catchRate": 120,
+  "baseExperienceYield": 45,
+  "baseFriendship": 50,
+  "eggCycles": 15,
+  "baseStats": {
+    "hp": 40,
+    "attack": 29,
+    "defence": 45,
+    "special_attack": 29,
+    "special_defence": 45,
+    "speed": 36
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 1,
+    "speed": 0
+  },
+  "preEvolution": null,
+  "evolutions": [
+    {
+      "id": "burmy_wormadam",
+      "variant": "level_up",
+      "result": {
+        "raw": "wormadam",
+        "slug": "wormadam",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "quiverdance"
+      ],
+      "requirementText": [
+        "20级以上",
+        "仅限雌性"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "20级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 20
+          }
+        },
+        {
+          "variant": "properties",
+          "text": "仅限雌性",
+          "raw": {
+            "variant": "properties",
+            "target": "gender=female"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "burmy_wormadam",
+        "variant": "level_up",
+        "result": "wormadam",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "quiverdance"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 20
+          },
+          {
+            "variant": "properties",
+            "target": "gender=female"
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "burmy_mothim",
+      "variant": "level_up",
+      "result": {
+        "raw": "mothim",
+        "slug": "mothim",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "quiverdance"
+      ],
+      "requirementText": [
+        "20级以上",
+        "仅限雄性"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "20级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 20
+          }
+        },
+        {
+          "variant": "properties",
+          "text": "仅限雄性",
+          "raw": {
+            "variant": "properties",
+            "target": "gender=male"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "burmy_mothim",
+        "variant": "level_up",
+        "result": "mothim",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "quiverdance"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 20
+          },
+          {
+            "variant": "properties",
+            "target": "gender=male"
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "burmy",
+        "slug": "burmy",
+        "name": "结草儿",
+        "dexNumber": 412,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "burmy-trash",
+        "slug": "burmy",
+        "name": "结草儿",
+        "dexNumber": 412,
+        "formSlug": "burmy-trash",
+        "formName": "垃圾蓑衣"
+      },
+      {
+        "nodeId": "burmy-sandy",
+        "slug": "burmy",
+        "name": "结草儿",
+        "dexNumber": 412,
+        "formSlug": "burmy-sandy",
+        "formName": "砂土蓑衣"
+      },
+      {
+        "nodeId": "wormadam",
+        "slug": "wormadam",
+        "name": "结草贵妇",
+        "dexNumber": 413,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "mothim",
+        "slug": "mothim",
+        "name": "绅士蛾",
+        "dexNumber": 414,
+        "formSlug": null,
+        "formName": null
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "burmy",
+        "toNodeId": "mothim",
+        "fromSlug": "burmy",
+        "toSlug": "mothim",
+        "method": "level_up",
+        "requirementText": [
+          "20级以上",
+          "仅限雄性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "burmy",
+        "toNodeId": "wormadam",
+        "fromSlug": "burmy",
+        "toSlug": "wormadam",
+        "method": "level_up",
+        "requirementText": [
+          "20级以上",
+          "仅限雌性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "burmy-sandy",
+        "toNodeId": "mothim",
+        "fromSlug": "burmy",
+        "toSlug": "mothim",
+        "method": "level_up",
+        "requirementText": [
+          "20级以上",
+          "仅限雄性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "burmy-sandy",
+        "toNodeId": "wormadam",
+        "fromSlug": "burmy",
+        "toSlug": "wormadam",
+        "method": "level_up",
+        "requirementText": [
+          "20级以上",
+          "仅限雌性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "burmy-trash",
+        "toNodeId": "mothim",
+        "fromSlug": "burmy",
+        "toSlug": "mothim",
+        "method": "level_up",
+        "requirementText": [
+          "20级以上",
+          "仅限雄性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "burmy-trash",
+        "toNodeId": "wormadam",
+        "fromSlug": "burmy",
+        "toSlug": "wormadam",
+        "method": "level_up",
+        "requirementText": [
+          "20级以上",
+          "仅限雌性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "burmy",
+      "burmy-trash",
+      "burmy-sandy"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "15:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 15,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "20:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 20,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "10:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 10,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [],
+  "forms": [
+    {
+      "name": "砂土蓑衣",
+      "slug": "burmy-sandy",
+      "aspects": [
+        "sandy-cloak"
+      ],
+      "labels": [
+        "gen4"
+      ],
+      "types": [
+        "bug"
+      ],
+      "maleRatio": 0.5,
+      "height": 2,
+      "weight": 34,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {},
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [],
+      "moves": [],
+      "evolutions": [
+        {
+          "id": "burmy_wormadam",
+          "variant": "level_up",
+          "result": {
+            "raw": "wormadam",
+            "slug": "wormadam",
+            "aspectTokens": []
+          },
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "quiverdance"
+          ],
+          "requirementText": [
+            "20级以上",
+            "仅限雌性"
+          ],
+          "requirementItemIds": [
+            null,
+            null
+          ],
+          "requirements": [
+            {
+              "variant": "level",
+              "text": "20级以上",
+              "raw": {
+                "variant": "level",
+                "minLevel": 20
+              }
+            },
+            {
+              "variant": "properties",
+              "text": "仅限雌性",
+              "raw": {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            }
+          ],
+          "requiredContext": null,
+          "fromForm": "Sandy",
+          "raw": {
+            "id": "burmy_wormadam",
+            "variant": "level_up",
+            "result": "wormadam",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "burmy_mothim",
+          "variant": "level_up",
+          "result": {
+            "raw": "mothim",
+            "slug": "mothim",
+            "aspectTokens": []
+          },
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "quiverdance"
+          ],
+          "requirementText": [
+            "20级以上",
+            "仅限雄性"
+          ],
+          "requirementItemIds": [
+            null,
+            null
+          ],
+          "requirements": [
+            {
+              "variant": "level",
+              "text": "20级以上",
+              "raw": {
+                "variant": "level",
+                "minLevel": 20
+              }
+            },
+            {
+              "variant": "properties",
+              "text": "仅限雄性",
+              "raw": {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            }
+          ],
+          "requiredContext": null,
+          "fromForm": "Sandy",
+          "raw": {
+            "id": "burmy_mothim",
+            "variant": "level_up",
+            "result": "mothim",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "raw": {
+        "name": "Sandy",
+        "primaryType": "bug",
+        "maleRatio": 0.5,
+        "height": 2,
+        "weight": 34,
+        "pokedex": [
+          "cobblemon.species.burmy-sandy.desc"
+        ],
+        "labels": [
+          "gen4"
+        ],
+        "aspects": [
+          "sandy-cloak"
+        ],
+        "evolutions": [
+          {
+            "id": "burmy_wormadam",
+            "variant": "level_up",
+            "result": "wormadam",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "burmy_mothim",
+            "variant": "level_up",
+            "result": "mothim",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        ],
+        "battleOnly": false
+      }
+    },
+    {
+      "name": "垃圾蓑衣",
+      "slug": "burmy-trash",
+      "aspects": [
+        "trash-cloak"
+      ],
+      "labels": [
+        "gen4"
+      ],
+      "types": [
+        "bug"
+      ],
+      "maleRatio": 0.5,
+      "height": 2,
+      "weight": 34,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {},
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [],
+      "moves": [],
+      "evolutions": [
+        {
+          "id": "burmy_wormadam",
+          "variant": "level_up",
+          "result": {
+            "raw": "wormadam",
+            "slug": "wormadam",
+            "aspectTokens": []
+          },
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "quiverdance"
+          ],
+          "requirementText": [
+            "20级以上",
+            "仅限雌性"
+          ],
+          "requirementItemIds": [
+            null,
+            null
+          ],
+          "requirements": [
+            {
+              "variant": "level",
+              "text": "20级以上",
+              "raw": {
+                "variant": "level",
+                "minLevel": 20
+              }
+            },
+            {
+              "variant": "properties",
+              "text": "仅限雌性",
+              "raw": {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            }
+          ],
+          "requiredContext": null,
+          "fromForm": "Trash",
+          "raw": {
+            "id": "burmy_wormadam",
+            "variant": "level_up",
+            "result": "wormadam",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "burmy_mothim",
+          "variant": "level_up",
+          "result": {
+            "raw": "mothim",
+            "slug": "mothim",
+            "aspectTokens": []
+          },
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "quiverdance"
+          ],
+          "requirementText": [
+            "20级以上",
+            "仅限雄性"
+          ],
+          "requirementItemIds": [
+            null,
+            null
+          ],
+          "requirements": [
+            {
+              "variant": "level",
+              "text": "20级以上",
+              "raw": {
+                "variant": "level",
+                "minLevel": 20
+              }
+            },
+            {
+              "variant": "properties",
+              "text": "仅限雄性",
+              "raw": {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            }
+          ],
+          "requiredContext": null,
+          "fromForm": "Trash",
+          "raw": {
+            "id": "burmy_mothim",
+            "variant": "level_up",
+            "result": "mothim",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "raw": {
+        "name": "Trash",
+        "primaryType": "bug",
+        "maleRatio": 0.5,
+        "height": 2,
+        "weight": 34,
+        "pokedex": [
+          "cobblemon.species.burmy-trash.desc"
+        ],
+        "labels": [
+          "gen4"
+        ],
+        "aspects": [
+          "trash-cloak"
+        ],
+        "evolutions": [
+          {
+            "id": "burmy_wormadam",
+            "variant": "level_up",
+            "result": "wormadam",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "burmy_mothim",
+            "variant": "level_up",
+            "result": "mothim",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        ],
+        "battleOnly": false
+      }
+    }
+  ],
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "minecraft:string",
+        "quantityRange": "0-1"
+      },
+      {
+        "item": "cobblemon:occa_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "nationalPokedexNumber": 412,
+    "name": "Burmy",
+    "primaryType": "bug",
+    "maleRatio": 0.5,
+    "height": 2,
+    "weight": 34,
+    "pokedex": [
+      "cobblemon.species.burmy.desc"
+    ],
+    "labels": [
+      "gen4"
+    ],
+    "aspects": [
+      "plant-cloak"
+    ],
+    "abilities": [
+      "shedskin",
+      "h:overcoat"
+    ],
+    "eggGroups": [
+      "bug"
+    ],
+    "baseStats": {
+      "hp": 40,
+      "attack": 29,
+      "defence": 45,
+      "special_attack": 29,
+      "special_defence": 45,
+      "speed": 36
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 1,
+      "speed": 0
+    },
+    "baseExperienceYield": 45,
+    "experienceGroup": "medium_fast",
+    "catchRate": 120,
+    "eggCycles": 15,
+    "baseFriendship": 50,
+    "baseScale": 1,
+    "hitbox": {
+      "width": 1,
+      "height": 1,
+      "fixed": false
+    },
+    "drops": {
+      "amount": 2,
+      "entries": [
+        {
+          "item": "minecraft:string",
+          "quantityRange": "0-1"
+        },
+        {
+          "item": "cobblemon:occa_berry",
+          "percentage": 2.5
+        }
+      ]
+    },
+    "moves": [
+      "10:tackle",
+      "15:bugbite",
+      "20:stringshot",
+      "tm:bugbite",
+      "tm:electroweb",
+      "tm:stringshot",
+      "tm:terablast",
+      "tutor:bugbite",
+      "tutor:electroweb",
+      "tutor:stringshot",
+      "legacy:hiddenpower",
+      "legacy:protect",
+      "legacy:snore"
+    ],
+    "evolutions": [
+      {
+        "id": "burmy_wormadam",
+        "variant": "level_up",
+        "result": "wormadam",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "quiverdance"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 20
+          },
+          {
+            "variant": "properties",
+            "target": "gender=female"
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "burmy_mothim",
+        "variant": "level_up",
+        "result": "mothim",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "quiverdance"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 20
+          },
+          {
+            "variant": "properties",
+            "target": "gender=male"
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    ],
+    "forms": [
+      {
+        "name": "Sandy",
+        "primaryType": "bug",
+        "maleRatio": 0.5,
+        "height": 2,
+        "weight": 34,
+        "pokedex": [
+          "cobblemon.species.burmy-sandy.desc"
+        ],
+        "labels": [
+          "gen4"
+        ],
+        "aspects": [
+          "sandy-cloak"
+        ],
+        "evolutions": [
+          {
+            "id": "burmy_wormadam",
+            "variant": "level_up",
+            "result": "wormadam",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "burmy_mothim",
+            "variant": "level_up",
+            "result": "mothim",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        ],
+        "battleOnly": false
+      },
+      {
+        "name": "Trash",
+        "primaryType": "bug",
+        "maleRatio": 0.5,
+        "height": 2,
+        "weight": 34,
+        "pokedex": [
+          "cobblemon.species.burmy-trash.desc"
+        ],
+        "labels": [
+          "gen4"
+        ],
+        "aspects": [
+          "trash-cloak"
+        ],
+        "evolutions": [
+          {
+            "id": "burmy_wormadam",
+            "variant": "level_up",
+            "result": "wormadam",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=female"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "burmy_mothim",
+            "variant": "level_up",
+            "result": "mothim",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "quiverdance"
+            ],
+            "requirements": [
+              {
+                "variant": "level",
+                "minLevel": 20
+              },
+              {
+                "variant": "properties",
+                "target": "gender=male"
+              }
+            ],
+            "drops": {
+              "amount": 1,
+              "entries": [
+                {
+                  "type": "evolution",
+                  "item": "cobblemon:shed_shell",
+                  "percentage": 100,
+                  "requirements": []
+                }
+              ]
+            }
+          }
+        ],
+        "battleOnly": false
+      }
+    ],
+    "behaviour": {
+      "resting": {
+        "willSleepOnBed": true,
+        "times": [
+          "day"
+        ],
+        "drowsyChance": 0.0033,
+        "rouseChance": 0.0042
+      },
+      "moving": {
+        "walk": {
+          "canWalk": false
+        },
+        "swim": {
+          "avoidsWater": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3384 @@
+{
+  "slug": "arcanine",
+  "name": "风速狗",
+  "dexNumber": 59,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "fire"
+  ],
+  "abilities": [
+    {
+      "id": "intimidate",
+      "hidden": false,
+      "label": "Intimidate",
+      "slot": "first"
+    },
+    {
+      "id": "flashfire",
+      "hidden": false,
+      "label": "Flashfire",
+      "slot": "second"
+    },
+    {
+      "id": "justified",
+      "hidden": true,
+      "label": "Justified",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "field"
+  ],
+  "labels": [
+    "gen1",
+    "kantonian_form"
+  ],
+  "aspects": [],
+  "aliases": [
+    "arcanine",
+    "hisui",
+    "洗翠的样子",
+    "风速狗",
+    "风速狗 hisui",
+    "风速狗 洗翠的样子"
+  ],
+  "maleRatio": 0.75,
+  "height": 19,
+  "weight": 1550,
+  "catchRate": 75,
+  "baseExperienceYield": 194,
+  "baseFriendship": 50,
+  "eggCycles": 20,
+  "baseStats": {
+    "hp": 90,
+    "attack": 110,
+    "defence": 80,
+    "special_attack": 100,
+    "special_defence": 80,
+    "speed": 95
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 2,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": {
+    "raw": "growlithe",
+    "slug": "growlithe",
+    "aspectTokens": []
+  },
+  "evolutions": [],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "growlithe",
+        "slug": "growlithe",
+        "name": "卡蒂狗",
+        "dexNumber": 58,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "growlithe-hisui",
+        "slug": "growlithe",
+        "name": "卡蒂狗",
+        "dexNumber": 58,
+        "formSlug": "growlithe-hisui",
+        "formName": "洗翠的样子"
+      },
+      {
+        "nodeId": "arcanine",
+        "slug": "arcanine",
+        "name": "风速狗",
+        "dexNumber": 59,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "arcanine-hisui",
+        "slug": "arcanine",
+        "name": "风速狗",
+        "dexNumber": 59,
+        "formSlug": "arcanine-hisui",
+        "formName": "洗翠的样子"
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "growlithe",
+        "toNodeId": "arcanine",
+        "fromSlug": "growlithe",
+        "toSlug": "arcanine",
+        "method": "item_interact",
+        "requirementText": [
+          "使用火之石"
+        ],
+        "requirementItemIds": [
+          "fire_stone"
+        ]
+      },
+      {
+        "fromNodeId": "growlithe-hisui",
+        "toNodeId": "arcanine-hisui",
+        "fromSlug": "growlithe",
+        "toSlug": "arcanine",
+        "method": "item_interact",
+        "requirementText": [
+          "使用火之石"
+        ],
+        "requirementItemIds": [
+          "fire_stone"
+        ]
+      }
+    ],
+    "roots": [
+      "growlithe",
+      "growlithe-hisui"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "1:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:retaliate",
+      "moveId": "retaliate",
+      "moveName": "报仇",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:retaliate",
+      "moveId": "retaliate",
+      "moveName": "报仇",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:return",
+      "moveId": "return",
+      "moveName": "报恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:morningsun",
+      "moveId": "morningsun",
+      "moveName": "晨光",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:ragingfury",
+      "moveId": "ragingfury",
+      "moveName": "大愤慨",
+      "type": "fire",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:thrash",
+      "moveId": "thrash",
+      "moveName": "大闹一番",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sunnyday",
+      "moveId": "sunnyday",
+      "moveName": "大晴天",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:snarl",
+      "moveId": "snarl",
+      "moveName": "大声咆哮",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:snarl",
+      "moveId": "snarl",
+      "moveName": "大声咆哮",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:fireblast",
+      "moveId": "fireblast",
+      "moveName": "大字爆炎",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:leer",
+      "moveId": "leer",
+      "moveName": "瞪眼",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:doublekick",
+      "moveId": "doublekick",
+      "moveName": "二连踢",
+      "type": "fighting",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:reflect",
+      "moveId": "reflect",
+      "moveName": "反射壁",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:rage",
+      "moveId": "rage",
+      "moveName": "愤怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:wildcharge",
+      "moveId": "wildcharge",
+      "moveName": "疯狂伏特",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:wildcharge",
+      "moveId": "wildcharge",
+      "moveName": "疯狂伏特",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:agility",
+      "moveId": "agility",
+      "moveName": "高速移动",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:agility",
+      "moveId": "agility",
+      "moveName": "高速移动",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:heatcrash",
+      "moveId": "heatcrash",
+      "moveName": "高温重压",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:strength",
+      "moveId": "strength",
+      "moveName": "怪力",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:willowisp",
+      "moveId": "willowisp",
+      "moveName": "鬼火",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:scaryface",
+      "moveId": "scaryface",
+      "moveName": "鬼面",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:overheat",
+      "moveId": "overheat",
+      "moveName": "过热",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:roar",
+      "moveId": "roar",
+      "moveName": "吼叫",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:roar",
+      "moveId": "roar",
+      "moveName": "吼叫",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:temperflare",
+      "moveId": "temperflare",
+      "moveName": "豁出去",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:ember",
+      "moveId": "ember",
+      "moveName": "火花",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:skullbash",
+      "moveId": "skullbash",
+      "moveName": "火箭头锤",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:flamewheel",
+      "moveId": "flamewheel",
+      "moveName": "火焰轮",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:firespin",
+      "moveId": "firespin",
+      "moveName": "火焰旋涡",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:firefang",
+      "moveId": "firefang",
+      "moveName": "火焰牙",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:firefang",
+      "moveId": "firefang",
+      "moveName": "火焰牙",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:firefang",
+      "moveId": "firefang",
+      "moveName": "火焰牙",
+      "type": "fire",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:closecombat",
+      "moveId": "closecombat",
+      "moveName": "近身战",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psychicfangs",
+      "moveId": "psychicfangs",
+      "moveName": "精神之牙",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hypervoice",
+      "moveId": "hypervoice",
+      "moveName": "巨声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hypervoice",
+      "moveId": "hypervoice",
+      "moveName": "巨声",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:toxic",
+      "moveId": "toxic",
+      "moveName": "剧毒",
+      "type": "poison",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderfang",
+      "moveId": "thunderfang",
+      "moveName": "雷电牙",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:thunderfang",
+      "moveId": "thunderfang",
+      "moveName": "雷电牙",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:flameburst",
+      "moveId": "flameburst",
+      "moveName": "烈焰溅射",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:dragonbreath",
+      "moveId": "dragonbreath",
+      "moveName": "龙息",
+      "type": "dragon",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dragonpulse",
+      "moveId": "dragonpulse",
+      "moveName": "龙之波动",
+      "type": "dragon",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:dragonpulse",
+      "moveId": "dragonpulse",
+      "moveName": "龙之波动",
+      "type": "dragon",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:dragonrage",
+      "moveId": "dragonrage",
+      "moveName": "龙之怒",
+      "type": "dragon",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:round",
+      "moveId": "round",
+      "moveName": "轮唱",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:superpower",
+      "moveId": "superpower",
+      "moveName": "蛮力",
+      "type": "fighting",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:attract",
+      "moveId": "attract",
+      "moveName": "迷人",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:secretpower",
+      "moveId": "secretpower",
+      "moveName": "秘密之力",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:confide",
+      "moveId": "confide",
+      "moveName": "密语",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mimic",
+      "moveId": "mimic",
+      "moveName": "模仿",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:outrage",
+      "moveId": "outrage",
+      "moveName": "逆鳞",
+      "type": "dragon",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:outrage",
+      "moveId": "outrage",
+      "moveName": "逆鳞",
+      "type": "dragon",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rockclimb",
+      "moveId": "rockclimb",
+      "moveName": "攀岩",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "5:flamethrower",
+      "moveId": "flamethrower",
+      "moveName": "喷射火焰",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 5,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flamethrower",
+      "moveId": "flamethrower",
+      "moveName": "喷射火焰",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:flamethrower",
+      "moveId": "flamethrower",
+      "moveName": "喷射火焰",
+      "type": "fire",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:reversal",
+      "moveId": "reversal",
+      "moveName": "起死回生",
+      "type": "fighting",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:reversal",
+      "moveId": "reversal",
+      "moveName": "起死回生",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:odorsleuth",
+      "moveId": "odorsleuth",
+      "moveName": "气味侦测",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:frustration",
+      "moveId": "frustration",
+      "moveName": "迁怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:burnup",
+      "moveId": "burnup",
+      "moveName": "燃尽",
+      "type": "fire",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:burnup",
+      "moveId": "burnup",
+      "moveName": "燃尽",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:heatwave",
+      "moveId": "heatwave",
+      "moveName": "热风",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:heatwave",
+      "moveId": "heatwave",
+      "moveName": "热风",
+      "type": "fire",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:scorchingsands",
+      "moveId": "scorchingsands",
+      "moveName": "热沙大地",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:scorchingsands",
+      "moveId": "scorchingsands",
+      "moveName": "热沙大地",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:bide",
+      "moveId": "bide",
+      "moveName": "忍耐",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:solarbeam",
+      "moveId": "solarbeam",
+      "moveName": "日光束",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:charm",
+      "moveId": "charm",
+      "moveName": "撒娇",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:flareblitz",
+      "moveId": "flareblitz",
+      "moveName": "闪焰冲锋",
+      "type": "fire",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flareblitz",
+      "moveId": "flareblitz",
+      "moveName": "闪焰冲锋",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:incinerate",
+      "moveId": "incinerate",
+      "moveName": "烧尽",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:safeguard",
+      "moveId": "safeguard",
+      "moveName": "神秘守护",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:extremespeed",
+      "moveId": "extremespeed",
+      "moveName": "神速",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:teleport",
+      "moveId": "teleport",
+      "moveName": "瞬间移动",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rocksmash",
+      "moveId": "rocksmash",
+      "moveName": "碎岩",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rocksmash",
+      "moveId": "rocksmash",
+      "moveName": "碎岩",
+      "type": "fighting",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bodyslam",
+      "moveId": "bodyslam",
+      "moveName": "泰山压顶",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:ironhead",
+      "moveId": "ironhead",
+      "moveName": "铁头",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:ironhead",
+      "moveId": "ironhead",
+      "moveName": "铁头",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dig",
+      "moveId": "dig",
+      "moveName": "挖洞",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thief",
+      "moveId": "thief",
+      "moveName": "小偷",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:swagger",
+      "moveId": "swagger",
+      "moveName": "虚张声势",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flamecharge",
+      "moveId": "flamecharge",
+      "moveName": "蓄能焰袭",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:aerialace",
+      "moveId": "aerialace",
+      "moveName": "燕返",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:crunch",
+      "moveId": "crunch",
+      "moveName": "咬碎",
+      "type": "dark",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:crunch",
+      "moveId": "crunch",
+      "moveName": "咬碎",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:bite",
+      "moveId": "bite",
+      "moveName": "咬住",
+      "type": "dark",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:captivate",
+      "moveId": "captivate",
+      "moveName": "诱惑",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:howl",
+      "moveId": "howl",
+      "moveName": "长嚎",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bulldoze",
+      "moveId": "bulldoze",
+      "moveName": "重踏",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bulldoze",
+      "moveId": "bulldoze",
+      "moveName": "重踏",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:naturalgift",
+      "moveId": "naturalgift",
+      "moveName": "自然之恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "arcanine-1",
+      "sourceFile": "0059_arcanine.json",
+      "pokemon": {
+        "raw": "arcanine",
+        "slug": "arcanine",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "30-56",
+      "levelMin": 30,
+      "levelMax": 56,
+      "weight": 0.8,
+      "presets": [
+        "natural",
+        "urban"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:concrete_blocks"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village",
+          "minecraft:trail_ruins"
+        ],
+        "biomes": [
+          "#cobblemon:is_desert"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "arcanine-1",
+        "pokemon": "arcanine",
+        "presets": [
+          "natural",
+          "urban"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "30-56",
+        "weight": 0.8,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_desert"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arcanine-2",
+      "sourceFile": "0059_arcanine.json",
+      "pokemon": {
+        "raw": "arcanine",
+        "slug": "arcanine",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "30-56",
+      "levelMin": 30,
+      "levelMax": 56,
+      "weight": 0.8,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:is_desert"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "arcanine-2",
+        "pokemon": "arcanine",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "30-56",
+        "weight": 0.8,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "structures": [
+            "#minecraft:village"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_desert"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "洗翠的样子",
+      "slug": "arcanine-hisui",
+      "aspects": [
+        "hisuian"
+      ],
+      "labels": [
+        "gen8a",
+        "hisuian_form"
+      ],
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "maleRatio": 0.75,
+      "height": 20,
+      "weight": 1680,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {
+        "hp": 95,
+        "attack": 115,
+        "defence": 80,
+        "special_attack": 95,
+        "special_defence": 80,
+        "speed": 90
+      },
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [
+        {
+          "id": "intimidate",
+          "hidden": false,
+          "label": "Intimidate",
+          "slot": "first"
+        },
+        {
+          "id": "flashfire",
+          "hidden": false,
+          "label": "Flashfire",
+          "slot": "second"
+        },
+        {
+          "id": "rockhead",
+          "hidden": true,
+          "label": "Rockhead",
+          "slot": "hidden"
+        }
+      ],
+      "moves": [
+        {
+          "raw": "1:rockslide",
+          "moveId": "rockslide",
+          "moveName": "岩崩",
+          "type": "rock",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:firefang",
+          "moveId": "firefang",
+          "moveName": "火焰牙",
+          "type": "fire",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:extremespeed",
+          "moveId": "extremespeed",
+          "moveName": "神速",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:flamewheel",
+          "moveId": "flamewheel",
+          "moveName": "火焰轮",
+          "type": "fire",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:flareblitz",
+          "moveId": "flareblitz",
+          "moveName": "闪焰冲锋",
+          "type": "fire",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:howl",
+          "moveId": "howl",
+          "moveName": "长嚎",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:crunch",
+          "moveId": "crunch",
+          "moveName": "咬碎",
+          "type": "dark",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:reversal",
+          "moveId": "reversal",
+          "moveName": "起死回生",
+          "type": "fighting",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:retaliate",
+          "moveId": "retaliate",
+          "moveName": "报仇",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:agility",
+          "moveId": "agility",
+          "moveName": "高速移动",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:rockthrow",
+          "moveId": "rockthrow",
+          "moveName": "落石",
+          "type": "rock",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:ember",
+          "moveId": "ember",
+          "moveName": "火花",
+          "type": "fire",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:roar",
+          "moveId": "roar",
+          "moveName": "吼叫",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:bite",
+          "moveId": "bite",
+          "moveName": "咬住",
+          "type": "dark",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "1:leer",
+          "moveId": "leer",
+          "moveName": "瞪眼",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "5:flamethrower",
+          "moveId": "flamethrower",
+          "moveName": "喷射火焰",
+          "type": "fire",
+          "sourceType": "level",
+          "sourceValue": 5,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "64:ragingfury",
+          "moveId": "ragingfury",
+          "moveName": "大愤慨",
+          "type": "fire",
+          "sourceType": "level",
+          "sourceValue": 64,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "egg:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "egg:doubleedge",
+          "moveId": "doubleedge",
+          "moveName": "舍身冲撞",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "egg:doublekick",
+          "moveId": "doublekick",
+          "moveName": "二连踢",
+          "type": "fighting",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "egg:headsmash",
+          "moveId": "headsmash",
+          "moveName": "双刃头锤",
+          "type": "rock",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "egg:morningsun",
+          "moveId": "morningsun",
+          "moveName": "晨光",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "egg:thrash",
+          "moveId": "thrash",
+          "moveName": "大闹一番",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:aerialace",
+          "moveId": "aerialace",
+          "moveName": "燕返",
+          "type": "flying",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:agility",
+          "moveId": "agility",
+          "moveName": "高速移动",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:bodyslam",
+          "moveId": "bodyslam",
+          "moveName": "泰山压顶",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:bulldoze",
+          "moveId": "bulldoze",
+          "moveName": "重踏",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:closecombat",
+          "moveId": "closecombat",
+          "moveName": "近身战",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:crunch",
+          "moveId": "crunch",
+          "moveName": "咬碎",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:dig",
+          "moveId": "dig",
+          "moveName": "挖洞",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:doubleedge",
+          "moveId": "doubleedge",
+          "moveName": "舍身冲撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:dragonpulse",
+          "moveId": "dragonpulse",
+          "moveName": "龙之波动",
+          "type": "dragon",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:endure",
+          "moveId": "endure",
+          "moveName": "挺住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:facade",
+          "moveId": "facade",
+          "moveName": "硬撑",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:fireblast",
+          "moveId": "fireblast",
+          "moveName": "大字爆炎",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:firefang",
+          "moveId": "firefang",
+          "moveName": "火焰牙",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:firespin",
+          "moveId": "firespin",
+          "moveName": "火焰旋涡",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:flamecharge",
+          "moveId": "flamecharge",
+          "moveName": "蓄能焰袭",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:flamethrower",
+          "moveId": "flamethrower",
+          "moveName": "喷射火焰",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:flareblitz",
+          "moveId": "flareblitz",
+          "moveName": "闪焰冲锋",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:heatcrash",
+          "moveId": "heatcrash",
+          "moveName": "高温重压",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:heatwave",
+          "moveId": "heatwave",
+          "moveName": "热风",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:hypervoice",
+          "moveId": "hypervoice",
+          "moveName": "巨声",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:ironhead",
+          "moveId": "ironhead",
+          "moveName": "铁头",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:outrage",
+          "moveId": "outrage",
+          "moveName": "逆鳞",
+          "type": "dragon",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:overheat",
+          "moveId": "overheat",
+          "moveName": "过热",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:powergem",
+          "moveId": "powergem",
+          "moveName": "力量宝石",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:protect",
+          "moveId": "protect",
+          "moveName": "守住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:psychicfangs",
+          "moveId": "psychicfangs",
+          "moveName": "精神之牙",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:retaliate",
+          "moveId": "retaliate",
+          "moveName": "报仇",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:reversal",
+          "moveId": "reversal",
+          "moveName": "起死回生",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:roar",
+          "moveId": "roar",
+          "moveName": "吼叫",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:rockblast",
+          "moveId": "rockblast",
+          "moveName": "岩石爆击",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:rockslide",
+          "moveId": "rockslide",
+          "moveName": "岩崩",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:rocksmash",
+          "moveId": "rocksmash",
+          "moveName": "碎岩",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:rocktomb",
+          "moveId": "rocktomb",
+          "moveName": "岩石封锁",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:sandstorm",
+          "moveId": "sandstorm",
+          "moveName": "沙暴",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:scaryface",
+          "moveId": "scaryface",
+          "moveName": "鬼面",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:scorchingsands",
+          "moveId": "scorchingsands",
+          "moveName": "热沙大地",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:smackdown",
+          "moveId": "smackdown",
+          "moveName": "击落",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:smartstrike",
+          "moveId": "smartstrike",
+          "moveName": "修长之角",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:snarl",
+          "moveId": "snarl",
+          "moveName": "大声咆哮",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:solarbeam",
+          "moveId": "solarbeam",
+          "moveName": "日光束",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:stealthrock",
+          "moveId": "stealthrock",
+          "moveName": "隐形岩",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:stoneedge",
+          "moveId": "stoneedge",
+          "moveName": "尖石攻击",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:substitute",
+          "moveId": "substitute",
+          "moveName": "替身",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:sunnyday",
+          "moveId": "sunnyday",
+          "moveName": "大晴天",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:temperflare",
+          "moveId": "temperflare",
+          "moveName": "豁出去",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:terablast",
+          "moveId": "terablast",
+          "moveName": "太晶爆发",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:thief",
+          "moveId": "thief",
+          "moveName": "小偷",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:thunderfang",
+          "moveId": "thunderfang",
+          "moveName": "雷电牙",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:wildcharge",
+          "moveId": "wildcharge",
+          "moveName": "疯狂伏特",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tm:willowisp",
+          "moveId": "willowisp",
+          "moveName": "鬼火",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:aerialace",
+          "moveId": "aerialace",
+          "moveName": "燕返",
+          "type": "flying",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:bulldoze",
+          "moveId": "bulldoze",
+          "moveName": "重踏",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:dragonpulse",
+          "moveId": "dragonpulse",
+          "moveName": "龙之波动",
+          "type": "dragon",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:firefang",
+          "moveId": "firefang",
+          "moveName": "火焰牙",
+          "type": "fire",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:flamethrower",
+          "moveId": "flamethrower",
+          "moveName": "喷射火焰",
+          "type": "fire",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:heatwave",
+          "moveId": "heatwave",
+          "moveName": "热风",
+          "type": "fire",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:hypervoice",
+          "moveId": "hypervoice",
+          "moveName": "巨声",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:ironhead",
+          "moveId": "ironhead",
+          "moveName": "铁头",
+          "type": "steel",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:outrage",
+          "moveId": "outrage",
+          "moveName": "逆鳞",
+          "type": "dragon",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:rockslide",
+          "moveId": "rockslide",
+          "moveName": "岩崩",
+          "type": "rock",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:rocksmash",
+          "moveId": "rocksmash",
+          "moveName": "碎岩",
+          "type": "fighting",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:scorchingsands",
+          "moveId": "scorchingsands",
+          "moveName": "热沙大地",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:snarl",
+          "moveId": "snarl",
+          "moveName": "大声咆哮",
+          "type": "dark",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:stealthrock",
+          "moveId": "stealthrock",
+          "moveName": "隐形岩",
+          "type": "rock",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:stoneedge",
+          "moveId": "stoneedge",
+          "moveName": "尖石攻击",
+          "type": "rock",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:thunderfang",
+          "moveId": "thunderfang",
+          "moveName": "雷电牙",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        },
+        {
+          "raw": "tutor:wildcharge",
+          "moveId": "wildcharge",
+          "moveName": "疯狂伏特",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "arcanine-hisui"
+        }
+      ],
+      "evolutions": [],
+      "raw": {
+        "name": "Hisui",
+        "primaryType": "fire",
+        "secondaryType": "rock",
+        "maleRatio": 0.75,
+        "height": 20,
+        "weight": 1680,
+        "pokedex": [
+          "cobblemon.species.arcanine-hisui.desc"
+        ],
+        "labels": [
+          "gen8a",
+          "hisuian_form"
+        ],
+        "aspects": [
+          "hisuian"
+        ],
+        "abilities": [
+          "intimidate",
+          "flashfire",
+          "h:rockhead"
+        ],
+        "baseStats": {
+          "hp": 95,
+          "attack": 115,
+          "defence": 80,
+          "special_attack": 95,
+          "special_defence": 80,
+          "speed": 90
+        },
+        "riding": {
+          "behaviour": {
+            "key": "cobblemon:land/horse"
+          },
+          "seats": [],
+          "stats": {
+            "ACCELERATION": {
+              "ranges": "30-60"
+            },
+            "JUMP": {
+              "ranges": "25-50"
+            },
+            "SKILL": {
+              "ranges": "35-70"
+            },
+            "SPEED": {
+              "ranges": "35-65"
+            },
+            "STAMINA": {
+              "ranges": "40-80"
+            }
+          }
+        },
+        "behaviour": {
+          "combat": {
+            "willDefendOwner": true,
+            "willDefendSelf": true,
+            "willFlee": false
+          },
+          "entityInteract": {
+            "avoidedBySkeleton": true
+          },
+          "fireImmune": true,
+          "moving": {
+            "swim": {
+              "avoidsWater": true,
+              "canSwimInLava": true
+            }
+          },
+          "resting": {
+            "drowsyChance": 0.0333,
+            "rouseChance": 0.0042
+          }
+        },
+        "moves": [
+          "1:rockslide",
+          "1:firefang",
+          "1:extremespeed",
+          "1:flamewheel",
+          "1:flareblitz",
+          "1:howl",
+          "1:helpinghand",
+          "1:crunch",
+          "1:reversal",
+          "1:retaliate",
+          "1:takedown",
+          "1:agility",
+          "1:rockthrow",
+          "1:ember",
+          "1:roar",
+          "1:bite",
+          "1:leer",
+          "5:flamethrower",
+          "64:ragingfury",
+          "egg:covet",
+          "egg:doubleedge",
+          "egg:doublekick",
+          "egg:headsmash",
+          "egg:morningsun",
+          "egg:thrash",
+          "tm:aerialace",
+          "tm:agility",
+          "tm:bodyslam",
+          "tm:bulldoze",
+          "tm:closecombat",
+          "tm:covet",
+          "tm:crunch",
+          "tm:dig",
+          "tm:doubleedge",
+          "tm:dragonpulse",
+          "tm:endure",
+          "tm:facade",
+          "tm:fireblast",
+          "tm:firefang",
+          "tm:firespin",
+          "tm:flamecharge",
+          "tm:flamethrower",
+          "tm:flareblitz",
+          "tm:gigaimpact",
+          "tm:heatcrash",
+          "tm:heatwave",
+          "tm:helpinghand",
+          "tm:hyperbeam",
+          "tm:hypervoice",
+          "tm:ironhead",
+          "tm:irontail",
+          "tm:outrage",
+          "tm:overheat",
+          "tm:powergem",
+          "tm:protect",
+          "tm:psychicfangs",
+          "tm:rest",
+          "tm:retaliate",
+          "tm:reversal",
+          "tm:roar",
+          "tm:rockblast",
+          "tm:rockslide",
+          "tm:rocksmash",
+          "tm:rocktomb",
+          "tm:sandstorm",
+          "tm:scaryface",
+          "tm:scorchingsands",
+          "tm:sleeptalk",
+          "tm:smackdown",
+          "tm:smartstrike",
+          "tm:snarl",
+          "tm:solarbeam",
+          "tm:stealthrock",
+          "tm:stoneedge",
+          "tm:substitute",
+          "tm:sunnyday",
+          "tm:takedown",
+          "tm:temperflare",
+          "tm:terablast",
+          "tm:thief",
+          "tm:thunderfang",
+          "tm:wildcharge",
+          "tm:willowisp",
+          "tutor:aerialace",
+          "tutor:bulldoze",
+          "tutor:covet",
+          "tutor:dragonpulse",
+          "tutor:firefang",
+          "tutor:flamethrower",
+          "tutor:gigaimpact",
+          "tutor:heatwave",
+          "tutor:helpinghand",
+          "tutor:hyperbeam",
+          "tutor:hypervoice",
+          "tutor:ironhead",
+          "tutor:irontail",
+          "tutor:outrage",
+          "tutor:rest",
+          "tutor:rockslide",
+          "tutor:rocksmash",
+          "tutor:scorchingsands",
+          "tutor:sleeptalk",
+          "tutor:snarl",
+          "tutor:stealthrock",
+          "tutor:stoneedge",
+          "tutor:thunderfang",
+          "tutor:wildcharge"
+        ],
+        "preEvolution": "growlithe hisuian",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    }
+  ],
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "minecraft:bone",
+        "quantityRange": "0-2"
+      },
+      {
+        "item": "cobblemon:rawst_berry",
+        "percentage": 5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 59,
+    "name": "Arcanine",
+    "primaryType": "fire",
+    "maleRatio": 0.75,
+    "height": 19,
+    "weight": 1550,
+    "pokedex": [
+      "cobblemon.species.arcanine.desc"
+    ],
+    "labels": [
+      "gen1",
+      "kantonian_form"
+    ],
+    "aspects": [],
+    "abilities": [
+      "intimidate",
+      "flashfire",
+      "h:justified"
+    ],
+    "eggGroups": [
+      "field"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 110,
+      "defence": 80,
+      "special_attack": 100,
+      "special_defence": 80,
+      "speed": 95
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 2,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 194,
+    "experienceGroup": "slow",
+    "catchRate": 75,
+    "eggCycles": 20,
+    "baseFriendship": 50,
+    "baseScale": 1.1,
+    "hitbox": {
+      "height": 1.7,
+      "fixed": false,
+      "width": 1.2
+    },
+    "riding": {
+      "behaviours": {
+        "LAND": {
+          "key": "cobblemon:land/horse",
+          "rideSounds": [],
+          "stats": {
+            "ACCELERATION": "70-90",
+            "JUMP": "45-65",
+            "SKILL": "40-80",
+            "SPEED": "45-70",
+            "STAMINA": "35-80"
+          }
+        }
+      },
+      "seats": [
+        {
+          "locator": "seat_1"
+        }
+      ]
+    },
+    "behaviour": {
+      "combat": {
+        "willDefendOwner": true,
+        "willDefendSelf": true,
+        "willFlee": false
+      },
+      "entityInteract": {
+        "avoidedBySkeleton": true
+      },
+      "fireImmune": true,
+      "moving": {
+        "swim": {
+          "avoidsWater": true,
+          "canSwimInLava": true
+        },
+        "walk": {
+          "walkSpeed": "0.25"
+        }
+      },
+      "resting": {
+        "canSleep": true,
+        "drowsyChance": 0.0333,
+        "light": "0-4",
+        "rouseChance": 0.0042
+      }
+    },
+    "drops": {
+      "amount": 3,
+      "entries": [
+        {
+          "item": "minecraft:bone",
+          "quantityRange": "0-2"
+        },
+        {
+          "item": "cobblemon:rawst_berry",
+          "percentage": 5
+        }
+      ]
+    },
+    "moves": [
+      "1:bite",
+      "1:roar",
+      "1:firefang",
+      "1:odorsleuth",
+      "1:extremespeed",
+      "1:helpinghand",
+      "1:retaliate",
+      "1:burnup",
+      "1:flamewheel",
+      "1:agility",
+      "1:crunch",
+      "1:takedown",
+      "1:playrough",
+      "1:reversal",
+      "1:flareblitz",
+      "1:ember",
+      "1:leer",
+      "1:howl",
+      "1:flameburst",
+      "5:flamethrower",
+      "egg:burnup",
+      "egg:covet",
+      "egg:doubleedge",
+      "egg:doublekick",
+      "egg:morningsun",
+      "egg:ragingfury",
+      "egg:thrash",
+      "tm:aerialace",
+      "tm:agility",
+      "tm:bodyslam",
+      "tm:bulldoze",
+      "tm:charm",
+      "tm:closecombat",
+      "tm:covet",
+      "tm:crunch",
+      "tm:curse",
+      "tm:dig",
+      "tm:doubleedge",
+      "tm:dragonpulse",
+      "tm:endure",
+      "tm:facade",
+      "tm:fireblast",
+      "tm:firefang",
+      "tm:firespin",
+      "tm:flamecharge",
+      "tm:flamethrower",
+      "tm:flareblitz",
+      "tm:gigaimpact",
+      "tm:headbutt",
+      "tm:heatcrash",
+      "tm:heatwave",
+      "tm:helpinghand",
+      "tm:hyperbeam",
+      "tm:hypervoice",
+      "tm:incinerate",
+      "tm:ironhead",
+      "tm:irontail",
+      "tm:laserfocus",
+      "tm:outrage",
+      "tm:overheat",
+      "tm:playrough",
+      "tm:protect",
+      "tm:psychicfangs",
+      "tm:rest",
+      "tm:retaliate",
+      "tm:reversal",
+      "tm:roar",
+      "tm:rockclimb",
+      "tm:rocksmash",
+      "tm:safeguard",
+      "tm:scaryface",
+      "tm:scorchingsands",
+      "tm:sleeptalk",
+      "tm:snarl",
+      "tm:solarbeam",
+      "tm:strength",
+      "tm:substitute",
+      "tm:sunnyday",
+      "tm:swift",
+      "tm:takedown",
+      "tm:temperflare",
+      "tm:terablast",
+      "tm:thief",
+      "tm:thunderfang",
+      "tm:wildcharge",
+      "tm:willowisp",
+      "tutor:bulldoze",
+      "tutor:covet",
+      "tutor:dragonpulse",
+      "tutor:firefang",
+      "tutor:flamethrower",
+      "tutor:gigaimpact",
+      "tutor:heatwave",
+      "tutor:helpinghand",
+      "tutor:hyperbeam",
+      "tutor:hypervoice",
+      "tutor:ironhead",
+      "tutor:irontail",
+      "tutor:laserfocus",
+      "tutor:outrage",
+      "tutor:playrough",
+      "tutor:rest",
+      "tutor:rocksmash",
+      "tutor:scorchingsands",
+      "tutor:sleeptalk",
+      "tutor:snarl",
+      "tutor:swift",
+      "tutor:thunderfang",
+      "tutor:wildcharge",
+      "legacy:attract",
+      "legacy:bide",
+      "legacy:captivate",
+      "legacy:confide",
+      "legacy:doubleteam",
+      "legacy:dragonbreath",
+      "legacy:dragonrage",
+      "legacy:frustration",
+      "legacy:hiddenpower",
+      "legacy:mimic",
+      "legacy:mudslap",
+      "legacy:naturalgift",
+      "legacy:rage",
+      "legacy:reflect",
+      "legacy:return",
+      "legacy:round",
+      "legacy:secretpower",
+      "legacy:skullbash",
+      "legacy:snore",
+      "legacy:superpower",
+      "legacy:swagger",
+      "legacy:teleport",
+      "legacy:toxic"
+    ],
+    "preEvolution": "growlithe",
+    "evolutions": [],
+    "forms": [
+      {
+        "name": "Hisui",
+        "primaryType": "fire",
+        "secondaryType": "rock",
+        "maleRatio": 0.75,
+        "height": 20,
+        "weight": 1680,
+        "pokedex": [
+          "cobblemon.species.arcanine-hisui.desc"
+        ],
+        "labels": [
+          "gen8a",
+          "hisuian_form"
+        ],
+        "aspects": [
+          "hisuian"
+        ],
+        "abilities": [
+          "intimidate",
+          "flashfire",
+          "h:rockhead"
+        ],
+        "baseStats": {
+          "hp": 95,
+          "attack": 115,
+          "defence": 80,
+          "special_attack": 95,
+          "special_defence": 80,
+          "speed": 90
+        },
+        "riding": {
+          "behaviour": {
+            "key": "cobblemon:land/horse"
+          },
+          "seats": [],
+          "stats": {
+            "ACCELERATION": {
+              "ranges": "30-60"
+            },
+            "JUMP": {
+              "ranges": "25-50"
+            },
+            "SKILL": {
+              "ranges": "35-70"
+            },
+            "SPEED": {
+              "ranges": "35-65"
+            },
+            "STAMINA": {
+              "ranges": "40-80"
+            }
+          }
+        },
+        "behaviour": {
+          "combat": {
+            "willDefendOwner": true,
+            "willDefendSelf": true,
+            "willFlee": false
+          },
+          "entityInteract": {
+            "avoidedBySkeleton": true
+          },
+          "fireImmune": true,
+          "moving": {
+            "swim": {
+              "avoidsWater": true,
+              "canSwimInLava": true
+            }
+          },
+          "resting": {
+            "drowsyChance": 0.0333,
+            "rouseChance": 0.0042
+          }
+        },
+        "moves": [
+          "1:rockslide",
+          "1:firefang",
+          "1:extremespeed",
+          "1:flamewheel",
+          "1:flareblitz",
+          "1:howl",
+          "1:helpinghand",
+          "1:crunch",
+          "1:reversal",
+          "1:retaliate",
+          "1:takedown",
+          "1:agility",
+          "1:rockthrow",
+          "1:ember",
+          "1:roar",
+          "1:bite",
+          "1:leer",
+          "5:flamethrower",
+          "64:ragingfury",
+          "egg:covet",
+          "egg:doubleedge",
+          "egg:doublekick",
+          "egg:headsmash",
+          "egg:morningsun",
+          "egg:thrash",
+          "tm:aerialace",
+          "tm:agility",
+          "tm:bodyslam",
+          "tm:bulldoze",
+          "tm:closecombat",
+          "tm:covet",
+          "tm:crunch",
+          "tm:dig",
+          "tm:doubleedge",
+          "tm:dragonpulse",
+          "tm:endure",
+          "tm:facade",
+          "tm:fireblast",
+          "tm:firefang",
+          "tm:firespin",
+          "tm:flamecharge",
+          "tm:flamethrower",
+          "tm:flareblitz",
+          "tm:gigaimpact",
+          "tm:heatcrash",
+          "tm:heatwave",
+          "tm:helpinghand",
+          "tm:hyperbeam",
+          "tm:hypervoice",
+          "tm:ironhead",
+          "tm:irontail",
+          "tm:outrage",
+          "tm:overheat",
+          "tm:powergem",
+          "tm:protect",
+          "tm:psychicfangs",
+          "tm:rest",
+          "tm:retaliate",
+          "tm:reversal",
+          "tm:roar",
+          "tm:rockblast",
+          "tm:rockslide",
+          "tm:rocksmash",
+          "tm:rocktomb",
+          "tm:sandstorm",
+          "tm:scaryface",
+          "tm:scorchingsands",
+          "tm:sleeptalk",
+          "tm:smackdown",
+          "tm:smartstrike",
+          "tm:snarl",
+          "tm:solarbeam",
+          "tm:stealthrock",
+          "tm:stoneedge",
+          "tm:substitute",
+          "tm:sunnyday",
+          "tm:takedown",
+          "tm:temperflare",
+          "tm:terablast",
+          "tm:thief",
+          "tm:thunderfang",
+          "tm:wildcharge",
+          "tm:willowisp",
+          "tutor:aerialace",
+          "tutor:bulldoze",
+          "tutor:covet",
+          "tutor:dragonpulse",
+          "tutor:firefang",
+          "tutor:flamethrower",
+          "tutor:gigaimpact",
+          "tutor:heatwave",
+          "tutor:helpinghand",
+          "tutor:hyperbeam",
+          "tutor:hypervoice",
+          "tutor:ironhead",
+          "tutor:irontail",
+          "tutor:outrage",
+          "tutor:rest",
+          "tutor:rockslide",
+          "tutor:rocksmash",
+          "tutor:scorchingsands",
+          "tutor:sleeptalk",
+          "tutor:snarl",
+          "tutor:stealthrock",
+          "tutor:stoneedge",
+          "tutor:thunderfang",
+          "tutor:wildcharge"
+        ],
+        "preEvolution": "growlithe hisuian",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    ],
+    "features": [
+      "hisuian"
+    ]
+  }
+}

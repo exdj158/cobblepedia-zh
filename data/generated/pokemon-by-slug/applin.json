@@ -1,0 +1,594 @@
+{
+  "slug": "applin",
+  "name": "啃果虫",
+  "dexNumber": 840,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "grass",
+    "dragon"
+  ],
+  "abilities": [
+    {
+      "id": "ripen",
+      "hidden": false,
+      "label": "Ripen",
+      "slot": "first"
+    },
+    {
+      "id": "gluttony",
+      "hidden": false,
+      "label": "Gluttony",
+      "slot": "second"
+    },
+    {
+      "id": "bulletproof",
+      "hidden": true,
+      "label": "Bulletproof",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "grass",
+    "dragon"
+  ],
+  "labels": [
+    "gen8"
+  ],
+  "aspects": [],
+  "aliases": [
+    "applin",
+    "啃果虫"
+  ],
+  "maleRatio": 0.5,
+  "height": 2,
+  "weight": 5,
+  "catchRate": 255,
+  "baseExperienceYield": 52,
+  "baseFriendship": 50,
+  "eggCycles": 20,
+  "baseStats": {
+    "hp": 40,
+    "attack": 40,
+    "defence": 80,
+    "special_attack": 40,
+    "special_defence": 40,
+    "speed": 20
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 1,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": null,
+  "evolutions": [
+    {
+      "id": "applin_flapple",
+      "variant": "item_interact",
+      "result": {
+        "raw": "flapple",
+        "slug": "flapple",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "wingattack"
+      ],
+      "requirementText": [
+        "使用酸酸苹果"
+      ],
+      "requirementItemIds": [
+        "tart_apple"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:tart_apple",
+      "fromForm": null,
+      "raw": {
+        "id": "applin_flapple",
+        "variant": "item_interact",
+        "result": "flapple",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "wingattack"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:tart_apple"
+      }
+    },
+    {
+      "id": "applin_appletun",
+      "variant": "item_interact",
+      "result": {
+        "raw": "appletun",
+        "slug": "appletun",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "headbutt"
+      ],
+      "requirementText": [
+        "使用甜甜苹果"
+      ],
+      "requirementItemIds": [
+        "sweet_apple"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:sweet_apple",
+      "fromForm": null,
+      "raw": {
+        "id": "applin_appletun",
+        "variant": "item_interact",
+        "result": "appletun",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "headbutt"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:sweet_apple"
+      }
+    },
+    {
+      "id": "applin_dipplin",
+      "variant": "item_interact",
+      "result": {
+        "raw": "dipplin",
+        "slug": "dipplin",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "doublehit"
+      ],
+      "requirementText": [
+        "使用蜜汁苹果"
+      ],
+      "requirementItemIds": [
+        "syrupy_apple"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:syrupy_apple",
+      "fromForm": null,
+      "raw": {
+        "id": "applin_dipplin",
+        "variant": "item_interact",
+        "result": "dipplin",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "doublehit"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:syrupy_apple"
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "applin",
+        "slug": "applin",
+        "name": "啃果虫",
+        "dexNumber": 840,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "flapple",
+        "slug": "flapple",
+        "name": "苹裹龙",
+        "dexNumber": 841,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "appletun",
+        "slug": "appletun",
+        "name": "丰蜜龙",
+        "dexNumber": 842,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "dipplin",
+        "slug": "dipplin",
+        "name": "裹蜜虫",
+        "dexNumber": 1011,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "hydrapple",
+        "slug": "hydrapple",
+        "name": "蜜集大蛇",
+        "dexNumber": 1019,
+        "formSlug": null,
+        "formName": null
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "applin",
+        "toNodeId": "appletun",
+        "fromSlug": "applin",
+        "toSlug": "appletun",
+        "method": "item_interact",
+        "requirementText": [
+          "使用甜甜苹果"
+        ],
+        "requirementItemIds": [
+          "sweet_apple"
+        ]
+      },
+      {
+        "fromNodeId": "applin",
+        "toNodeId": "dipplin",
+        "fromSlug": "applin",
+        "toSlug": "dipplin",
+        "method": "item_interact",
+        "requirementText": [
+          "使用蜜汁苹果"
+        ],
+        "requirementItemIds": [
+          "syrupy_apple"
+        ]
+      },
+      {
+        "fromNodeId": "applin",
+        "toNodeId": "flapple",
+        "fromSlug": "applin",
+        "toSlug": "flapple",
+        "method": "item_interact",
+        "requirementText": [
+          "使用酸酸苹果"
+        ],
+        "requirementItemIds": [
+          "tart_apple"
+        ]
+      },
+      {
+        "fromNodeId": "dipplin",
+        "toNodeId": "hydrapple",
+        "fromSlug": "dipplin",
+        "toSlug": "hydrapple",
+        "method": "level_up",
+        "requirementText": [
+          "已学招式：龙声鼓舞"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "applin"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "egg:defensecurl",
+      "moveId": "defensecurl",
+      "moveName": "变圆",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:pounce",
+      "moveId": "pounce",
+      "moveName": "虫扑",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:astonish",
+      "moveId": "astonish",
+      "moveName": "惊吓",
+      "type": "ghost",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:dracometeor",
+      "moveId": "dracometeor",
+      "moveName": "流星群",
+      "type": "dragon",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:attract",
+      "moveId": "attract",
+      "moveName": "迷人",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:grassyglide",
+      "moveId": "grassyglide",
+      "moveName": "青草滑梯",
+      "type": "grass",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:withdraw",
+      "moveId": "withdraw",
+      "moveName": "缩入壳中",
+      "type": "water",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:suckerpunch",
+      "moveId": "suckerpunch",
+      "moveName": "突袭",
+      "type": "dark",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:suckerpunch",
+      "moveId": "suckerpunch",
+      "moveName": "突袭",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:suckerpunch",
+      "moveId": "suckerpunch",
+      "moveName": "突袭",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [],
+  "forms": [],
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "minecraft:apple"
+      },
+      {
+        "item": "cobblemon:yache_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 840,
+    "name": "Applin",
+    "primaryType": "grass",
+    "secondaryType": "dragon",
+    "maleRatio": 0.5,
+    "height": 2,
+    "weight": 5,
+    "pokedex": [
+      "cobblemon.species.applin.desc"
+    ],
+    "labels": [
+      "gen8"
+    ],
+    "aspects": [],
+    "abilities": [
+      "ripen",
+      "gluttony",
+      "h:bulletproof"
+    ],
+    "eggGroups": [
+      "grass",
+      "dragon"
+    ],
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defence": 80,
+      "special_attack": 40,
+      "special_defence": 40,
+      "speed": 20
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 1,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 52,
+    "experienceGroup": "erratic",
+    "catchRate": 255,
+    "eggCycles": 20,
+    "baseFriendship": 50,
+    "baseScale": 0.6,
+    "hitbox": {
+      "width": 0.5,
+      "height": 0.9,
+      "fixed": false
+    },
+    "standingEyeHeight": 0.74,
+    "behaviour": {
+      "moving": {
+        "swim": {
+          "avoidsWater": true
+        }
+      },
+      "resting": {
+        "willSleepOnBed": true,
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "combat": {
+        "willDefendOwner": true
+      }
+    },
+    "drops": {
+      "amount": 2,
+      "entries": [
+        {
+          "item": "minecraft:apple"
+        },
+        {
+          "item": "cobblemon:yache_berry",
+          "percentage": 2.5
+        }
+      ]
+    },
+    "moves": [
+      "1:withdraw",
+      "1:astonish",
+      "egg:defensecurl",
+      "egg:recycle",
+      "egg:rollout",
+      "egg:suckerpunch",
+      "tm:pounce",
+      "tm:recycle",
+      "tm:rollout",
+      "tm:suckerpunch",
+      "tm:terablast",
+      "tutor:recycle",
+      "tutor:rollout",
+      "tutor:suckerpunch",
+      "legacy:attract",
+      "legacy:dracometeor",
+      "legacy:grassyglide"
+    ],
+    "evolutions": [
+      {
+        "id": "applin_flapple",
+        "variant": "item_interact",
+        "result": "flapple",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "wingattack"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:tart_apple"
+      },
+      {
+        "id": "applin_appletun",
+        "variant": "item_interact",
+        "result": "appletun",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "headbutt"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:sweet_apple"
+      },
+      {
+        "id": "applin_dipplin",
+        "variant": "item_interact",
+        "result": "dipplin",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "doublehit"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:syrupy_apple"
+      }
+    ]
+  }
+}

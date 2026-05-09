@@ -1,0 +1,157 @@
+{
+  "eruption": {
+    "moveId": "eruption",
+    "moveName": "喷火",
+    "type": "fire",
+    "category": "special",
+    "basePower": 150,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "爆发怒火攻击对手。自己的ＨＰ越少，招式的威力越小。",
+    "description": "Power is equal to (user's current HP * 150 / user's maximum HP), rounded down, but not less than 1.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。威力随自身剩余ＨＰ减少而减少。\n威力 = 150 × （当前ＨＰ / 全部ＨＰ）。",
+    "range": "全部可以攻击到的对手宝可梦",
+    "learners": [
+      {
+        "slug": "cyndaquil",
+        "name": "火球鼠",
+        "dexNumber": 155,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          64
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "quilava",
+        "name": "火岩鼠",
+        "dexNumber": 156,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          75
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "typhlosion",
+        "name": "火暴兽",
+        "dexNumber": 157,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Hisui",
+            "slug": "typhlosion-hisui"
+          }
+        ]
+      },
+      {
+        "slug": "entei",
+        "name": "炎帝",
+        "dexNumber": 244,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          78
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "camerupt",
+        "name": "喷火驼",
+        "dexNumber": 323,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "torkoal",
+        "name": "煤炭龟",
+        "dexNumber": 324,
+        "methods": [
+          "egg",
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          64
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "groudon",
+        "name": "固拉多",
+        "dexNumber": 383,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          90
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "heatran",
+        "name": "席多蓝恩",
+        "dexNumber": 485,
+        "methods": [
+          "special"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

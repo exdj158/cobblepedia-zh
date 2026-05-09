@@ -1,0 +1,4446 @@
+{
+  "slug": "slowpoke",
+  "name": "呆呆兽",
+  "dexNumber": 79,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "abilities": [
+    {
+      "id": "oblivious",
+      "hidden": false,
+      "label": "Oblivious",
+      "slot": "first"
+    },
+    {
+      "id": "owntempo",
+      "hidden": false,
+      "label": "Owntempo",
+      "slot": "second"
+    },
+    {
+      "id": "regenerator",
+      "hidden": true,
+      "label": "Regenerator",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "monster",
+    "water_1"
+  ],
+  "labels": [
+    "gen1",
+    "kantonian_form"
+  ],
+  "aspects": [],
+  "aliases": [
+    "galar",
+    "slowpoke",
+    "伽勒尔的样子",
+    "呆呆兽",
+    "呆呆兽 galar",
+    "呆呆兽 伽勒尔的样子"
+  ],
+  "maleRatio": 0.5,
+  "height": 12,
+  "weight": 360,
+  "catchRate": 190,
+  "baseExperienceYield": 63,
+  "baseFriendship": 50,
+  "eggCycles": 20,
+  "baseStats": {
+    "hp": 90,
+    "attack": 65,
+    "defence": 65,
+    "special_attack": 40,
+    "special_defence": 40,
+    "speed": 15
+  },
+  "evYield": {
+    "hp": 1,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": null,
+  "evolutions": [
+    {
+      "id": "slowpoke_slowbro",
+      "variant": "level_up",
+      "result": {
+        "raw": "slowbro",
+        "slug": "slowbro",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "withdraw"
+      ],
+      "requirementText": [
+        "37级以上"
+      ],
+      "requirementItemIds": [
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "37级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 37
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "slowpoke_slowbro",
+        "variant": "level_up",
+        "result": "slowbro",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "withdraw"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 37
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowpoke_slowking",
+      "variant": "trade",
+      "result": {
+        "raw": "slowking",
+        "slug": "slowking",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": true,
+      "learnableMoves": [],
+      "requirementText": [
+        "携带王者之证"
+      ],
+      "requirementItemIds": [
+        "kings_rock"
+      ],
+      "requirements": [
+        {
+          "variant": "held_item",
+          "text": "携带王者之证",
+          "raw": {
+            "variant": "held_item",
+            "itemCondition": "cobblemon:kings_rock"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "slowpoke_slowking",
+        "variant": "trade",
+        "result": "slowking",
+        "consumeHeldItem": true,
+        "learnableMoves": [],
+        "requirements": [
+          {
+            "variant": "held_item",
+            "itemCondition": "cobblemon:kings_rock"
+          }
+        ]
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "slowpoke",
+        "slug": "slowpoke",
+        "name": "呆呆兽",
+        "dexNumber": 79,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "slowpoke-galar",
+        "slug": "slowpoke",
+        "name": "呆呆兽",
+        "dexNumber": 79,
+        "formSlug": "slowpoke-galar",
+        "formName": "伽勒尔的样子"
+      },
+      {
+        "nodeId": "slowbro",
+        "slug": "slowbro",
+        "name": "呆壳兽",
+        "dexNumber": 80,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "slowbro-galar",
+        "slug": "slowbro",
+        "name": "呆壳兽",
+        "dexNumber": 80,
+        "formSlug": "slowbro-galar",
+        "formName": "伽勒尔的样子"
+      },
+      {
+        "nodeId": "slowking",
+        "slug": "slowking",
+        "name": "呆呆王",
+        "dexNumber": 199,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "slowking-galar",
+        "slug": "slowking",
+        "name": "呆呆王",
+        "dexNumber": 199,
+        "formSlug": "slowking-galar",
+        "formName": "伽勒尔的样子"
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "slowpoke",
+        "toNodeId": "slowbro",
+        "fromSlug": "slowpoke",
+        "toSlug": "slowbro",
+        "method": "level_up",
+        "requirementText": [
+          "37级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "slowpoke",
+        "toNodeId": "slowking",
+        "fromSlug": "slowpoke",
+        "toSlug": "slowking",
+        "method": "trade",
+        "requirementText": [
+          "携带王者之证"
+        ],
+        "requirementItemIds": [
+          "kings_rock"
+        ]
+      },
+      {
+        "fromNodeId": "slowpoke-galar",
+        "toNodeId": "slowbro-galar",
+        "fromSlug": "slowpoke",
+        "toSlug": "slowbro",
+        "method": "item_interact",
+        "requirementText": [
+          "使用伽勒豆蔻手环"
+        ],
+        "requirementItemIds": [
+          "galarica_cuff"
+        ]
+      },
+      {
+        "fromNodeId": "slowpoke-galar",
+        "toNodeId": "slowking-galar",
+        "fromSlug": "slowpoke",
+        "toSlug": "slowking",
+        "method": "item_interact",
+        "requirementText": [
+          "使用伽勒豆蔻花圈"
+        ],
+        "requirementItemIds": [
+          "galarica_wreath"
+        ]
+      }
+    ],
+    "roots": [
+      "slowpoke",
+      "slowpoke-galar"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "tm:shadowball",
+      "moveId": "shadowball",
+      "moveName": "暗影球",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:shadowball",
+      "moveId": "shadowball",
+      "moveName": "暗影球",
+      "type": "ghost",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:return",
+      "moveId": "return",
+      "moveName": "报恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:blizzard",
+      "moveId": "blizzard",
+      "moveName": "暴风雪",
+      "type": "ice",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hail",
+      "moveId": "hail",
+      "moveName": "冰雹",
+      "type": "ice",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:icebeam",
+      "moveId": "icebeam",
+      "moveName": "冰冻光束",
+      "type": "ice",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:icebeam",
+      "moveId": "icebeam",
+      "moveName": "冰冻光束",
+      "type": "ice",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:icywind",
+      "moveId": "icywind",
+      "moveName": "冰冻之风",
+      "type": "ice",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:icywind",
+      "moveId": "icywind",
+      "moveName": "冰冻之风",
+      "type": "ice",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:stomp",
+      "moveId": "stomp",
+      "moveName": "踩踏",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:whirlpool",
+      "moveId": "whirlpool",
+      "moveName": "潮旋",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "30:surf",
+      "moveId": "surf",
+      "moveName": "冲浪",
+      "type": "water",
+      "sourceType": "level",
+      "sourceValue": 30,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:surf",
+      "moveId": "surf",
+      "moveName": "冲浪",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:grassknot",
+      "moveId": "grassknot",
+      "moveName": "打草结",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:belch",
+      "moveId": "belch",
+      "moveName": "打嗝",
+      "type": "poison",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sunnyday",
+      "moveId": "sunnyday",
+      "moveName": "大晴天",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:fireblast",
+      "moveId": "fireblast",
+      "moveName": "大字爆炎",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:block",
+      "moveId": "block",
+      "moveName": "挡路",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:block",
+      "moveId": "block",
+      "moveName": "挡路",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:block",
+      "moveId": "block",
+      "moveName": "挡路",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:fissure",
+      "moveId": "fissure",
+      "moveName": "地裂",
+      "type": "ground",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:earthquake",
+      "moveId": "earthquake",
+      "moveName": "地震",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderwave",
+      "moveId": "thunderwave",
+      "moveName": "电磁波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:zapcannon",
+      "moveId": "zapcannon",
+      "moveName": "电磁炮",
+      "type": "electric",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "15:disable",
+      "moveId": "disable",
+      "moveName": "定身法",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 15,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:nightmare",
+      "moveId": "nightmare",
+      "moveName": "恶梦",
+      "type": "ghost",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:reflect",
+      "moveId": "reflect",
+      "moveName": "反射壁",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:rage",
+      "moveId": "rage",
+      "moveName": "愤怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:imprison",
+      "moveId": "imprison",
+      "moveName": "封印",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:storedpower",
+      "moveId": "storedpower",
+      "moveName": "辅助力量",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:bellydrum",
+      "moveId": "bellydrum",
+      "moveName": "腹鼓",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:strength",
+      "moveId": "strength",
+      "moveName": "怪力",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:expandingforce",
+      "moveId": "expandingforce",
+      "moveName": "广域战力",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:expandingforce",
+      "moveId": "expandingforce",
+      "moveName": "广域战力",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "9:yawn",
+      "moveId": "yawn",
+      "moveName": "哈欠",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 9,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psybeam",
+      "moveId": "psybeam",
+      "moveName": "幻象光线",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:echoedvoice",
+      "moveId": "echoedvoice",
+      "moveName": "回声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:skullbash",
+      "moveId": "skullbash",
+      "moveName": "火箭头锤",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "3:growl",
+      "moveId": "growl",
+      "moveName": "叫声",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 3,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:psywave",
+      "moveId": "psywave",
+      "moveName": "精神波",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psychicterrain",
+      "moveId": "psychicterrain",
+      "moveName": "精神场地",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psyshock",
+      "moveId": "psyshock",
+      "moveName": "精神冲击",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "36:psychic",
+      "moveId": "psychic",
+      "moveName": "精神强念",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 36,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psychic",
+      "moveId": "psychic",
+      "moveName": "精神强念",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:psychic",
+      "moveId": "psychic",
+      "moveName": "精神强念",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:toxic",
+      "moveId": "toxic",
+      "moveName": "剧毒",
+      "type": "poison",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:payday",
+      "moveId": "payday",
+      "moveName": "聚宝功",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:round",
+      "moveId": "round",
+      "moveName": "轮唱",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:attract",
+      "moveId": "attract",
+      "moveName": "迷人",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:secretpower",
+      "moveId": "secretpower",
+      "moveName": "秘密之力",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:confide",
+      "moveId": "confide",
+      "moveName": "密语",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:calmmind",
+      "moveId": "calmmind",
+      "moveName": "冥想",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:calmmind",
+      "moveId": "calmmind",
+      "moveName": "冥想",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mimic",
+      "moveId": "mimic",
+      "moveName": "模仿",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:magiccoat",
+      "moveId": "magiccoat",
+      "moveName": "魔法反射",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:magiccoat",
+      "moveId": "magiccoat",
+      "moveName": "魔法反射",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:mudshot",
+      "moveId": "mudshot",
+      "moveName": "泥巴射击",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "12:confusion",
+      "moveId": "confusion",
+      "moveName": "念力",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 12,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:afteryou",
+      "moveId": "afteryou",
+      "moveName": "您先请",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:afteryou",
+      "moveId": "afteryou",
+      "moveName": "您先请",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:waterfall",
+      "moveId": "waterfall",
+      "moveName": "攀瀑",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:bubblebeam",
+      "moveId": "bubblebeam",
+      "moveName": "泡沫光线",
+      "type": "water",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flamethrower",
+      "moveId": "flamethrower",
+      "moveName": "喷射火焰",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:flamethrower",
+      "moveId": "flamethrower",
+      "moveName": "喷射火焰",
+      "type": "fire",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:chillingwater",
+      "moveId": "chillingwater",
+      "moveName": "泼冷水",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:foulplay",
+      "moveId": "foulplay",
+      "moveName": "欺诈",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:foulplay",
+      "moveId": "foulplay",
+      "moveName": "欺诈",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:wonderroom",
+      "moveId": "wonderroom",
+      "moveName": "奇妙空间",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:wonderroom",
+      "moveId": "wonderroom",
+      "moveName": "奇妙空间",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:weatherball",
+      "moveId": "weatherball",
+      "moveName": "气象球",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:frustration",
+      "moveId": "frustration",
+      "moveName": "迁怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dive",
+      "moveId": "dive",
+      "moveName": "潜水",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:dive",
+      "moveId": "dive",
+      "moveName": "潜水",
+      "type": "water",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:mefirst",
+      "moveId": "mefirst",
+      "moveName": "抢先一步",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "42:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "level",
+      "sourceValue": 42,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:scald",
+      "moveId": "scald",
+      "moveName": "热水",
+      "type": "water",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:bide",
+      "moveId": "bide",
+      "moveName": "忍耐",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:triattack",
+      "moveId": "triattack",
+      "moveName": "三重攻击",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flash",
+      "moveId": "flash",
+      "moveName": "闪光",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:incinerate",
+      "moveId": "incinerate",
+      "moveName": "烧尽",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:safeguard",
+      "moveId": "safeguard",
+      "moveName": "神秘守护",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dreameater",
+      "moveId": "dreameater",
+      "moveName": "食梦",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:liquidation",
+      "moveId": "liquidation",
+      "moveName": "水流裂破",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:liquidation",
+      "moveId": "liquidation",
+      "moveName": "水流裂破",
+      "type": "water",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:aquatail",
+      "moveId": "aquatail",
+      "moveName": "水流尾",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:aquatail",
+      "moveId": "aquatail",
+      "moveName": "水流尾",
+      "type": "water",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hydropump",
+      "moveId": "hydropump",
+      "moveName": "水炮",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "6:watergun",
+      "moveId": "watergun",
+      "moveName": "水枪",
+      "type": "water",
+      "sourceType": "level",
+      "sourceValue": 6,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "18:waterpulse",
+      "moveId": "waterpulse",
+      "moveName": "水之波动",
+      "type": "water",
+      "sourceType": "level",
+      "sourceValue": 18,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:waterpulse",
+      "moveId": "waterpulse",
+      "moveName": "水之波动",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:waterpulse",
+      "moveId": "waterpulse",
+      "moveName": "水之波动",
+      "type": "water",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "27:amnesia",
+      "moveId": "amnesia",
+      "moveName": "瞬间失忆",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 27,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:amnesia",
+      "moveId": "amnesia",
+      "moveName": "瞬间失忆",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:teleport",
+      "moveId": "teleport",
+      "moveName": "瞬间移动",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bodyslam",
+      "moveId": "bodyslam",
+      "moveName": "泰山压顶",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:skillswap",
+      "moveId": "skillswap",
+      "moveName": "特性互换",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:skillswap",
+      "moveId": "skillswap",
+      "moveName": "特性互换",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "33:slackoff",
+      "moveId": "slackoff",
+      "moveName": "偷懒",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 33,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "21:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 21,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dig",
+      "moveId": "dig",
+      "moveName": "挖洞",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:mudsport",
+      "moveId": "mudsport",
+      "moveName": "玩泥巴",
+      "type": "ground",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:trick",
+      "moveId": "trick",
+      "moveName": "戏法",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:trick",
+      "moveId": "trick",
+      "moveName": "戏法",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:trickroom",
+      "moveId": "trickroom",
+      "moveName": "戏法空间",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:swagger",
+      "moveId": "swagger",
+      "moveName": "虚张声势",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:avalanche",
+      "moveId": "avalanche",
+      "moveName": "雪崩",
+      "type": "ice",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:snowscape",
+      "moveId": "snowscape",
+      "moveName": "雪景",
+      "type": "ice",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:brine",
+      "moveId": "brine",
+      "moveName": "盐水",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "24:zenheadbutt",
+      "moveId": "zenheadbutt",
+      "moveName": "意念头锤",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 24,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:zenheadbutt",
+      "moveId": "zenheadbutt",
+      "moveName": "意念头锤",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:zenheadbutt",
+      "moveId": "zenheadbutt",
+      "moveName": "意念头锤",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:telekinesis",
+      "moveId": "telekinesis",
+      "moveName": "意念移物",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:telekinesis",
+      "moveId": "telekinesis",
+      "moveName": "意念移物",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:captivate",
+      "moveId": "captivate",
+      "moveName": "诱惑",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:futuresight",
+      "moveId": "futuresight",
+      "moveName": "预知未来",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "45:healpulse",
+      "moveId": "healpulse",
+      "moveName": "治愈波动",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 45,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bulldoze",
+      "moveId": "bulldoze",
+      "moveName": "重踏",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bulldoze",
+      "moveId": "bulldoze",
+      "moveName": "重踏",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:naturalgift",
+      "moveId": "naturalgift",
+      "moveName": "自然之恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "39:psychup",
+      "moveId": "psychup",
+      "moveName": "自我暗示",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 39,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psychup",
+      "moveId": "psychup",
+      "moveName": "自我暗示",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "slowpoke-1",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke",
+        "slug": "slowpoke",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 5.4,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Beach",
+        "Dune Beach"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_beach"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "slowpoke-1",
+        "pokemon": "slowpoke",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 5.4,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_beach"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-2",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke",
+        "slug": "slowpoke",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 6,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is River"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_river"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:is_freezing"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "slowpoke-2",
+        "pokemon": "slowpoke",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 6,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_river"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_freezing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-3",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke",
+        "slug": "slowpoke",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "fishing",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 1.8,
+      "presets": [],
+      "biomeHints": [
+        "Is Beach",
+        "Dune Beach"
+      ],
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "#cobblemon:is_beach"
+        ]
+      },
+      "anticondition": null,
+      "weightMultipliers": [
+        {
+          "multiplier": 3,
+          "condition": {
+            "minLureLevel": 2,
+            "maxLureLevel": 2
+          }
+        },
+        {
+          "multiplier": 5,
+          "condition": {
+            "minLureLevel": 3
+          }
+        }
+      ],
+      "raw": {
+        "id": "slowpoke-3",
+        "pokemon": "slowpoke",
+        "type": "pokemon",
+        "spawnablePositionType": "fishing",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 1.8,
+        "weightMultipliers": [
+          {
+            "multiplier": 3,
+            "condition": {
+              "minLureLevel": 2,
+              "maxLureLevel": 2
+            }
+          },
+          {
+            "multiplier": 5,
+            "condition": {
+              "minLureLevel": 3
+            }
+          }
+        ],
+        "condition": {
+          "canSeeSky": true,
+          "biomes": [
+            "#cobblemon:is_beach"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-4",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke",
+        "slug": "slowpoke",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "fishing",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 2,
+      "presets": [],
+      "biomeHints": [
+        "Is Freshwater",
+        "Is River",
+        "Is Swamp"
+      ],
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "#cobblemon:is_freshwater"
+        ]
+      },
+      "anticondition": {
+        "biomes": [
+          "#cobblemon:is_freezing"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 3,
+          "condition": {
+            "minLureLevel": 2,
+            "maxLureLevel": 2
+          }
+        },
+        {
+          "multiplier": 5,
+          "condition": {
+            "minLureLevel": 3
+          }
+        }
+      ],
+      "raw": {
+        "id": "slowpoke-4",
+        "pokemon": "slowpoke",
+        "type": "pokemon",
+        "spawnablePositionType": "fishing",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 2,
+        "weightMultipliers": [
+          {
+            "multiplier": 3,
+            "condition": {
+              "minLureLevel": 2,
+              "maxLureLevel": 2
+            }
+          },
+          {
+            "multiplier": 5,
+            "condition": {
+              "minLureLevel": 3
+            }
+          }
+        ],
+        "condition": {
+          "canSeeSky": true,
+          "biomes": [
+            "#cobblemon:is_freshwater"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_freezing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-5",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke",
+        "slug": "slowpoke",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "fishing",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 1.8,
+      "presets": [],
+      "biomeHints": [
+        "Is Beach",
+        "Dune Beach"
+      ],
+      "condition": {
+        "canSeeSky": false,
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_beach"
+        ]
+      },
+      "anticondition": null,
+      "weightMultipliers": [
+        {
+          "multiplier": 3,
+          "condition": {
+            "minLureLevel": 2,
+            "maxLureLevel": 2
+          }
+        },
+        {
+          "multiplier": 5,
+          "condition": {
+            "minLureLevel": 3
+          }
+        }
+      ],
+      "raw": {
+        "id": "slowpoke-5",
+        "pokemon": "slowpoke",
+        "type": "pokemon",
+        "spawnablePositionType": "fishing",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 1.8,
+        "weightMultipliers": [
+          {
+            "multiplier": 3,
+            "condition": {
+              "minLureLevel": 2,
+              "maxLureLevel": 2
+            }
+          },
+          {
+            "multiplier": 5,
+            "condition": {
+              "minLureLevel": 3
+            }
+          }
+        ],
+        "condition": {
+          "canSeeSky": false,
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_beach"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-6",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke",
+        "slug": "slowpoke",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "fishing",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 2,
+      "presets": [],
+      "biomeHints": [
+        "Is Freshwater",
+        "Is River",
+        "Is Swamp"
+      ],
+      "condition": {
+        "canSeeSky": false,
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_freshwater"
+        ]
+      },
+      "anticondition": {
+        "biomes": [
+          "#cobblemon:is_freezing"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 3,
+          "condition": {
+            "minLureLevel": 2,
+            "maxLureLevel": 2
+          }
+        },
+        {
+          "multiplier": 5,
+          "condition": {
+            "minLureLevel": 3
+          }
+        }
+      ],
+      "raw": {
+        "id": "slowpoke-6",
+        "pokemon": "slowpoke",
+        "type": "pokemon",
+        "spawnablePositionType": "fishing",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 2,
+        "weightMultipliers": [
+          {
+            "multiplier": 3,
+            "condition": {
+              "minLureLevel": 2,
+              "maxLureLevel": 2
+            }
+          },
+          {
+            "multiplier": 5,
+            "condition": {
+              "minLureLevel": 3
+            }
+          }
+        ],
+        "condition": {
+          "canSeeSky": false,
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_freshwater"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_freezing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-galarian-7",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke galarian",
+        "slug": "slowpoke",
+        "aspectTokens": [
+          "galarian"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 5.4,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Mushroom Fields",
+        "Is Tropical Island",
+        "Tropics",
+        "Tropical Beach"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "minecraft:mushroom_fields",
+          "#cobblemon:is_tropical_island"
+        ],
+        "neededNearbyBlocks": [
+          "minecraft:water"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "slowpoke-galarian-7",
+        "pokemon": "slowpoke galarian",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 5.4,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "minecraft:mushroom_fields",
+            "#cobblemon:is_tropical_island"
+          ],
+          "neededNearbyBlocks": [
+            "minecraft:water"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-galarian-8",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke galarian",
+        "slug": "slowpoke",
+        "aspectTokens": [
+          "galarian"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "fishing",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 1.8,
+      "presets": [],
+      "biomeHints": [
+        "Mushroom Fields",
+        "Is Tropical Island",
+        "Tropics",
+        "Tropical Beach"
+      ],
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "minecraft:mushroom_fields",
+          "#cobblemon:is_tropical_island"
+        ]
+      },
+      "anticondition": null,
+      "weightMultipliers": [
+        {
+          "multiplier": 3,
+          "condition": {
+            "minLureLevel": 2,
+            "maxLureLevel": 2
+          }
+        },
+        {
+          "multiplier": 5,
+          "condition": {
+            "minLureLevel": 3
+          }
+        }
+      ],
+      "raw": {
+        "id": "slowpoke-galarian-8",
+        "pokemon": "slowpoke galarian",
+        "type": "pokemon",
+        "spawnablePositionType": "fishing",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 1.8,
+        "weightMultipliers": [
+          {
+            "multiplier": 3,
+            "condition": {
+              "minLureLevel": 2,
+              "maxLureLevel": 2
+            }
+          },
+          {
+            "multiplier": 5,
+            "condition": {
+              "minLureLevel": 3
+            }
+          }
+        ],
+        "condition": {
+          "canSeeSky": true,
+          "biomes": [
+            "minecraft:mushroom_fields",
+            "#cobblemon:is_tropical_island"
+          ]
+        }
+      }
+    },
+    {
+      "id": "slowpoke-galarian-9",
+      "sourceFile": "0079_slowpoke.json",
+      "pokemon": {
+        "raw": "slowpoke galarian",
+        "slug": "slowpoke",
+        "aspectTokens": [
+          "galarian"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "fishing",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "7-32",
+      "levelMin": 7,
+      "levelMax": 32,
+      "weight": 1.8,
+      "presets": [],
+      "biomeHints": [
+        "Mushroom Fields",
+        "Is Tropical Island",
+        "Tropics",
+        "Tropical Beach"
+      ],
+      "condition": {
+        "canSeeSky": false,
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "minecraft:mushroom_fields",
+          "#cobblemon:is_tropical_island"
+        ]
+      },
+      "anticondition": null,
+      "weightMultipliers": [
+        {
+          "multiplier": 3,
+          "condition": {
+            "minLureLevel": 2,
+            "maxLureLevel": 2
+          }
+        },
+        {
+          "multiplier": 5,
+          "condition": {
+            "minLureLevel": 3
+          }
+        }
+      ],
+      "raw": {
+        "id": "slowpoke-galarian-9",
+        "pokemon": "slowpoke galarian",
+        "type": "pokemon",
+        "spawnablePositionType": "fishing",
+        "bucket": "common",
+        "level": "7-32",
+        "weight": 1.8,
+        "weightMultipliers": [
+          {
+            "multiplier": 3,
+            "condition": {
+              "minLureLevel": 2,
+              "maxLureLevel": 2
+            }
+          },
+          {
+            "multiplier": 5,
+            "condition": {
+              "minLureLevel": 3
+            }
+          }
+        ],
+        "condition": {
+          "canSeeSky": false,
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "minecraft:mushroom_fields",
+            "#cobblemon:is_tropical_island"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "伽勒尔的样子",
+      "slug": "slowpoke-galar",
+      "aspects": [
+        "galarian"
+      ],
+      "labels": [
+        "gen8",
+        "galarian_form"
+      ],
+      "types": [
+        "psychic"
+      ],
+      "maleRatio": 0.5,
+      "height": 12,
+      "weight": 360,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {},
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [
+        {
+          "id": "gluttony",
+          "hidden": false,
+          "label": "Gluttony",
+          "slot": "first"
+        },
+        {
+          "id": "owntempo",
+          "hidden": false,
+          "label": "Owntempo",
+          "slot": "second"
+        },
+        {
+          "id": "regenerator",
+          "hidden": true,
+          "label": "Regenerator",
+          "slot": "hidden"
+        }
+      ],
+      "moves": [
+        {
+          "raw": "1:tackle",
+          "moveId": "tackle",
+          "moveName": "撞击",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "1:curse",
+          "moveId": "curse",
+          "moveName": "诅咒",
+          "type": "ghost",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "3:growl",
+          "moveId": "growl",
+          "moveName": "叫声",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 3,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "6:acid",
+          "moveId": "acid",
+          "moveName": "溶解液",
+          "type": "poison",
+          "sourceType": "level",
+          "sourceValue": 6,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "9:yawn",
+          "moveId": "yawn",
+          "moveName": "哈欠",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 9,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "12:confusion",
+          "moveId": "confusion",
+          "moveName": "念力",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 12,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "15:disable",
+          "moveId": "disable",
+          "moveName": "定身法",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 15,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "18:waterpulse",
+          "moveId": "waterpulse",
+          "moveName": "水之波动",
+          "type": "water",
+          "sourceType": "level",
+          "sourceValue": 18,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "21:headbutt",
+          "moveId": "headbutt",
+          "moveName": "头锤",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 21,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "24:zenheadbutt",
+          "moveId": "zenheadbutt",
+          "moveName": "意念头锤",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 24,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "27:amnesia",
+          "moveId": "amnesia",
+          "moveName": "瞬间失忆",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 27,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "30:surf",
+          "moveId": "surf",
+          "moveName": "冲浪",
+          "type": "water",
+          "sourceType": "level",
+          "sourceValue": 30,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "33:slackoff",
+          "moveId": "slackoff",
+          "moveName": "偷懒",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 33,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "36:psychic",
+          "moveId": "psychic",
+          "moveName": "精神强念",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 36,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "39:psychup",
+          "moveId": "psychup",
+          "moveName": "自我暗示",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 39,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "42:raindance",
+          "moveId": "raindance",
+          "moveName": "求雨",
+          "type": "water",
+          "sourceType": "level",
+          "sourceValue": 42,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "45:healpulse",
+          "moveId": "healpulse",
+          "moveName": "治愈波动",
+          "type": "psychic",
+          "sourceType": "level",
+          "sourceValue": 45,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "egg:belch",
+          "moveId": "belch",
+          "moveName": "打嗝",
+          "type": "poison",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "egg:bellydrum",
+          "moveId": "bellydrum",
+          "moveName": "腹鼓",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "egg:block",
+          "moveId": "block",
+          "moveName": "挡路",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "egg:stomp",
+          "moveId": "stomp",
+          "moveName": "踩踏",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:amnesia",
+          "moveId": "amnesia",
+          "moveName": "瞬间失忆",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:avalanche",
+          "moveId": "avalanche",
+          "moveName": "雪崩",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:blizzard",
+          "moveId": "blizzard",
+          "moveName": "暴风雪",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:block",
+          "moveId": "block",
+          "moveName": "挡路",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:bodyslam",
+          "moveId": "bodyslam",
+          "moveName": "泰山压顶",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:brine",
+          "moveId": "brine",
+          "moveName": "盐水",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:bulldoze",
+          "moveId": "bulldoze",
+          "moveName": "重踏",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:calmmind",
+          "moveId": "calmmind",
+          "moveName": "冥想",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:chillingwater",
+          "moveId": "chillingwater",
+          "moveName": "泼冷水",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:curse",
+          "moveId": "curse",
+          "moveName": "诅咒",
+          "type": "ghost",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:dig",
+          "moveId": "dig",
+          "moveName": "挖洞",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:dive",
+          "moveId": "dive",
+          "moveName": "潜水",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:earthquake",
+          "moveId": "earthquake",
+          "moveName": "地震",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:endure",
+          "moveId": "endure",
+          "moveName": "挺住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:expandingforce",
+          "moveId": "expandingforce",
+          "moveName": "广域战力",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:facade",
+          "moveId": "facade",
+          "moveName": "硬撑",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:fireblast",
+          "moveId": "fireblast",
+          "moveName": "大字爆炎",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:flamethrower",
+          "moveId": "flamethrower",
+          "moveName": "喷射火焰",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:foulplay",
+          "moveId": "foulplay",
+          "moveName": "欺诈",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:grassknot",
+          "moveId": "grassknot",
+          "moveName": "打草结",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:hail",
+          "moveId": "hail",
+          "moveName": "冰雹",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:headbutt",
+          "moveId": "headbutt",
+          "moveName": "头锤",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:hydropump",
+          "moveId": "hydropump",
+          "moveName": "水炮",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:icebeam",
+          "moveId": "icebeam",
+          "moveName": "冰冻光束",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:icywind",
+          "moveId": "icywind",
+          "moveName": "冰冻之风",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:imprison",
+          "moveId": "imprison",
+          "moveName": "封印",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:lightscreen",
+          "moveId": "lightscreen",
+          "moveName": "光墙",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:liquidation",
+          "moveId": "liquidation",
+          "moveName": "水流裂破",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:mudshot",
+          "moveId": "mudshot",
+          "moveName": "泥巴射击",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:payday",
+          "moveId": "payday",
+          "moveName": "聚宝功",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:protect",
+          "moveId": "protect",
+          "moveName": "守住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:psybeam",
+          "moveId": "psybeam",
+          "moveName": "幻象光线",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:psychic",
+          "moveId": "psychic",
+          "moveName": "精神强念",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:psychicterrain",
+          "moveId": "psychicterrain",
+          "moveName": "精神场地",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:psychup",
+          "moveId": "psychup",
+          "moveName": "自我暗示",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:psyshock",
+          "moveId": "psyshock",
+          "moveName": "精神冲击",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:raindance",
+          "moveId": "raindance",
+          "moveName": "求雨",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:safeguard",
+          "moveId": "safeguard",
+          "moveName": "神秘守护",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:shadowball",
+          "moveId": "shadowball",
+          "moveName": "暗影球",
+          "type": "ghost",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:skillswap",
+          "moveId": "skillswap",
+          "moveName": "特性互换",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:snowscape",
+          "moveId": "snowscape",
+          "moveName": "雪景",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:storedpower",
+          "moveId": "storedpower",
+          "moveName": "辅助力量",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:substitute",
+          "moveId": "substitute",
+          "moveName": "替身",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:sunnyday",
+          "moveId": "sunnyday",
+          "moveName": "大晴天",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:surf",
+          "moveId": "surf",
+          "moveName": "冲浪",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:terablast",
+          "moveId": "terablast",
+          "moveName": "太晶爆发",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:thunderwave",
+          "moveId": "thunderwave",
+          "moveName": "电磁波",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:triattack",
+          "moveId": "triattack",
+          "moveName": "三重攻击",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:trick",
+          "moveId": "trick",
+          "moveName": "戏法",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:trickroom",
+          "moveId": "trickroom",
+          "moveName": "戏法空间",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:waterfall",
+          "moveId": "waterfall",
+          "moveName": "攀瀑",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:waterpulse",
+          "moveId": "waterpulse",
+          "moveName": "水之波动",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:weatherball",
+          "moveId": "weatherball",
+          "moveName": "气象球",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:whirlpool",
+          "moveId": "whirlpool",
+          "moveName": "潮旋",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:wonderroom",
+          "moveId": "wonderroom",
+          "moveName": "奇妙空间",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tm:zenheadbutt",
+          "moveId": "zenheadbutt",
+          "moveName": "意念头锤",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:block",
+          "moveId": "block",
+          "moveName": "挡路",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:bulldoze",
+          "moveId": "bulldoze",
+          "moveName": "重踏",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:calmmind",
+          "moveId": "calmmind",
+          "moveName": "冥想",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:dive",
+          "moveId": "dive",
+          "moveName": "潜水",
+          "type": "water",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:expandingforce",
+          "moveId": "expandingforce",
+          "moveName": "广域战力",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:flamethrower",
+          "moveId": "flamethrower",
+          "moveName": "喷射火焰",
+          "type": "fire",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:foulplay",
+          "moveId": "foulplay",
+          "moveName": "欺诈",
+          "type": "dark",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:icebeam",
+          "moveId": "icebeam",
+          "moveName": "冰冻光束",
+          "type": "ice",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:icywind",
+          "moveId": "icywind",
+          "moveName": "冰冻之风",
+          "type": "ice",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:irontail",
+          "moveId": "irontail",
+          "moveName": "铁尾",
+          "type": "steel",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:liquidation",
+          "moveId": "liquidation",
+          "moveName": "水流裂破",
+          "type": "water",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:psychic",
+          "moveId": "psychic",
+          "moveName": "精神强念",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:shadowball",
+          "moveId": "shadowball",
+          "moveName": "暗影球",
+          "type": "ghost",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:skillswap",
+          "moveId": "skillswap",
+          "moveName": "特性互换",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:trick",
+          "moveId": "trick",
+          "moveName": "戏法",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:waterpulse",
+          "moveId": "waterpulse",
+          "moveName": "水之波动",
+          "type": "water",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:wonderroom",
+          "moveId": "wonderroom",
+          "moveName": "奇妙空间",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "tutor:zenheadbutt",
+          "moveId": "zenheadbutt",
+          "moveName": "意念头锤",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "legacy:attract",
+          "moveId": "attract",
+          "moveName": "迷人",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "legacy:futuresight",
+          "moveId": "futuresight",
+          "moveName": "预知未来",
+          "type": "psychic",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "legacy:round",
+          "moveId": "round",
+          "moveName": "轮唱",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "legacy:scald",
+          "moveId": "scald",
+          "moveName": "热水",
+          "type": "water",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        },
+        {
+          "raw": "legacy:snore",
+          "moveId": "snore",
+          "moveName": "打鼾",
+          "type": "normal",
+          "sourceType": "legacy",
+          "sourceValue": null,
+          "fromForm": "Galar",
+          "fromFormSlug": "slowpoke-galar"
+        }
+      ],
+      "evolutions": [
+        {
+          "id": "slowpoke_slowbrogalar",
+          "variant": "item_interact",
+          "result": {
+            "raw": "slowbro galarian",
+            "slug": "slowbro",
+            "aspectTokens": [
+              "galarian"
+            ]
+          },
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "shellsidearm"
+          ],
+          "requirementText": [
+            "使用伽勒豆蔻手环"
+          ],
+          "requirementItemIds": [
+            "galarica_cuff"
+          ],
+          "requirements": [],
+          "requiredContext": "cobblemon:galarica_cuff",
+          "fromForm": "Galar",
+          "raw": {
+            "id": "slowpoke_slowbrogalar",
+            "variant": "item_interact",
+            "result": "slowbro galarian",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "shellsidearm"
+            ],
+            "requirements": [],
+            "requiredContext": "cobblemon:galarica_cuff"
+          }
+        },
+        {
+          "id": "slowpoke_slowkinggalar",
+          "variant": "item_interact",
+          "result": {
+            "raw": "slowking galarian",
+            "slug": "slowking",
+            "aspectTokens": [
+              "galarian"
+            ]
+          },
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "eeriespell"
+          ],
+          "requirementText": [
+            "使用伽勒豆蔻花圈"
+          ],
+          "requirementItemIds": [
+            "galarica_wreath"
+          ],
+          "requirements": [],
+          "requiredContext": "cobblemon:galarica_wreath",
+          "fromForm": "Galar",
+          "raw": {
+            "id": "slowpoke_slowkinggalar",
+            "variant": "item_interact",
+            "result": "slowking galarian",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "eeriespell"
+            ],
+            "requirements": [],
+            "requiredContext": "cobblemon:galarica_wreath"
+          }
+        }
+      ],
+      "raw": {
+        "name": "Galar",
+        "primaryType": "psychic",
+        "maleRatio": 0.5,
+        "height": 12,
+        "weight": 360,
+        "pokedex": [
+          "cobblemon.species.slowpoke-galar.desc"
+        ],
+        "labels": [
+          "gen8",
+          "galarian_form"
+        ],
+        "aspects": [
+          "galarian"
+        ],
+        "abilities": [
+          "gluttony",
+          "owntempo",
+          "h:regenerator"
+        ],
+        "behaviour": {
+          "moving": {
+            "walk": {
+              "walkSpeed": 0.125
+            },
+            "swim": {
+              "swimSpeed": "0.2",
+              "canBreatheUnderwater": true
+            },
+            "canLook": false
+          },
+          "resting": {
+            "canSleep": true,
+            "light": "0-16",
+            "depth": "comatose",
+            "times": [
+              "any"
+            ],
+            "drowsyChance": 0.0028,
+            "rouseChance": 0.0042
+          },
+          "combat": {
+            "willFlee": false
+          }
+        },
+        "moves": [
+          "1:tackle",
+          "1:curse",
+          "3:growl",
+          "6:acid",
+          "9:yawn",
+          "12:confusion",
+          "15:disable",
+          "18:waterpulse",
+          "21:headbutt",
+          "24:zenheadbutt",
+          "27:amnesia",
+          "30:surf",
+          "33:slackoff",
+          "36:psychic",
+          "39:psychup",
+          "42:raindance",
+          "45:healpulse",
+          "egg:belch",
+          "egg:bellydrum",
+          "egg:block",
+          "egg:stomp",
+          "tm:amnesia",
+          "tm:avalanche",
+          "tm:blizzard",
+          "tm:block",
+          "tm:bodyslam",
+          "tm:brine",
+          "tm:bulldoze",
+          "tm:calmmind",
+          "tm:chillingwater",
+          "tm:curse",
+          "tm:dig",
+          "tm:dive",
+          "tm:earthquake",
+          "tm:endure",
+          "tm:expandingforce",
+          "tm:facade",
+          "tm:fireblast",
+          "tm:flamethrower",
+          "tm:foulplay",
+          "tm:grassknot",
+          "tm:hail",
+          "tm:headbutt",
+          "tm:helpinghand",
+          "tm:hydropump",
+          "tm:icebeam",
+          "tm:icywind",
+          "tm:imprison",
+          "tm:irontail",
+          "tm:lightscreen",
+          "tm:liquidation",
+          "tm:mudshot",
+          "tm:payday",
+          "tm:protect",
+          "tm:psybeam",
+          "tm:psychic",
+          "tm:psychicterrain",
+          "tm:psychup",
+          "tm:psyshock",
+          "tm:raindance",
+          "tm:rest",
+          "tm:safeguard",
+          "tm:shadowball",
+          "tm:skillswap",
+          "tm:sleeptalk",
+          "tm:snowscape",
+          "tm:storedpower",
+          "tm:substitute",
+          "tm:sunnyday",
+          "tm:surf",
+          "tm:swift",
+          "tm:takedown",
+          "tm:terablast",
+          "tm:thunderwave",
+          "tm:triattack",
+          "tm:trick",
+          "tm:trickroom",
+          "tm:waterfall",
+          "tm:waterpulse",
+          "tm:weatherball",
+          "tm:whirlpool",
+          "tm:wonderroom",
+          "tm:zenheadbutt",
+          "tutor:block",
+          "tutor:bulldoze",
+          "tutor:calmmind",
+          "tutor:dive",
+          "tutor:expandingforce",
+          "tutor:flamethrower",
+          "tutor:foulplay",
+          "tutor:helpinghand",
+          "tutor:icebeam",
+          "tutor:icywind",
+          "tutor:irontail",
+          "tutor:liquidation",
+          "tutor:psychic",
+          "tutor:rest",
+          "tutor:shadowball",
+          "tutor:skillswap",
+          "tutor:sleeptalk",
+          "tutor:swift",
+          "tutor:trick",
+          "tutor:waterpulse",
+          "tutor:wonderroom",
+          "tutor:zenheadbutt",
+          "legacy:attract",
+          "legacy:futuresight",
+          "legacy:round",
+          "legacy:scald",
+          "legacy:snore"
+        ],
+        "evolutions": [
+          {
+            "id": "slowpoke_slowbrogalar",
+            "variant": "item_interact",
+            "result": "slowbro galarian",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "shellsidearm"
+            ],
+            "requirements": [],
+            "requiredContext": "cobblemon:galarica_cuff"
+          },
+          {
+            "id": "slowpoke_slowkinggalar",
+            "variant": "item_interact",
+            "result": "slowking galarian",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "eeriespell"
+            ],
+            "requirements": [],
+            "requiredContext": "cobblemon:galarica_wreath"
+          }
+        ],
+        "battleOnly": false,
+        "drops": {
+          "amount": 4,
+          "entries": [
+            {
+              "item": "cobblemon:tasty_tail",
+              "quantityRange": "0-1"
+            },
+            {
+              "item": "cobblemon:galarica_nuts",
+              "quantityRange": "0-1"
+            },
+            {
+              "item": "cobblemon:lagging_tail",
+              "percentage": 2.5
+            },
+            {
+              "item": "cobblemon:chesto_berry",
+              "percentage": 2.5
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "drops": {
+    "amount": 4,
+    "entries": [
+      {
+        "item": "cobblemon:tasty_tail",
+        "quantityRange": "0-1"
+      },
+      {
+        "item": "cobblemon:kings_rock",
+        "percentage": 2.5
+      },
+      {
+        "item": "cobblemon:lagging_tail",
+        "percentage": 2.5
+      },
+      {
+        "item": "cobblemon:chesto_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 79,
+    "name": "Slowpoke",
+    "primaryType": "water",
+    "secondaryType": "psychic",
+    "maleRatio": 0.5,
+    "height": 12,
+    "weight": 360,
+    "pokedex": [
+      "cobblemon.species.slowpoke.desc"
+    ],
+    "labels": [
+      "gen1",
+      "kantonian_form"
+    ],
+    "aspects": [],
+    "abilities": [
+      "oblivious",
+      "owntempo",
+      "h:regenerator"
+    ],
+    "eggGroups": [
+      "monster",
+      "water_1"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "attack": 65,
+      "defence": 65,
+      "special_attack": 40,
+      "special_defence": 40,
+      "speed": 15
+    },
+    "evYield": {
+      "hp": 1,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 63,
+    "experienceGroup": "medium_fast",
+    "catchRate": 190,
+    "eggCycles": 20,
+    "baseFriendship": 50,
+    "features": [
+      "galarian"
+    ],
+    "baseScale": 1,
+    "hitbox": {
+      "width": 1.2,
+      "height": 0.7,
+      "fixed": false
+    },
+    "behaviour": {
+      "moving": {
+        "swim": {
+          "swimSpeed": 0.08,
+          "canBreatheUnderwater": true
+        },
+        "walk": {
+          "walkSpeed": 0.125
+        },
+        "canLook": false
+      },
+      "resting": {
+        "canSleep": true,
+        "light": "0-16",
+        "depth": "comatose",
+        "times": [
+          "any"
+        ],
+        "drowsyChance": 0.0028,
+        "rouseChance": 0.0042
+      },
+      "combat": {
+        "willFlee": false
+      }
+    },
+    "drops": {
+      "amount": 4,
+      "entries": [
+        {
+          "item": "cobblemon:tasty_tail",
+          "quantityRange": "0-1"
+        },
+        {
+          "item": "cobblemon:kings_rock",
+          "percentage": 2.5
+        },
+        {
+          "item": "cobblemon:lagging_tail",
+          "percentage": 2.5
+        },
+        {
+          "item": "cobblemon:chesto_berry",
+          "percentage": 2.5
+        }
+      ]
+    },
+    "moves": [
+      "1:curse",
+      "1:tackle",
+      "3:growl",
+      "6:watergun",
+      "9:yawn",
+      "12:confusion",
+      "15:disable",
+      "18:waterpulse",
+      "21:headbutt",
+      "24:zenheadbutt",
+      "27:amnesia",
+      "30:surf",
+      "33:slackoff",
+      "36:psychic",
+      "39:psychup",
+      "42:raindance",
+      "45:healpulse",
+      "egg:belch",
+      "egg:bellydrum",
+      "egg:block",
+      "egg:mefirst",
+      "egg:mudsport",
+      "egg:snore",
+      "egg:stomp",
+      "tm:afteryou",
+      "tm:amnesia",
+      "tm:aquatail",
+      "tm:avalanche",
+      "tm:blizzard",
+      "tm:block",
+      "tm:bodyslam",
+      "tm:brine",
+      "tm:bulldoze",
+      "tm:calmmind",
+      "tm:chillingwater",
+      "tm:curse",
+      "tm:dig",
+      "tm:dive",
+      "tm:dreameater",
+      "tm:earthquake",
+      "tm:echoedvoice",
+      "tm:endure",
+      "tm:expandingforce",
+      "tm:facade",
+      "tm:fireblast",
+      "tm:flamethrower",
+      "tm:flash",
+      "tm:foulplay",
+      "tm:grassknot",
+      "tm:hail",
+      "tm:headbutt",
+      "tm:helpinghand",
+      "tm:hydropump",
+      "tm:icebeam",
+      "tm:icywind",
+      "tm:imprison",
+      "tm:incinerate",
+      "tm:irontail",
+      "tm:lightscreen",
+      "tm:liquidation",
+      "tm:magiccoat",
+      "tm:mudshot",
+      "tm:payday",
+      "tm:protect",
+      "tm:psybeam",
+      "tm:psychic",
+      "tm:psychicterrain",
+      "tm:psychup",
+      "tm:psyshock",
+      "tm:raindance",
+      "tm:recycle",
+      "tm:rest",
+      "tm:safeguard",
+      "tm:shadowball",
+      "tm:signalbeam",
+      "tm:skillswap",
+      "tm:sleeptalk",
+      "tm:snore",
+      "tm:snowscape",
+      "tm:storedpower",
+      "tm:strength",
+      "tm:substitute",
+      "tm:sunnyday",
+      "tm:surf",
+      "tm:swift",
+      "tm:takedown",
+      "tm:telekinesis",
+      "tm:terablast",
+      "tm:thunderwave",
+      "tm:triattack",
+      "tm:trick",
+      "tm:trickroom",
+      "tm:waterfall",
+      "tm:waterpulse",
+      "tm:weatherball",
+      "tm:whirlpool",
+      "tm:wonderroom",
+      "tm:zenheadbutt",
+      "tutor:afteryou",
+      "tutor:aquatail",
+      "tutor:block",
+      "tutor:bulldoze",
+      "tutor:calmmind",
+      "tutor:dive",
+      "tutor:expandingforce",
+      "tutor:flamethrower",
+      "tutor:foulplay",
+      "tutor:helpinghand",
+      "tutor:icebeam",
+      "tutor:icywind",
+      "tutor:irontail",
+      "tutor:liquidation",
+      "tutor:magiccoat",
+      "tutor:psychic",
+      "tutor:recycle",
+      "tutor:rest",
+      "tutor:shadowball",
+      "tutor:signalbeam",
+      "tutor:skillswap",
+      "tutor:sleeptalk",
+      "tutor:snore",
+      "tutor:swift",
+      "tutor:telekinesis",
+      "tutor:trick",
+      "tutor:waterpulse",
+      "tutor:wonderroom",
+      "tutor:zenheadbutt",
+      "legacy:attract",
+      "legacy:bide",
+      "legacy:bubblebeam",
+      "legacy:captivate",
+      "legacy:confide",
+      "legacy:doubleedge",
+      "legacy:doubleteam",
+      "legacy:fissure",
+      "legacy:frustration",
+      "legacy:futuresight",
+      "legacy:hiddenpower",
+      "legacy:mimic",
+      "legacy:mudslap",
+      "legacy:naturalgift",
+      "legacy:nightmare",
+      "legacy:psywave",
+      "legacy:rage",
+      "legacy:reflect",
+      "legacy:return",
+      "legacy:round",
+      "legacy:scald",
+      "legacy:secretpower",
+      "legacy:skullbash",
+      "legacy:swagger",
+      "legacy:teleport",
+      "legacy:toxic",
+      "legacy:zapcannon"
+    ],
+    "evolutions": [
+      {
+        "id": "slowpoke_slowbro",
+        "variant": "level_up",
+        "result": "slowbro",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "withdraw"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 37
+          }
+        ]
+      },
+      {
+        "id": "slowpoke_slowking",
+        "variant": "trade",
+        "result": "slowking",
+        "consumeHeldItem": true,
+        "learnableMoves": [],
+        "requirements": [
+          {
+            "variant": "held_item",
+            "itemCondition": "cobblemon:kings_rock"
+          }
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "name": "Galar",
+        "primaryType": "psychic",
+        "maleRatio": 0.5,
+        "height": 12,
+        "weight": 360,
+        "pokedex": [
+          "cobblemon.species.slowpoke-galar.desc"
+        ],
+        "labels": [
+          "gen8",
+          "galarian_form"
+        ],
+        "aspects": [
+          "galarian"
+        ],
+        "abilities": [
+          "gluttony",
+          "owntempo",
+          "h:regenerator"
+        ],
+        "behaviour": {
+          "moving": {
+            "walk": {
+              "walkSpeed": 0.125
+            },
+            "swim": {
+              "swimSpeed": "0.2",
+              "canBreatheUnderwater": true
+            },
+            "canLook": false
+          },
+          "resting": {
+            "canSleep": true,
+            "light": "0-16",
+            "depth": "comatose",
+            "times": [
+              "any"
+            ],
+            "drowsyChance": 0.0028,
+            "rouseChance": 0.0042
+          },
+          "combat": {
+            "willFlee": false
+          }
+        },
+        "moves": [
+          "1:tackle",
+          "1:curse",
+          "3:growl",
+          "6:acid",
+          "9:yawn",
+          "12:confusion",
+          "15:disable",
+          "18:waterpulse",
+          "21:headbutt",
+          "24:zenheadbutt",
+          "27:amnesia",
+          "30:surf",
+          "33:slackoff",
+          "36:psychic",
+          "39:psychup",
+          "42:raindance",
+          "45:healpulse",
+          "egg:belch",
+          "egg:bellydrum",
+          "egg:block",
+          "egg:stomp",
+          "tm:amnesia",
+          "tm:avalanche",
+          "tm:blizzard",
+          "tm:block",
+          "tm:bodyslam",
+          "tm:brine",
+          "tm:bulldoze",
+          "tm:calmmind",
+          "tm:chillingwater",
+          "tm:curse",
+          "tm:dig",
+          "tm:dive",
+          "tm:earthquake",
+          "tm:endure",
+          "tm:expandingforce",
+          "tm:facade",
+          "tm:fireblast",
+          "tm:flamethrower",
+          "tm:foulplay",
+          "tm:grassknot",
+          "tm:hail",
+          "tm:headbutt",
+          "tm:helpinghand",
+          "tm:hydropump",
+          "tm:icebeam",
+          "tm:icywind",
+          "tm:imprison",
+          "tm:irontail",
+          "tm:lightscreen",
+          "tm:liquidation",
+          "tm:mudshot",
+          "tm:payday",
+          "tm:protect",
+          "tm:psybeam",
+          "tm:psychic",
+          "tm:psychicterrain",
+          "tm:psychup",
+          "tm:psyshock",
+          "tm:raindance",
+          "tm:rest",
+          "tm:safeguard",
+          "tm:shadowball",
+          "tm:skillswap",
+          "tm:sleeptalk",
+          "tm:snowscape",
+          "tm:storedpower",
+          "tm:substitute",
+          "tm:sunnyday",
+          "tm:surf",
+          "tm:swift",
+          "tm:takedown",
+          "tm:terablast",
+          "tm:thunderwave",
+          "tm:triattack",
+          "tm:trick",
+          "tm:trickroom",
+          "tm:waterfall",
+          "tm:waterpulse",
+          "tm:weatherball",
+          "tm:whirlpool",
+          "tm:wonderroom",
+          "tm:zenheadbutt",
+          "tutor:block",
+          "tutor:bulldoze",
+          "tutor:calmmind",
+          "tutor:dive",
+          "tutor:expandingforce",
+          "tutor:flamethrower",
+          "tutor:foulplay",
+          "tutor:helpinghand",
+          "tutor:icebeam",
+          "tutor:icywind",
+          "tutor:irontail",
+          "tutor:liquidation",
+          "tutor:psychic",
+          "tutor:rest",
+          "tutor:shadowball",
+          "tutor:skillswap",
+          "tutor:sleeptalk",
+          "tutor:swift",
+          "tutor:trick",
+          "tutor:waterpulse",
+          "tutor:wonderroom",
+          "tutor:zenheadbutt",
+          "legacy:attract",
+          "legacy:futuresight",
+          "legacy:round",
+          "legacy:scald",
+          "legacy:snore"
+        ],
+        "evolutions": [
+          {
+            "id": "slowpoke_slowbrogalar",
+            "variant": "item_interact",
+            "result": "slowbro galarian",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "shellsidearm"
+            ],
+            "requirements": [],
+            "requiredContext": "cobblemon:galarica_cuff"
+          },
+          {
+            "id": "slowpoke_slowkinggalar",
+            "variant": "item_interact",
+            "result": "slowking galarian",
+            "consumeHeldItem": false,
+            "learnableMoves": [
+              "eeriespell"
+            ],
+            "requirements": [],
+            "requiredContext": "cobblemon:galarica_wreath"
+          }
+        ],
+        "battleOnly": false,
+        "drops": {
+          "amount": 4,
+          "entries": [
+            {
+              "item": "cobblemon:tasty_tail",
+              "quantityRange": "0-1"
+            },
+            {
+              "item": "cobblemon:galarica_nuts",
+              "quantityRange": "0-1"
+            },
+            {
+              "item": "cobblemon:lagging_tail",
+              "percentage": 2.5
+            },
+            {
+              "item": "cobblemon:chesto_berry",
+              "percentage": 2.5
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

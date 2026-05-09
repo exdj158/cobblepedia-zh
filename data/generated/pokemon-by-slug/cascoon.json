@@ -1,0 +1,534 @@
+{
+  "slug": "cascoon",
+  "name": "盾甲茧",
+  "dexNumber": 268,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "bug"
+  ],
+  "abilities": [
+    {
+      "id": "shedskin",
+      "hidden": false,
+      "label": "Shedskin",
+      "slot": "first"
+    },
+    {
+      "id": "shedskin",
+      "hidden": true,
+      "label": "Shedskin",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "bug"
+  ],
+  "labels": [
+    "gen3"
+  ],
+  "aspects": [
+    "cascoon-cocoon"
+  ],
+  "aliases": [
+    "cascoon",
+    "盾甲茧"
+  ],
+  "maleRatio": 0.5,
+  "height": 7,
+  "weight": 115,
+  "catchRate": 120,
+  "baseExperienceYield": 72,
+  "baseFriendship": 50,
+  "eggCycles": 15,
+  "baseStats": {
+    "hp": 50,
+    "attack": 35,
+    "defence": 55,
+    "special_attack": 25,
+    "special_defence": 25,
+    "speed": 15
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 2,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": {
+    "raw": "wurmple",
+    "slug": "wurmple",
+    "aspectTokens": []
+  },
+  "evolutions": [
+    {
+      "id": "cascoon_dustox",
+      "variant": "level_up",
+      "result": {
+        "raw": "dustox",
+        "slug": "dustox",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "gust"
+      ],
+      "requirementText": [
+        "10级以上"
+      ],
+      "requirementItemIds": [
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "level",
+          "text": "10级以上",
+          "raw": {
+            "variant": "level",
+            "minLevel": 10
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "cascoon_dustox",
+        "variant": "level_up",
+        "result": "dustox",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "gust"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 10
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "wurmple",
+        "slug": "wurmple",
+        "name": "刺尾虫",
+        "dexNumber": 265,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "silcoon",
+        "slug": "silcoon",
+        "name": "甲壳茧",
+        "dexNumber": 266,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "beautifly",
+        "slug": "beautifly",
+        "name": "狩猎凤蝶",
+        "dexNumber": 267,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "cascoon",
+        "slug": "cascoon",
+        "name": "盾甲茧",
+        "dexNumber": 268,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "dustox",
+        "slug": "dustox",
+        "name": "毒粉蛾",
+        "dexNumber": 269,
+        "formSlug": null,
+        "formName": null
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "cascoon",
+        "toNodeId": "dustox",
+        "fromSlug": "cascoon",
+        "toSlug": "dustox",
+        "method": "level_up",
+        "requirementText": [
+          "10级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "silcoon",
+        "toNodeId": "beautifly",
+        "fromSlug": "silcoon",
+        "toSlug": "beautifly",
+        "method": "level_up",
+        "requirementText": [
+          "10级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "wurmple",
+        "toNodeId": "cascoon",
+        "fromSlug": "wurmple",
+        "toSlug": "cascoon",
+        "method": "level_up",
+        "requirementText": [
+          "7级以上",
+          "属性：wurmple cocoon_species=cascoon"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "wurmple",
+        "toNodeId": "silcoon",
+        "fromSlug": "wurmple",
+        "toSlug": "silcoon",
+        "method": "level_up",
+        "requirementText": [
+          "7级以上",
+          "属性：wurmple cocoon_species=silcoon"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "wurmple"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "1:harden",
+      "moveId": "harden",
+      "moveName": "变硬",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:poisonsting",
+      "moveId": "poisonsting",
+      "moveName": "毒针",
+      "type": "poison",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:skittersmack",
+      "moveId": "skittersmack",
+      "moveName": "爬击",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:skittersmack",
+      "moveId": "skittersmack",
+      "moveName": "爬击",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irondefense",
+      "moveId": "irondefense",
+      "moveName": "铁壁",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irondefense",
+      "moveId": "irondefense",
+      "moveName": "铁壁",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:stringshot",
+      "moveId": "stringshot",
+      "moveName": "吐丝",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [],
+  "forms": [],
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "minecraft:string",
+        "quantityRange": "0-2"
+      },
+      {
+        "item": "cobblemon:pecha_berry",
+        "percentage": 2.5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 268,
+    "name": "Cascoon",
+    "primaryType": "bug",
+    "maleRatio": 0.5,
+    "height": 7,
+    "weight": 115,
+    "pokedex": [
+      "cobblemon.species.cascoon.desc"
+    ],
+    "labels": [
+      "gen3"
+    ],
+    "aspects": [
+      "cascoon-cocoon"
+    ],
+    "abilities": [
+      "shedskin",
+      "h:shedskin"
+    ],
+    "eggGroups": [
+      "bug"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "attack": 35,
+      "defence": 55,
+      "special_attack": 25,
+      "special_defence": 25,
+      "speed": 15
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 2,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 72,
+    "experienceGroup": "medium_fast",
+    "catchRate": 120,
+    "eggCycles": 15,
+    "baseFriendship": 50,
+    "baseScale": 1,
+    "hitbox": {
+      "width": 0.85,
+      "height": 0.65,
+      "fixed": false
+    },
+    "standingEyeHeight": 0.35,
+    "behaviour": {
+      "moving": {
+        "walk": {
+          "canWalk": false
+        },
+        "swim": {
+          "canSwimInWater": false,
+          "avoidsWater": true
+        },
+        "canLook": false
+      },
+      "resting": {
+        "times": [
+          "day"
+        ],
+        "drowsyChance": 0.0033,
+        "rouseChance": 0.0042
+      },
+      "combat": {
+        "willFlee": false
+      }
+    },
+    "drops": {
+      "amount": 3,
+      "entries": [
+        {
+          "item": "minecraft:string",
+          "quantityRange": "0-2"
+        },
+        {
+          "item": "cobblemon:pecha_berry",
+          "percentage": 2.5
+        }
+      ]
+    },
+    "moves": [
+      "1:harden",
+      "1:tackle",
+      "1:poisonsting",
+      "tm:bugbite",
+      "tm:electroweb",
+      "tm:irondefense",
+      "tm:skittersmack",
+      "tm:stringshot",
+      "tm:terablast",
+      "tutor:bugbite",
+      "tutor:electroweb",
+      "tutor:irondefense",
+      "tutor:skittersmack",
+      "tutor:stringshot",
+      "legacy:snore"
+    ],
+    "preEvolution": "wurmple",
+    "evolutions": [
+      {
+        "id": "cascoon_dustox",
+        "variant": "level_up",
+        "result": "dustox",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "gust"
+        ],
+        "requirements": [
+          {
+            "variant": "level",
+            "minLevel": 10
+          }
+        ],
+        "drops": {
+          "amount": 1,
+          "entries": [
+            {
+              "type": "evolution",
+              "item": "cobblemon:shed_shell",
+              "percentage": 100,
+              "requirements": []
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

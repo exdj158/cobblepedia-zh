@@ -1,0 +1,2557 @@
+{
+  "slug": "oinkologne",
+  "name": "飘香豚",
+  "dexNumber": 916,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "normal"
+  ],
+  "abilities": [
+    {
+      "id": "lingeringaroma",
+      "hidden": false,
+      "label": "Lingeringaroma",
+      "slot": "first"
+    },
+    {
+      "id": "gluttony",
+      "hidden": false,
+      "label": "Gluttony",
+      "slot": "second"
+    },
+    {
+      "id": "thickfat",
+      "hidden": true,
+      "label": "Thickfat",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "field"
+  ],
+  "labels": [
+    "gen9"
+  ],
+  "aspects": [
+    "male"
+  ],
+  "aliases": [
+    "f",
+    "oinkologne",
+    "雌性的样子",
+    "飘香豚",
+    "飘香豚 f",
+    "飘香豚 雌性的样子"
+  ],
+  "maleRatio": 1,
+  "height": 10,
+  "weight": 1200,
+  "catchRate": 100,
+  "baseExperienceYield": 171,
+  "baseFriendship": 50,
+  "eggCycles": 15,
+  "baseStats": {
+    "hp": 110,
+    "attack": 100,
+    "defence": 75,
+    "special_attack": 59,
+    "special_defence": 80,
+    "speed": 65
+  },
+  "evYield": {
+    "hp": 2,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "preEvolution": {
+    "raw": "lechonk",
+    "slug": "lechonk",
+    "aspectTokens": []
+  },
+  "evolutions": [],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "lechonk",
+        "slug": "lechonk",
+        "name": "爱吃豚",
+        "dexNumber": 915,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "oinkologne",
+        "slug": "oinkologne",
+        "name": "飘香豚",
+        "dexNumber": 916,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "oinkologne-f",
+        "slug": "oinkologne",
+        "name": "飘香豚",
+        "dexNumber": 916,
+        "formSlug": "oinkologne-f",
+        "formName": "雌性的样子"
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "lechonk",
+        "toNodeId": "oinkologne",
+        "fromSlug": "lechonk",
+        "toSlug": "oinkologne",
+        "method": "level_up",
+        "requirementText": [
+          "18级以上",
+          "仅限雄性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "lechonk",
+        "toNodeId": "oinkologne-f",
+        "fromSlug": "lechonk",
+        "toSlug": "oinkologne",
+        "method": "level_up",
+        "requirementText": [
+          "18级以上",
+          "仅限雌性"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "lechonk"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "tm:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "38:uproar",
+      "moveId": "uproar",
+      "moveName": "吵闹",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 38,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:uproar",
+      "moveId": "uproar",
+      "moveName": "吵闹",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:uproar",
+      "moveId": "uproar",
+      "moveName": "吵闹",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "54:belch",
+      "moveId": "belch",
+      "moveName": "打嗝",
+      "type": "poison",
+      "sourceType": "level",
+      "sourceValue": 54,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "48:earthpower",
+      "moveId": "earthpower",
+      "moveName": "大地之力",
+      "type": "ground",
+      "sourceType": "level",
+      "sourceValue": 48,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:earthpower",
+      "moveId": "earthpower",
+      "moveName": "大地之力",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:earthpower",
+      "moveId": "earthpower",
+      "moveName": "大地之力",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:stuffcheeks",
+      "moveId": "stuffcheeks",
+      "moveName": "大快朵颐",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sunnyday",
+      "moveId": "sunnyday",
+      "moveName": "大晴天",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:stompingtantrum",
+      "moveId": "stompingtantrum",
+      "moveName": "跺脚",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:stompingtantrum",
+      "moveId": "stompingtantrum",
+      "moveName": "跺脚",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:superfang",
+      "moveId": "superfang",
+      "moveName": "愤怒门牙",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:superfang",
+      "moveId": "superfang",
+      "moveName": "愤怒门牙",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "27:yawn",
+      "moveId": "yawn",
+      "moveName": "哈欠",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 27,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "8:echoedvoice",
+      "moveId": "echoedvoice",
+      "moveName": "回声",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 8,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:echoedvoice",
+      "moveId": "echoedvoice",
+      "moveName": "回声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hypervoice",
+      "moveId": "hypervoice",
+      "moveName": "巨声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hypervoice",
+      "moveId": "hypervoice",
+      "moveName": "巨声",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "15:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 15,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "5:disarmingvoice",
+      "moveId": "disarmingvoice",
+      "moveName": "魅惑之声",
+      "type": "fairy",
+      "sourceType": "level",
+      "sourceValue": 5,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:disarmingvoice",
+      "moveId": "disarmingvoice",
+      "moveName": "魅惑之声",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "26:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 26,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:energyball",
+      "moveId": "energyball",
+      "moveName": "能量球",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:energyball",
+      "moveId": "energyball",
+      "moveName": "能量球",
+      "type": "grass",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "12:mudshot",
+      "moveId": "mudshot",
+      "moveName": "泥巴射击",
+      "type": "ground",
+      "sourceType": "level",
+      "sourceValue": 12,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:mudshot",
+      "moveId": "mudshot",
+      "moveName": "泥巴射击",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:spitup",
+      "moveId": "spitup",
+      "moveName": "喷出",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:chillingwater",
+      "moveId": "chillingwater",
+      "moveName": "泼冷水",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bodypress",
+      "moveId": "bodypress",
+      "moveName": "扑击",
+      "type": "fighting",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:trailblaze",
+      "moveId": "trailblaze",
+      "moveName": "起草",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "42:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 42,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:highhorsepower",
+      "moveId": "highhorsepower",
+      "moveName": "十万马力",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:highhorsepower",
+      "moveId": "highhorsepower",
+      "moveName": "十万马力",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bodyslam",
+      "moveId": "bodyslam",
+      "moveName": "泰山压顶",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:ironhead",
+      "moveId": "ironhead",
+      "moveName": "铁头",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:ironhead",
+      "moveId": "ironhead",
+      "moveName": "铁头",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "23:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 23,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:swallow",
+      "moveId": "swallow",
+      "moveName": "吞下",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "17:dig",
+      "moveId": "dig",
+      "moveName": "挖洞",
+      "type": "ground",
+      "sourceType": "level",
+      "sourceValue": 17,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dig",
+      "moveId": "dig",
+      "moveName": "挖洞",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:playrough",
+      "moveId": "playrough",
+      "moveName": "嬉闹",
+      "type": "fairy",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thief",
+      "moveId": "thief",
+      "moveName": "小偷",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:lashout",
+      "moveId": "lashout",
+      "moveName": "泄愤",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:lashout",
+      "moveId": "lashout",
+      "moveName": "泄愤",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:stockpile",
+      "moveId": "stockpile",
+      "moveName": "蓄力",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tailwhip",
+      "moveId": "tailwhip",
+      "moveName": "摇尾巴",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:zenheadbutt",
+      "moveId": "zenheadbutt",
+      "moveName": "意念头锤",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:zenheadbutt",
+      "moveId": "zenheadbutt",
+      "moveName": "意念头锤",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bulletseed",
+      "moveId": "bulletseed",
+      "moveName": "种子机关枪",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:seedbomb",
+      "moveId": "seedbomb",
+      "moveName": "种子炸弹",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:seedbomb",
+      "moveId": "seedbomb",
+      "moveName": "种子炸弹",
+      "type": "grass",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bulldoze",
+      "moveId": "bulldoze",
+      "moveName": "重踏",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bulldoze",
+      "moveId": "bulldoze",
+      "moveName": "重踏",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "34:workup",
+      "moveId": "workup",
+      "moveName": "自我激励",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 34,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:workup",
+      "moveId": "workup",
+      "moveName": "自我激励",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "oinkologne-1",
+      "sourceFile": "0916_oinkologne.json",
+      "pokemon": {
+        "raw": "oinkologne",
+        "slug": "oinkologne",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "18-49",
+      "levelMin": 18,
+      "levelMax": 49,
+      "weight": 1,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Mushroom",
+        "Dark Forest",
+        "Mushroom Fields",
+        "Is Temperate",
+        "Is Forest",
+        "Is Plains"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_mushroom",
+          "#cobblemon:is_temperate"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "minecraft:mushroom_fields"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 0.25,
+          "condition": {
+            "timeRange": "night"
+          }
+        }
+      ],
+      "raw": {
+        "id": "oinkologne-1",
+        "pokemon": "oinkologne",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "18-49",
+        "weight": 1,
+        "weightMultiplier": {
+          "multiplier": 0.25,
+          "condition": {
+            "timeRange": "night"
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_mushroom",
+            "#cobblemon:is_temperate"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "minecraft:mushroom_fields"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oinkologne-2",
+      "sourceFile": "0916_oinkologne.json",
+      "pokemon": {
+        "raw": "oinkologne",
+        "slug": "oinkologne",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "18-49",
+      "levelMin": 18,
+      "levelMax": 49,
+      "weight": 0.2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Swamp",
+        "Mangrove Swamp",
+        "Swamp"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_swamp"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 0.25,
+          "condition": {
+            "timeRange": "night"
+          }
+        }
+      ],
+      "raw": {
+        "id": "oinkologne-2",
+        "pokemon": "oinkologne",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "18-49",
+        "weight": 0.2,
+        "weightMultiplier": {
+          "multiplier": 0.25,
+          "condition": {
+            "timeRange": "night"
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_swamp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oinkologne-3",
+      "sourceFile": "0916_oinkologne.json",
+      "pokemon": {
+        "raw": "oinkologne",
+        "slug": "oinkologne",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "18-49",
+      "levelMin": 18,
+      "levelMax": 49,
+      "weight": 1,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Nether/is Crimson",
+        "Crimson Forest",
+        "Crimson Glowing Woods",
+        "Nether/is Fungus",
+        "Warped Forest",
+        "Nether/is Overgrowth"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "biomes": [
+          "#cobblemon:nether/is_crimson",
+          "#cobblemon:nether/is_fungus",
+          "#cobblemon:nether/is_overgrowth"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:nether/is_warped"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "oinkologne-3",
+        "pokemon": "oinkologne",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "18-49",
+        "weight": 1,
+        "condition": {
+          "biomes": [
+            "#cobblemon:nether/is_crimson",
+            "#cobblemon:nether/is_fungus",
+            "#cobblemon:nether/is_overgrowth"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:nether/is_warped"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "雌性的样子",
+      "slug": "oinkologne-f",
+      "aspects": [
+        "female"
+      ],
+      "labels": [
+        "gen9"
+      ],
+      "types": [
+        "normal"
+      ],
+      "maleRatio": 0,
+      "height": 10,
+      "weight": 1200,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {
+        "hp": 115,
+        "attack": 90,
+        "defence": 70,
+        "special_attack": 59,
+        "special_defence": 90,
+        "speed": 65
+      },
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [
+        {
+          "id": "aromaveil",
+          "hidden": false,
+          "label": "Aromaveil",
+          "slot": "first"
+        },
+        {
+          "id": "gluttony",
+          "hidden": false,
+          "label": "Gluttony",
+          "slot": "second"
+        },
+        {
+          "id": "thickfat",
+          "hidden": true,
+          "label": "Thickfat",
+          "slot": "hidden"
+        }
+      ],
+      "moves": [
+        {
+          "raw": "1:tackle",
+          "moveId": "tackle",
+          "moveName": "撞击",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "1:tailwhip",
+          "moveId": "tailwhip",
+          "moveName": "摇尾巴",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "3:disarmingvoice",
+          "moveId": "disarmingvoice",
+          "moveName": "魅惑之声",
+          "type": "fairy",
+          "sourceType": "level",
+          "sourceValue": 3,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "6:echoedvoice",
+          "moveId": "echoedvoice",
+          "moveName": "回声",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 6,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "9:mudshot",
+          "moveId": "mudshot",
+          "moveName": "泥巴射击",
+          "type": "ground",
+          "sourceType": "level",
+          "sourceValue": 9,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "12:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 12,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "15:dig",
+          "moveId": "dig",
+          "moveName": "挖洞",
+          "type": "ground",
+          "sourceType": "level",
+          "sourceValue": 15,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "17:headbutt",
+          "moveId": "headbutt",
+          "moveName": "头锤",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 17,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "23:yawn",
+          "moveId": "yawn",
+          "moveName": "哈欠",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 23,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "28:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 28,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "30:workup",
+          "moveId": "workup",
+          "moveName": "自我激励",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 30,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "34:uproar",
+          "moveId": "uproar",
+          "moveName": "吵闹",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 34,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "39:doubleedge",
+          "moveId": "doubleedge",
+          "moveName": "舍身冲撞",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 39,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "45:earthpower",
+          "moveId": "earthpower",
+          "moveName": "大地之力",
+          "type": "ground",
+          "sourceType": "level",
+          "sourceValue": 45,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "51:belch",
+          "moveId": "belch",
+          "moveName": "打嗝",
+          "type": "poison",
+          "sourceType": "level",
+          "sourceValue": 51,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "egg:endeavor",
+          "moveId": "endeavor",
+          "moveName": "蛮干",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "egg:spitup",
+          "moveId": "spitup",
+          "moveName": "喷出",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "egg:stockpile",
+          "moveId": "stockpile",
+          "moveName": "蓄力",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "egg:stuffcheeks",
+          "moveId": "stuffcheeks",
+          "moveName": "大快朵颐",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "egg:swallow",
+          "moveId": "swallow",
+          "moveName": "吞下",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:bodypress",
+          "moveId": "bodypress",
+          "moveName": "扑击",
+          "type": "fighting",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:bodyslam",
+          "moveId": "bodyslam",
+          "moveName": "泰山压顶",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:bulldoze",
+          "moveId": "bulldoze",
+          "moveName": "重踏",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:bulletseed",
+          "moveId": "bulletseed",
+          "moveName": "种子机关枪",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:chillingwater",
+          "moveId": "chillingwater",
+          "moveName": "泼冷水",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:curse",
+          "moveId": "curse",
+          "moveName": "诅咒",
+          "type": "ghost",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:dig",
+          "moveId": "dig",
+          "moveName": "挖洞",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:disarmingvoice",
+          "moveId": "disarmingvoice",
+          "moveName": "魅惑之声",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:doubleedge",
+          "moveId": "doubleedge",
+          "moveName": "舍身冲撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:earthpower",
+          "moveId": "earthpower",
+          "moveName": "大地之力",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:echoedvoice",
+          "moveId": "echoedvoice",
+          "moveName": "回声",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:endeavor",
+          "moveId": "endeavor",
+          "moveName": "蛮干",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:endure",
+          "moveId": "endure",
+          "moveName": "挺住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:energyball",
+          "moveId": "energyball",
+          "moveName": "能量球",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:facade",
+          "moveId": "facade",
+          "moveName": "硬撑",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:headbutt",
+          "moveId": "headbutt",
+          "moveName": "头锤",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:highhorsepower",
+          "moveId": "highhorsepower",
+          "moveName": "十万马力",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:hypervoice",
+          "moveId": "hypervoice",
+          "moveName": "巨声",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:ironhead",
+          "moveId": "ironhead",
+          "moveName": "铁头",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:lashout",
+          "moveId": "lashout",
+          "moveName": "泄愤",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:mudshot",
+          "moveId": "mudshot",
+          "moveName": "泥巴射击",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:mudslap",
+          "moveId": "mudslap",
+          "moveName": "掷泥",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:playrough",
+          "moveId": "playrough",
+          "moveName": "嬉闹",
+          "type": "fairy",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:protect",
+          "moveId": "protect",
+          "moveName": "守住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:raindance",
+          "moveId": "raindance",
+          "moveName": "求雨",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:seedbomb",
+          "moveId": "seedbomb",
+          "moveName": "种子炸弹",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:stompingtantrum",
+          "moveId": "stompingtantrum",
+          "moveName": "跺脚",
+          "type": "ground",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:substitute",
+          "moveId": "substitute",
+          "moveName": "替身",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:sunnyday",
+          "moveId": "sunnyday",
+          "moveName": "大晴天",
+          "type": "fire",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:superfang",
+          "moveId": "superfang",
+          "moveName": "愤怒门牙",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:terablast",
+          "moveId": "terablast",
+          "moveName": "太晶爆发",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:thief",
+          "moveId": "thief",
+          "moveName": "小偷",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:trailblaze",
+          "moveId": "trailblaze",
+          "moveName": "起草",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:uproar",
+          "moveId": "uproar",
+          "moveName": "吵闹",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:workup",
+          "moveId": "workup",
+          "moveName": "自我激励",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tm:zenheadbutt",
+          "moveId": "zenheadbutt",
+          "moveName": "意念头锤",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:bulldoze",
+          "moveId": "bulldoze",
+          "moveName": "重踏",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:covet",
+          "moveId": "covet",
+          "moveName": "渴望",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:earthpower",
+          "moveId": "earthpower",
+          "moveName": "大地之力",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:endeavor",
+          "moveId": "endeavor",
+          "moveName": "蛮干",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:energyball",
+          "moveId": "energyball",
+          "moveName": "能量球",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:helpinghand",
+          "moveId": "helpinghand",
+          "moveName": "帮助",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:highhorsepower",
+          "moveId": "highhorsepower",
+          "moveName": "十万马力",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:hypervoice",
+          "moveId": "hypervoice",
+          "moveName": "巨声",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:ironhead",
+          "moveId": "ironhead",
+          "moveName": "铁头",
+          "type": "steel",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:lashout",
+          "moveId": "lashout",
+          "moveName": "泄愤",
+          "type": "dark",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:mudslap",
+          "moveId": "mudslap",
+          "moveName": "掷泥",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:playrough",
+          "moveId": "playrough",
+          "moveName": "嬉闹",
+          "type": "fairy",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:seedbomb",
+          "moveId": "seedbomb",
+          "moveName": "种子炸弹",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:stompingtantrum",
+          "moveId": "stompingtantrum",
+          "moveName": "跺脚",
+          "type": "ground",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:superfang",
+          "moveId": "superfang",
+          "moveName": "愤怒门牙",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:uproar",
+          "moveId": "uproar",
+          "moveName": "吵闹",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        },
+        {
+          "raw": "tutor:zenheadbutt",
+          "moveId": "zenheadbutt",
+          "moveName": "意念头锤",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "F",
+          "fromFormSlug": "oinkologne-f"
+        }
+      ],
+      "evolutions": [],
+      "raw": {
+        "name": "F",
+        "primaryType": "normal",
+        "maleRatio": 0,
+        "height": 10,
+        "weight": 1200,
+        "pokedex": [
+          "cobblemon.species.oinkologne-f.desc"
+        ],
+        "labels": [
+          "gen9"
+        ],
+        "aspects": [
+          "female"
+        ],
+        "abilities": [
+          "aromaveil",
+          "gluttony",
+          "h:thickfat"
+        ],
+        "baseStats": {
+          "hp": 115,
+          "attack": 90,
+          "defence": 70,
+          "special_attack": 59,
+          "special_defence": 90,
+          "speed": 65
+        },
+        "moves": [
+          "1:tackle",
+          "1:tailwhip",
+          "3:disarmingvoice",
+          "6:echoedvoice",
+          "9:mudshot",
+          "12:covet",
+          "15:dig",
+          "17:headbutt",
+          "23:yawn",
+          "28:takedown",
+          "30:workup",
+          "34:uproar",
+          "39:doubleedge",
+          "45:earthpower",
+          "51:belch",
+          "egg:endeavor",
+          "egg:spitup",
+          "egg:stockpile",
+          "egg:stuffcheeks",
+          "egg:swallow",
+          "tm:bodypress",
+          "tm:bodyslam",
+          "tm:bulldoze",
+          "tm:bulletseed",
+          "tm:chillingwater",
+          "tm:covet",
+          "tm:curse",
+          "tm:dig",
+          "tm:disarmingvoice",
+          "tm:doubleedge",
+          "tm:earthpower",
+          "tm:echoedvoice",
+          "tm:endeavor",
+          "tm:endure",
+          "tm:energyball",
+          "tm:facade",
+          "tm:gigaimpact",
+          "tm:headbutt",
+          "tm:helpinghand",
+          "tm:highhorsepower",
+          "tm:hyperbeam",
+          "tm:hypervoice",
+          "tm:ironhead",
+          "tm:lashout",
+          "tm:mudshot",
+          "tm:mudslap",
+          "tm:playrough",
+          "tm:protect",
+          "tm:raindance",
+          "tm:rest",
+          "tm:seedbomb",
+          "tm:sleeptalk",
+          "tm:stompingtantrum",
+          "tm:substitute",
+          "tm:sunnyday",
+          "tm:superfang",
+          "tm:takedown",
+          "tm:terablast",
+          "tm:thief",
+          "tm:trailblaze",
+          "tm:uproar",
+          "tm:workup",
+          "tm:zenheadbutt",
+          "tutor:bulldoze",
+          "tutor:covet",
+          "tutor:earthpower",
+          "tutor:endeavor",
+          "tutor:energyball",
+          "tutor:gigaimpact",
+          "tutor:helpinghand",
+          "tutor:highhorsepower",
+          "tutor:hyperbeam",
+          "tutor:hypervoice",
+          "tutor:ironhead",
+          "tutor:lashout",
+          "tutor:mudslap",
+          "tutor:playrough",
+          "tutor:rest",
+          "tutor:seedbomb",
+          "tutor:sleeptalk",
+          "tutor:stompingtantrum",
+          "tutor:superfang",
+          "tutor:uproar",
+          "tutor:zenheadbutt"
+        ],
+        "preEvolution": "lechonk",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    }
+  ],
+  "drops": {
+    "amount": 4,
+    "entries": [
+      {
+        "item": "minecraft:porkchop",
+        "quantityRange": "1-3"
+      },
+      {
+        "item": "cobblemon:oran_berry",
+        "percentage": 5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 916,
+    "name": "Oinkologne",
+    "primaryType": "normal",
+    "maleRatio": 1,
+    "height": 10,
+    "weight": 1200,
+    "pokedex": [
+      "cobblemon.species.oinkologne.desc"
+    ],
+    "labels": [
+      "gen9"
+    ],
+    "aspects": [
+      "male"
+    ],
+    "abilities": [
+      "lingeringaroma",
+      "gluttony",
+      "h:thickfat"
+    ],
+    "eggGroups": [
+      "field"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "attack": 100,
+      "defence": 75,
+      "special_attack": 59,
+      "special_defence": 80,
+      "speed": 65
+    },
+    "evYield": {
+      "hp": 2,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 0
+    },
+    "baseExperienceYield": 171,
+    "experienceGroup": "medium_fast",
+    "catchRate": 100,
+    "eggCycles": 15,
+    "baseFriendship": 50,
+    "baseScale": 1,
+    "hitbox": {
+      "width": 0.8,
+      "height": 1.1,
+      "fixed": false
+    },
+    "behaviour": {
+      "resting": {
+        "canSleep": true,
+        "light": "0-4",
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "moving": {
+        "walk": {
+          "walkSpeed": 0.14
+        },
+        "swim": {
+          "avoidsWater": true
+        }
+      },
+      "herd": {
+        "maxSize": "7",
+        "toleratedLeaders": [
+          {
+            "pokemon": "grumpig",
+            "tier": 1
+          },
+          {
+            "pokemon": "pignite",
+            "tier": 1
+          },
+          {
+            "pokemon": "oinkologne",
+            "tier": 1
+          },
+          {
+            "pokemon": "emboar",
+            "tier": 2
+          }
+        ]
+      },
+      "combat": {
+        "willDefendOwner": true
+      }
+    },
+    "drops": {
+      "amount": 4,
+      "entries": [
+        {
+          "item": "minecraft:porkchop",
+          "quantityRange": "1-3"
+        },
+        {
+          "item": "cobblemon:oran_berry",
+          "percentage": 5
+        }
+      ]
+    },
+    "moves": [
+      "1:tackle",
+      "1:tailwhip",
+      "5:disarmingvoice",
+      "8:echoedvoice",
+      "12:mudshot",
+      "15:covet",
+      "17:dig",
+      "23:headbutt",
+      "26:takedown",
+      "27:yawn",
+      "34:workup",
+      "38:uproar",
+      "42:doubleedge",
+      "48:earthpower",
+      "54:belch",
+      "egg:endeavor",
+      "egg:spitup",
+      "egg:stockpile",
+      "egg:stuffcheeks",
+      "egg:swallow",
+      "tm:bodypress",
+      "tm:bodyslam",
+      "tm:bulldoze",
+      "tm:bulletseed",
+      "tm:chillingwater",
+      "tm:covet",
+      "tm:curse",
+      "tm:dig",
+      "tm:disarmingvoice",
+      "tm:doubleedge",
+      "tm:earthpower",
+      "tm:echoedvoice",
+      "tm:endeavor",
+      "tm:endure",
+      "tm:energyball",
+      "tm:facade",
+      "tm:gigaimpact",
+      "tm:headbutt",
+      "tm:helpinghand",
+      "tm:highhorsepower",
+      "tm:hyperbeam",
+      "tm:hypervoice",
+      "tm:ironhead",
+      "tm:lashout",
+      "tm:mudshot",
+      "tm:mudslap",
+      "tm:playrough",
+      "tm:protect",
+      "tm:raindance",
+      "tm:rest",
+      "tm:seedbomb",
+      "tm:sleeptalk",
+      "tm:stompingtantrum",
+      "tm:substitute",
+      "tm:sunnyday",
+      "tm:superfang",
+      "tm:takedown",
+      "tm:terablast",
+      "tm:thief",
+      "tm:trailblaze",
+      "tm:uproar",
+      "tm:workup",
+      "tm:zenheadbutt",
+      "tutor:bulldoze",
+      "tutor:covet",
+      "tutor:earthpower",
+      "tutor:endeavor",
+      "tutor:energyball",
+      "tutor:gigaimpact",
+      "tutor:helpinghand",
+      "tutor:highhorsepower",
+      "tutor:hyperbeam",
+      "tutor:hypervoice",
+      "tutor:ironhead",
+      "tutor:lashout",
+      "tutor:mudslap",
+      "tutor:playrough",
+      "tutor:rest",
+      "tutor:seedbomb",
+      "tutor:sleeptalk",
+      "tutor:stompingtantrum",
+      "tutor:superfang",
+      "tutor:uproar",
+      "tutor:zenheadbutt"
+    ],
+    "preEvolution": "lechonk",
+    "evolutions": [],
+    "forms": [
+      {
+        "name": "F",
+        "primaryType": "normal",
+        "maleRatio": 0,
+        "height": 10,
+        "weight": 1200,
+        "pokedex": [
+          "cobblemon.species.oinkologne-f.desc"
+        ],
+        "labels": [
+          "gen9"
+        ],
+        "aspects": [
+          "female"
+        ],
+        "abilities": [
+          "aromaveil",
+          "gluttony",
+          "h:thickfat"
+        ],
+        "baseStats": {
+          "hp": 115,
+          "attack": 90,
+          "defence": 70,
+          "special_attack": 59,
+          "special_defence": 90,
+          "speed": 65
+        },
+        "moves": [
+          "1:tackle",
+          "1:tailwhip",
+          "3:disarmingvoice",
+          "6:echoedvoice",
+          "9:mudshot",
+          "12:covet",
+          "15:dig",
+          "17:headbutt",
+          "23:yawn",
+          "28:takedown",
+          "30:workup",
+          "34:uproar",
+          "39:doubleedge",
+          "45:earthpower",
+          "51:belch",
+          "egg:endeavor",
+          "egg:spitup",
+          "egg:stockpile",
+          "egg:stuffcheeks",
+          "egg:swallow",
+          "tm:bodypress",
+          "tm:bodyslam",
+          "tm:bulldoze",
+          "tm:bulletseed",
+          "tm:chillingwater",
+          "tm:covet",
+          "tm:curse",
+          "tm:dig",
+          "tm:disarmingvoice",
+          "tm:doubleedge",
+          "tm:earthpower",
+          "tm:echoedvoice",
+          "tm:endeavor",
+          "tm:endure",
+          "tm:energyball",
+          "tm:facade",
+          "tm:gigaimpact",
+          "tm:headbutt",
+          "tm:helpinghand",
+          "tm:highhorsepower",
+          "tm:hyperbeam",
+          "tm:hypervoice",
+          "tm:ironhead",
+          "tm:lashout",
+          "tm:mudshot",
+          "tm:mudslap",
+          "tm:playrough",
+          "tm:protect",
+          "tm:raindance",
+          "tm:rest",
+          "tm:seedbomb",
+          "tm:sleeptalk",
+          "tm:stompingtantrum",
+          "tm:substitute",
+          "tm:sunnyday",
+          "tm:superfang",
+          "tm:takedown",
+          "tm:terablast",
+          "tm:thief",
+          "tm:trailblaze",
+          "tm:uproar",
+          "tm:workup",
+          "tm:zenheadbutt",
+          "tutor:bulldoze",
+          "tutor:covet",
+          "tutor:earthpower",
+          "tutor:endeavor",
+          "tutor:energyball",
+          "tutor:gigaimpact",
+          "tutor:helpinghand",
+          "tutor:highhorsepower",
+          "tutor:hyperbeam",
+          "tutor:hypervoice",
+          "tutor:ironhead",
+          "tutor:lashout",
+          "tutor:mudslap",
+          "tutor:playrough",
+          "tutor:rest",
+          "tutor:seedbomb",
+          "tutor:sleeptalk",
+          "tutor:stompingtantrum",
+          "tutor:superfang",
+          "tutor:uproar",
+          "tutor:zenheadbutt"
+        ],
+        "preEvolution": "lechonk",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    ]
+  }
+}

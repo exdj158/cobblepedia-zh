@@ -1,0 +1,93 @@
+{
+  "axekick": {
+    "moveId": "axekick",
+    "moveName": "下压踢",
+    "type": "fighting",
+    "category": "physical",
+    "basePower": 120,
+    "accuracy": 90,
+    "alwaysHits": false,
+    "shortDescription": "将踢起的脚跟往下劈向对手进行攻击。有时会使对手混乱。如果劈偏则自己会受到伤害。",
+    "description": "Has a 30% chance to confuse the target. If this attack is not successful, the user loses half of its maximum HP, rounded down, as crash damage. Pokemon with the Magic Guard Ability are unaffected by crash damage.",
+    "effect": [
+      "是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。\n如果招式未命中、被守住状态阻挡，因为属性相性或特性而没有产生效果，自身承受最大ＨＰ的1⁄2（向下取整）的反作用力伤害。\n使用者具有魔法防守特性时，招式没有产生效果时使用者不会承受伤害。\n使用者具有舍身特性时，该招式威力提升20%。\n\n下压踢有30%的几率使目标陷入混乱状态。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "hitmonlee",
+        "name": "飞腿郎",
+        "dexNumber": 106,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "medicham",
+        "name": "恰雷姆",
+        "dexNumber": 308,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [
+          53
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "lilligant",
+        "name": "裙儿小姐",
+        "dexNumber": 549,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "grass"
+        ],
+        "levelUpLevels": [
+          5
+        ],
+        "baseAvailable": false,
+        "forms": [
+          {
+            "name": "Hisui",
+            "slug": "lilligant-hisui"
+          }
+        ]
+      },
+      {
+        "slug": "lokix",
+        "name": "烈腿蝗",
+        "dexNumber": 920,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "bug"
+        ],
+        "levelUpLevels": [
+          53
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

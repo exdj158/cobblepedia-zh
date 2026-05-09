@@ -1,0 +1,2980 @@
+{
+  "slug": "electrode",
+  "name": "顽皮雷弹",
+  "dexNumber": 101,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "electric"
+  ],
+  "abilities": [
+    {
+      "id": "soundproof",
+      "hidden": false,
+      "label": "Soundproof",
+      "slot": "first"
+    },
+    {
+      "id": "static",
+      "hidden": false,
+      "label": "Static",
+      "slot": "second"
+    },
+    {
+      "id": "aftermath",
+      "hidden": true,
+      "label": "Aftermath",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "mineral"
+  ],
+  "labels": [
+    "gen1",
+    "kantonian_form"
+  ],
+  "aspects": [],
+  "aliases": [
+    "electrode",
+    "hisui",
+    "洗翠的样子",
+    "顽皮雷弹",
+    "顽皮雷弹 hisui",
+    "顽皮雷弹 洗翠的样子"
+  ],
+  "maleRatio": -1,
+  "height": 12,
+  "weight": 666,
+  "catchRate": 60,
+  "baseExperienceYield": 172,
+  "baseFriendship": 50,
+  "eggCycles": 20,
+  "baseStats": {
+    "hp": 60,
+    "attack": 50,
+    "defence": 70,
+    "special_attack": 80,
+    "special_defence": 80,
+    "speed": 150
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  },
+  "preEvolution": {
+    "raw": "voltorb",
+    "slug": "voltorb",
+    "aspectTokens": []
+  },
+  "evolutions": [],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "voltorb",
+        "slug": "voltorb",
+        "name": "霹雳电球",
+        "dexNumber": 100,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "voltorb-hisui",
+        "slug": "voltorb",
+        "name": "霹雳电球",
+        "dexNumber": 100,
+        "formSlug": "voltorb-hisui",
+        "formName": "洗翠的样子"
+      },
+      {
+        "nodeId": "electrode",
+        "slug": "electrode",
+        "name": "顽皮雷弹",
+        "dexNumber": 101,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "electrode-hisui",
+        "slug": "electrode",
+        "name": "顽皮雷弹",
+        "dexNumber": 101,
+        "formSlug": "electrode-hisui",
+        "formName": "洗翠的样子"
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "voltorb",
+        "toNodeId": "electrode",
+        "fromSlug": "voltorb",
+        "toSlug": "electrode",
+        "method": "level_up",
+        "requirementText": [
+          "30级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "voltorb-hisui",
+        "toNodeId": "electrode-hisui",
+        "fromSlug": "voltorb",
+        "toSlug": "electrode",
+        "method": "item_interact",
+        "requirementText": [
+          "使用叶之石"
+        ],
+        "requirementItemIds": [
+          "leaf_stone"
+        ]
+      }
+    ],
+    "roots": [
+      "voltorb",
+      "voltorb-hisui"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "tm:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:return",
+      "moveId": "return",
+      "moveName": "报恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:charge",
+      "moveId": "charge",
+      "moveName": "充电",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:charge",
+      "moveId": "charge",
+      "moveName": "充电",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "16:chargebeam",
+      "moveId": "chargebeam",
+      "moveName": "充电光束",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 16,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:chargebeam",
+      "moveId": "chargebeam",
+      "moveName": "充电光束",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:chargebeam",
+      "moveId": "chargebeam",
+      "moveName": "充电光束",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:magneticflux",
+      "moveId": "magneticflux",
+      "moveName": "磁场操控",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "13:screech",
+      "moveId": "screech",
+      "moveName": "刺耳声",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 13,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:screech",
+      "moveId": "screech",
+      "moveName": "刺耳声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunder",
+      "moveId": "thunder",
+      "moveName": "打雷",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "47:explosion",
+      "moveId": "explosion",
+      "moveName": "大爆炸",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 47,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:explosion",
+      "moveId": "explosion",
+      "moveName": "大爆炸",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderwave",
+      "moveId": "thunderwave",
+      "moveName": "电磁波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:zapcannon",
+      "moveId": "zapcannon",
+      "moveName": "电磁炮",
+      "type": "electric",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "36:magnetrise",
+      "moveId": "magnetrise",
+      "moveName": "电磁飘浮",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 36,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:magnetrise",
+      "moveId": "magnetrise",
+      "moveName": "电磁飘浮",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:magnetrise",
+      "moveId": "magnetrise",
+      "moveName": "电磁飘浮",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "9:spark",
+      "moveId": "spark",
+      "moveName": "电光",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 9,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:thundershock",
+      "moveId": "thundershock",
+      "moveName": "电击",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:shockwave",
+      "moveId": "shockwave",
+      "moveName": "电击波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:shockwave",
+      "moveId": "shockwave",
+      "moveName": "电击波",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:risingvoltage",
+      "moveId": "risingvoltage",
+      "moveName": "电力上升",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:risingvoltage",
+      "moveId": "risingvoltage",
+      "moveName": "电力上升",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electricterrain",
+      "moveId": "electricterrain",
+      "moveName": "电气场地",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "22:electroball",
+      "moveId": "electroball",
+      "moveName": "电球",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 22,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroball",
+      "moveId": "electroball",
+      "moveName": "电球",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:assurance",
+      "moveId": "assurance",
+      "moveName": "恶意追击",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:reflect",
+      "moveId": "reflect",
+      "moveName": "反射壁",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "41:discharge",
+      "moveId": "discharge",
+      "moveName": "放电",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 41,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:rage",
+      "moveId": "rage",
+      "moveName": "愤怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:wildcharge",
+      "moveId": "wildcharge",
+      "moveName": "疯狂伏特",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:wildcharge",
+      "moveId": "wildcharge",
+      "moveName": "疯狂伏特",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:voltswitch",
+      "moveId": "voltswitch",
+      "moveName": "伏特替换",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "20:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 20,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:agility",
+      "moveId": "agility",
+      "moveName": "高速移动",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:eerieimpulse",
+      "moveId": "eerieimpulse",
+      "moveName": "怪异电波",
+      "type": "electric",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:eerieimpulse",
+      "moveId": "eerieimpulse",
+      "moveName": "怪异电波",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "29:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 29,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:scaryface",
+      "moveId": "scaryface",
+      "moveName": "鬼面",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "11:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "level",
+      "sourceValue": 11,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rollout",
+      "moveId": "rollout",
+      "moveName": "滚动",
+      "type": "rock",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:refresh",
+      "moveId": "refresh",
+      "moveName": "焕然一新",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:recycle",
+      "moveId": "recycle",
+      "moveName": "回收利用",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:skullbash",
+      "moveId": "skullbash",
+      "moveName": "火箭头锤",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:metalsound",
+      "moveId": "metalsound",
+      "moveName": "金属音",
+      "type": "steel",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:metalsound",
+      "moveId": "metalsound",
+      "moveName": "金属音",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "58:mirrorcoat",
+      "moveId": "mirrorcoat",
+      "moveName": "镜面反射",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 58,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:toxic",
+      "moveId": "toxic",
+      "moveName": "剧毒",
+      "type": "poison",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:round",
+      "moveId": "round",
+      "moveName": "轮唱",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:secretpower",
+      "moveId": "secretpower",
+      "moveName": "秘密之力",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:confide",
+      "moveId": "confide",
+      "moveName": "密语",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mimic",
+      "moveId": "mimic",
+      "moveName": "模仿",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:magiccoat",
+      "moveId": "magiccoat",
+      "moveName": "魔法反射",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:magiccoat",
+      "moveId": "magiccoat",
+      "moveName": "魔法反射",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:foulplay",
+      "moveId": "foulplay",
+      "moveName": "欺诈",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:foulplay",
+      "moveId": "foulplay",
+      "moveName": "欺诈",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:frustration",
+      "moveId": "frustration",
+      "moveName": "迁怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:bide",
+      "moveId": "bide",
+      "moveName": "忍耐",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:supercellslam",
+      "moveId": "supercellslam",
+      "moveName": "闪电强袭",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flash",
+      "moveId": "flash",
+      "moveName": "闪光",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thunderbolt",
+      "moveId": "thunderbolt",
+      "moveName": "十万伏特",
+      "type": "electric",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:thunderbolt",
+      "moveId": "thunderbolt",
+      "moveName": "十万伏特",
+      "type": "electric",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:teleport",
+      "moveId": "teleport",
+      "moveName": "瞬间移动",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:taunt",
+      "moveId": "taunt",
+      "moveName": "挑衅",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:steelroller",
+      "moveId": "steelroller",
+      "moveName": "铁滚轮",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:steelroller",
+      "moveId": "steelroller",
+      "moveName": "铁滚轮",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:suckerpunch",
+      "moveId": "suckerpunch",
+      "moveName": "突袭",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:suckerpunch",
+      "moveId": "suckerpunch",
+      "moveName": "突袭",
+      "type": "dark",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "54:gyroball",
+      "moveId": "gyroball",
+      "moveName": "陀螺球",
+      "type": "steel",
+      "sourceType": "level",
+      "sourceValue": 54,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gyroball",
+      "moveId": "gyroball",
+      "moveName": "陀螺球",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:torment",
+      "moveId": "torment",
+      "moveName": "无理取闹",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thief",
+      "moveId": "thief",
+      "moveName": "小偷",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:swagger",
+      "moveId": "swagger",
+      "moveName": "虚张声势",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:telekinesis",
+      "moveId": "telekinesis",
+      "moveName": "意念移物",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:telekinesis",
+      "moveId": "telekinesis",
+      "moveName": "意念移物",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:sonicboom",
+      "moveId": "sonicboom",
+      "moveName": "音爆",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "26:selfdestruct",
+      "moveId": "selfdestruct",
+      "moveName": "自爆",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 26,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:selfdestruct",
+      "moveId": "selfdestruct",
+      "moveName": "自爆",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:naturalgift",
+      "moveId": "naturalgift",
+      "moveName": "自然之恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "electrode-1",
+      "sourceFile": "0101_electrode.json",
+      "pokemon": {
+        "raw": "electrode",
+        "slug": "electrode",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "30-49",
+      "levelMin": 30,
+      "levelMax": 49,
+      "weight": 0.2,
+      "presets": [
+        "natural",
+        "urban"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:concrete_blocks"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village",
+          "minecraft:trail_ruins"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        }
+      ],
+      "raw": {
+        "id": "electrode-1",
+        "pokemon": "electrode",
+        "presets": [
+          "natural",
+          "urban"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "30-49",
+        "weight": 0.2,
+        "weightMultiplier": {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electrode-2",
+      "sourceFile": "0101_electrode.json",
+      "pokemon": {
+        "raw": "electrode",
+        "slug": "electrode",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "30-49",
+      "levelMin": 30,
+      "levelMax": 49,
+      "weight": 0.2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        }
+      ],
+      "raw": {
+        "id": "electrode-2",
+        "pokemon": "electrode",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "30-49",
+        "weight": 0.2,
+        "weightMultiplier": {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electrode-3",
+      "sourceFile": "0101_electrode.json",
+      "pokemon": {
+        "raw": "electrode",
+        "slug": "electrode",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "30-49",
+      "levelMin": 30,
+      "levelMax": 49,
+      "weight": 16,
+      "presets": [],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "neededNearbyBlocks": [
+          "minecraft:lightning_rod"
+        ]
+      },
+      "anticondition": null,
+      "weightMultipliers": [
+        {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        }
+      ],
+      "raw": {
+        "id": "electrode-3",
+        "pokemon": "electrode",
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "30-49",
+        "weight": 16,
+        "weightMultiplier": {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "neededNearbyBlocks": [
+            "minecraft:lightning_rod"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electrode-hisuian-4",
+      "sourceFile": "0101_electrode.json",
+      "pokemon": {
+        "raw": "electrode hisuian",
+        "slug": "electrode",
+        "aspectTokens": [
+          "hisuian"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "30-49",
+      "levelMin": 30,
+      "levelMax": 49,
+      "weight": 8,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:apricorns"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [
+        {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        }
+      ],
+      "raw": {
+        "id": "electrode-hisuian-4",
+        "pokemon": "electrode hisuian",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "30-49",
+        "weight": 8,
+        "weightMultiplier": {
+          "multiplier": 5,
+          "condition": {
+            "isThundering": true
+          }
+        },
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "neededNearbyBlocks": [
+            "#cobblemon:apricorns"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "洗翠的样子",
+      "slug": "electrode-hisui",
+      "aspects": [
+        "hisuian"
+      ],
+      "labels": [
+        "gen8a",
+        "hisuian_form"
+      ],
+      "types": [
+        "electric",
+        "grass"
+      ],
+      "maleRatio": -1,
+      "height": 12,
+      "weight": 710,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {},
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [],
+      "moves": [
+        {
+          "raw": "1:chloroblast",
+          "moveId": "chloroblast",
+          "moveName": "叶绿爆震",
+          "type": "grass",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "1:charge",
+          "moveId": "charge",
+          "moveName": "充电",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "1:tackle",
+          "moveId": "tackle",
+          "moveName": "撞击",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 1,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "4:thundershock",
+          "moveId": "thundershock",
+          "moveName": "电击",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 4,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "6:stunspore",
+          "moveId": "stunspore",
+          "moveName": "麻痹粉",
+          "type": "grass",
+          "sourceType": "level",
+          "sourceValue": 6,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "9:bulletseed",
+          "moveId": "bulletseed",
+          "moveName": "种子机关枪",
+          "type": "grass",
+          "sourceType": "level",
+          "sourceValue": 9,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "11:rollout",
+          "moveId": "rollout",
+          "moveName": "滚动",
+          "type": "rock",
+          "sourceType": "level",
+          "sourceValue": 11,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "13:screech",
+          "moveId": "screech",
+          "moveName": "刺耳声",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 13,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "16:chargebeam",
+          "moveId": "chargebeam",
+          "moveName": "充电光束",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 16,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "20:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 20,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "22:electroball",
+          "moveId": "electroball",
+          "moveName": "电球",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 22,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "26:selfdestruct",
+          "moveId": "selfdestruct",
+          "moveName": "自爆",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 26,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "29:energyball",
+          "moveId": "energyball",
+          "moveName": "能量球",
+          "type": "grass",
+          "sourceType": "level",
+          "sourceValue": 29,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "34:seedbomb",
+          "moveId": "seedbomb",
+          "moveName": "种子炸弹",
+          "type": "grass",
+          "sourceType": "level",
+          "sourceValue": 34,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "34:discharge",
+          "moveId": "discharge",
+          "moveName": "放电",
+          "type": "electric",
+          "sourceType": "level",
+          "sourceValue": 34,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "41:explosion",
+          "moveId": "explosion",
+          "moveName": "大爆炸",
+          "type": "normal",
+          "sourceType": "level",
+          "sourceValue": 41,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "46:gyroball",
+          "moveId": "gyroball",
+          "moveName": "陀螺球",
+          "type": "steel",
+          "sourceType": "level",
+          "sourceValue": 46,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "50:grassyterrain",
+          "moveId": "grassyterrain",
+          "moveName": "青草场地",
+          "type": "grass",
+          "sourceType": "level",
+          "sourceValue": 50,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "egg:leechseed",
+          "moveId": "leechseed",
+          "moveName": "寄生种子",
+          "type": "grass",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "egg:recycle",
+          "moveId": "recycle",
+          "moveName": "回收利用",
+          "type": "normal",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "egg:worryseed",
+          "moveId": "worryseed",
+          "moveName": "烦恼种子",
+          "type": "grass",
+          "sourceType": "egg",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:agility",
+          "moveId": "agility",
+          "moveName": "高速移动",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:bulletseed",
+          "moveId": "bulletseed",
+          "moveName": "种子机关枪",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:charge",
+          "moveId": "charge",
+          "moveName": "充电",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:chargebeam",
+          "moveId": "chargebeam",
+          "moveName": "充电光束",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:curse",
+          "moveId": "curse",
+          "moveName": "诅咒",
+          "type": "ghost",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:doubleedge",
+          "moveId": "doubleedge",
+          "moveName": "舍身冲撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:electricterrain",
+          "moveId": "electricterrain",
+          "moveName": "电气场地",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:electroball",
+          "moveId": "electroball",
+          "moveName": "电球",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:electroweb",
+          "moveId": "electroweb",
+          "moveName": "电网",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:endure",
+          "moveId": "endure",
+          "moveName": "挺住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:energyball",
+          "moveId": "energyball",
+          "moveName": "能量球",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:explosion",
+          "moveId": "explosion",
+          "moveName": "大爆炸",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:facade",
+          "moveId": "facade",
+          "moveName": "硬撑",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:foulplay",
+          "moveId": "foulplay",
+          "moveName": "欺诈",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:gigadrain",
+          "moveId": "gigadrain",
+          "moveName": "终极吸取",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:grassknot",
+          "moveId": "grassknot",
+          "moveName": "打草结",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:grassyglide",
+          "moveId": "grassyglide",
+          "moveName": "青草滑梯",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:grassyterrain",
+          "moveId": "grassyterrain",
+          "moveName": "青草场地",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:gyroball",
+          "moveId": "gyroball",
+          "moveName": "陀螺球",
+          "type": "steel",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:iceball",
+          "moveId": "iceball",
+          "moveName": "冰球",
+          "type": "ice",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:leafstorm",
+          "moveId": "leafstorm",
+          "moveName": "飞叶风暴",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:protect",
+          "moveId": "protect",
+          "moveName": "守住",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:raindance",
+          "moveId": "raindance",
+          "moveName": "求雨",
+          "type": "water",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:recycle",
+          "moveId": "recycle",
+          "moveName": "回收利用",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:reflect",
+          "moveId": "reflect",
+          "moveName": "反射壁",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:rollout",
+          "moveId": "rollout",
+          "moveName": "滚动",
+          "type": "rock",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:scaryface",
+          "moveId": "scaryface",
+          "moveName": "鬼面",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:screech",
+          "moveId": "screech",
+          "moveName": "刺耳声",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:seedbomb",
+          "moveId": "seedbomb",
+          "moveName": "种子炸弹",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:selfdestruct",
+          "moveId": "selfdestruct",
+          "moveName": "自爆",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:solarbeam",
+          "moveId": "solarbeam",
+          "moveName": "日光束",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:substitute",
+          "moveId": "substitute",
+          "moveName": "替身",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:supercellslam",
+          "moveId": "supercellslam",
+          "moveName": "闪电强袭",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:takedown",
+          "moveId": "takedown",
+          "moveName": "猛撞",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:taunt",
+          "moveId": "taunt",
+          "moveName": "挑衅",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:terablast",
+          "moveId": "terablast",
+          "moveName": "太晶爆发",
+          "type": "normal",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:thief",
+          "moveId": "thief",
+          "moveName": "小偷",
+          "type": "dark",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:thunder",
+          "moveId": "thunder",
+          "moveName": "打雷",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:thunderbolt",
+          "moveId": "thunderbolt",
+          "moveName": "十万伏特",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:thunderwave",
+          "moveId": "thunderwave",
+          "moveName": "电磁波",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:voltswitch",
+          "moveId": "voltswitch",
+          "moveName": "伏特替换",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:wildcharge",
+          "moveId": "wildcharge",
+          "moveName": "疯狂伏特",
+          "type": "electric",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tm:worryseed",
+          "moveId": "worryseed",
+          "moveName": "烦恼种子",
+          "type": "grass",
+          "sourceType": "tm",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:chargebeam",
+          "moveId": "chargebeam",
+          "moveName": "充电光束",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:electroweb",
+          "moveId": "electroweb",
+          "moveName": "电网",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:energyball",
+          "moveId": "energyball",
+          "moveName": "能量球",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:foulplay",
+          "moveId": "foulplay",
+          "moveName": "欺诈",
+          "type": "dark",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:gigadrain",
+          "moveId": "gigadrain",
+          "moveName": "终极吸取",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:gigaimpact",
+          "moveId": "gigaimpact",
+          "moveName": "终极冲击",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:grassyglide",
+          "moveId": "grassyglide",
+          "moveName": "青草滑梯",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:hyperbeam",
+          "moveId": "hyperbeam",
+          "moveName": "破坏光线",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:iceball",
+          "moveId": "iceball",
+          "moveName": "冰球",
+          "type": "ice",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:recycle",
+          "moveId": "recycle",
+          "moveName": "回收利用",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:rest",
+          "moveId": "rest",
+          "moveName": "睡觉",
+          "type": "psychic",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:rollout",
+          "moveId": "rollout",
+          "moveName": "滚动",
+          "type": "rock",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:seedbomb",
+          "moveId": "seedbomb",
+          "moveName": "种子炸弹",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:sleeptalk",
+          "moveId": "sleeptalk",
+          "moveName": "梦话",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:swift",
+          "moveId": "swift",
+          "moveName": "高速星星",
+          "type": "normal",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:thunderbolt",
+          "moveId": "thunderbolt",
+          "moveName": "十万伏特",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:wildcharge",
+          "moveId": "wildcharge",
+          "moveName": "疯狂伏特",
+          "type": "electric",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        },
+        {
+          "raw": "tutor:worryseed",
+          "moveId": "worryseed",
+          "moveName": "烦恼种子",
+          "type": "grass",
+          "sourceType": "tutor",
+          "sourceValue": null,
+          "fromForm": "Hisui",
+          "fromFormSlug": "electrode-hisui"
+        }
+      ],
+      "evolutions": [],
+      "raw": {
+        "name": "Hisui",
+        "primaryType": "electric",
+        "secondaryType": "grass",
+        "maleRatio": -1,
+        "height": 12,
+        "weight": 710,
+        "pokedex": [
+          "cobblemon.species.electrode-hisui.desc"
+        ],
+        "labels": [
+          "gen8a",
+          "hisuian_form"
+        ],
+        "aspects": [
+          "hisuian"
+        ],
+        "drops": {
+          "amount": 5,
+          "entries": [
+            {
+              "item": "minecraft:gunpowder",
+              "quantityRange": "0-2"
+            },
+            {
+              "item": "cobblemon:red_apricorn",
+              "quantityRange": "0-2"
+            },
+            {
+              "item": "cobblemon:cheri_berry",
+              "percentage": 5
+            }
+          ]
+        },
+        "moves": [
+          "1:chloroblast",
+          "1:charge",
+          "1:tackle",
+          "4:thundershock",
+          "6:stunspore",
+          "9:bulletseed",
+          "11:rollout",
+          "13:screech",
+          "16:chargebeam",
+          "20:swift",
+          "22:electroball",
+          "26:selfdestruct",
+          "29:energyball",
+          "34:seedbomb",
+          "34:discharge",
+          "41:explosion",
+          "46:gyroball",
+          "50:grassyterrain",
+          "egg:leechseed",
+          "egg:recycle",
+          "egg:worryseed",
+          "tm:agility",
+          "tm:bulletseed",
+          "tm:charge",
+          "tm:chargebeam",
+          "tm:curse",
+          "tm:doubleedge",
+          "tm:electricterrain",
+          "tm:electroball",
+          "tm:electroweb",
+          "tm:endure",
+          "tm:energyball",
+          "tm:explosion",
+          "tm:facade",
+          "tm:foulplay",
+          "tm:gigadrain",
+          "tm:gigaimpact",
+          "tm:grassknot",
+          "tm:grassyglide",
+          "tm:grassyterrain",
+          "tm:gyroball",
+          "tm:hyperbeam",
+          "tm:iceball",
+          "tm:leafstorm",
+          "tm:protect",
+          "tm:raindance",
+          "tm:recycle",
+          "tm:reflect",
+          "tm:rest",
+          "tm:rollout",
+          "tm:scaryface",
+          "tm:screech",
+          "tm:seedbomb",
+          "tm:selfdestruct",
+          "tm:sleeptalk",
+          "tm:solarbeam",
+          "tm:substitute",
+          "tm:supercellslam",
+          "tm:swift",
+          "tm:takedown",
+          "tm:taunt",
+          "tm:terablast",
+          "tm:thief",
+          "tm:thunder",
+          "tm:thunderbolt",
+          "tm:thunderwave",
+          "tm:voltswitch",
+          "tm:wildcharge",
+          "tm:worryseed",
+          "tutor:chargebeam",
+          "tutor:electroweb",
+          "tutor:energyball",
+          "tutor:foulplay",
+          "tutor:gigadrain",
+          "tutor:gigaimpact",
+          "tutor:grassyglide",
+          "tutor:hyperbeam",
+          "tutor:iceball",
+          "tutor:recycle",
+          "tutor:rest",
+          "tutor:rollout",
+          "tutor:seedbomb",
+          "tutor:sleeptalk",
+          "tutor:swift",
+          "tutor:thunderbolt",
+          "tutor:wildcharge",
+          "tutor:worryseed"
+        ],
+        "preEvolution": "voltorb hisuian",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    }
+  ],
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "minecraft:gunpowder",
+        "quantityRange": "0-2"
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 101,
+    "name": "Electrode",
+    "primaryType": "electric",
+    "maleRatio": -1,
+    "height": 12,
+    "weight": 666,
+    "pokedex": [
+      "cobblemon.species.electrode.desc"
+    ],
+    "labels": [
+      "gen1",
+      "kantonian_form"
+    ],
+    "aspects": [],
+    "abilities": [
+      "soundproof",
+      "static",
+      "h:aftermath"
+    ],
+    "eggGroups": [
+      "mineral"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defence": 70,
+      "special_attack": 80,
+      "special_defence": 80,
+      "speed": 150
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 0,
+      "speed": 2
+    },
+    "baseExperienceYield": 172,
+    "experienceGroup": "medium_fast",
+    "catchRate": 60,
+    "eggCycles": 20,
+    "baseFriendship": 50,
+    "features": [
+      "hisuian"
+    ],
+    "baseScale": 0.9,
+    "hitbox": {
+      "width": 1.2,
+      "height": 1.15,
+      "fixed": false
+    },
+    "behaviour": {
+      "moving": {
+        "swim": {
+          "avoidsWater": true
+        }
+      },
+      "herd": {
+        "maxSize": "5",
+        "toleratedLeaders": [
+          {
+            "pokemon": "electrode",
+            "tier": 1
+          }
+        ]
+      },
+      "resting": {
+        "times": [
+          "any"
+        ],
+        "drowsyChance": 0.0014,
+        "rouseChance": 0.0042
+      },
+      "combat": {
+        "willDefendSelf": true,
+        "willDefendOwner": true,
+        "willFlee": false
+      }
+    },
+    "drops": {
+      "amount": 2,
+      "entries": [
+        {
+          "item": "minecraft:gunpowder",
+          "quantityRange": "0-2"
+        }
+      ]
+    },
+    "moves": [
+      "1:charge",
+      "1:tackle",
+      "1:sonicboom",
+      "1:magneticflux",
+      "1:eerieimpulse",
+      "1:thundershock",
+      "9:spark",
+      "11:rollout",
+      "13:screech",
+      "16:chargebeam",
+      "20:swift",
+      "22:electroball",
+      "26:selfdestruct",
+      "29:lightscreen",
+      "36:magnetrise",
+      "41:discharge",
+      "47:explosion",
+      "54:gyroball",
+      "58:mirrorcoat",
+      "egg:metalsound",
+      "egg:recycle",
+      "tm:agility",
+      "tm:assurance",
+      "tm:charge",
+      "tm:chargebeam",
+      "tm:curse",
+      "tm:doubleedge",
+      "tm:eerieimpulse",
+      "tm:electricterrain",
+      "tm:electroball",
+      "tm:electroweb",
+      "tm:endure",
+      "tm:explosion",
+      "tm:facade",
+      "tm:flash",
+      "tm:foulplay",
+      "tm:gigaimpact",
+      "tm:gyroball",
+      "tm:headbutt",
+      "tm:helpinghand",
+      "tm:hyperbeam",
+      "tm:lightscreen",
+      "tm:magiccoat",
+      "tm:magnetrise",
+      "tm:metalsound",
+      "tm:protect",
+      "tm:raindance",
+      "tm:recycle",
+      "tm:rest",
+      "tm:risingvoltage",
+      "tm:rollout",
+      "tm:scaryface",
+      "tm:screech",
+      "tm:selfdestruct",
+      "tm:shockwave",
+      "tm:signalbeam",
+      "tm:sleeptalk",
+      "tm:steelroller",
+      "tm:substitute",
+      "tm:suckerpunch",
+      "tm:supercellslam",
+      "tm:swift",
+      "tm:takedown",
+      "tm:taunt",
+      "tm:telekinesis",
+      "tm:terablast",
+      "tm:thief",
+      "tm:thunder",
+      "tm:thunderbolt",
+      "tm:thunderwave",
+      "tm:torment",
+      "tm:voltswitch",
+      "tm:wildcharge",
+      "tutor:chargebeam",
+      "tutor:electroweb",
+      "tutor:foulplay",
+      "tutor:gigaimpact",
+      "tutor:helpinghand",
+      "tutor:hyperbeam",
+      "tutor:magiccoat",
+      "tutor:magnetrise",
+      "tutor:recycle",
+      "tutor:rest",
+      "tutor:risingvoltage",
+      "tutor:rollout",
+      "tutor:shockwave",
+      "tutor:signalbeam",
+      "tutor:sleeptalk",
+      "tutor:steelroller",
+      "tutor:suckerpunch",
+      "tutor:swift",
+      "tutor:telekinesis",
+      "tutor:thunderbolt",
+      "tutor:wildcharge",
+      "legacy:bide",
+      "legacy:confide",
+      "legacy:doubleteam",
+      "legacy:frustration",
+      "legacy:hiddenpower",
+      "legacy:mimic",
+      "legacy:naturalgift",
+      "legacy:rage",
+      "legacy:reflect",
+      "legacy:return",
+      "legacy:round",
+      "legacy:secretpower",
+      "legacy:skullbash",
+      "legacy:snore",
+      "legacy:swagger",
+      "legacy:teleport",
+      "legacy:toxic",
+      "legacy:zapcannon",
+      "special:refresh"
+    ],
+    "preEvolution": "voltorb",
+    "evolutions": [],
+    "forms": [
+      {
+        "name": "Hisui",
+        "primaryType": "electric",
+        "secondaryType": "grass",
+        "maleRatio": -1,
+        "height": 12,
+        "weight": 710,
+        "pokedex": [
+          "cobblemon.species.electrode-hisui.desc"
+        ],
+        "labels": [
+          "gen8a",
+          "hisuian_form"
+        ],
+        "aspects": [
+          "hisuian"
+        ],
+        "drops": {
+          "amount": 5,
+          "entries": [
+            {
+              "item": "minecraft:gunpowder",
+              "quantityRange": "0-2"
+            },
+            {
+              "item": "cobblemon:red_apricorn",
+              "quantityRange": "0-2"
+            },
+            {
+              "item": "cobblemon:cheri_berry",
+              "percentage": 5
+            }
+          ]
+        },
+        "moves": [
+          "1:chloroblast",
+          "1:charge",
+          "1:tackle",
+          "4:thundershock",
+          "6:stunspore",
+          "9:bulletseed",
+          "11:rollout",
+          "13:screech",
+          "16:chargebeam",
+          "20:swift",
+          "22:electroball",
+          "26:selfdestruct",
+          "29:energyball",
+          "34:seedbomb",
+          "34:discharge",
+          "41:explosion",
+          "46:gyroball",
+          "50:grassyterrain",
+          "egg:leechseed",
+          "egg:recycle",
+          "egg:worryseed",
+          "tm:agility",
+          "tm:bulletseed",
+          "tm:charge",
+          "tm:chargebeam",
+          "tm:curse",
+          "tm:doubleedge",
+          "tm:electricterrain",
+          "tm:electroball",
+          "tm:electroweb",
+          "tm:endure",
+          "tm:energyball",
+          "tm:explosion",
+          "tm:facade",
+          "tm:foulplay",
+          "tm:gigadrain",
+          "tm:gigaimpact",
+          "tm:grassknot",
+          "tm:grassyglide",
+          "tm:grassyterrain",
+          "tm:gyroball",
+          "tm:hyperbeam",
+          "tm:iceball",
+          "tm:leafstorm",
+          "tm:protect",
+          "tm:raindance",
+          "tm:recycle",
+          "tm:reflect",
+          "tm:rest",
+          "tm:rollout",
+          "tm:scaryface",
+          "tm:screech",
+          "tm:seedbomb",
+          "tm:selfdestruct",
+          "tm:sleeptalk",
+          "tm:solarbeam",
+          "tm:substitute",
+          "tm:supercellslam",
+          "tm:swift",
+          "tm:takedown",
+          "tm:taunt",
+          "tm:terablast",
+          "tm:thief",
+          "tm:thunder",
+          "tm:thunderbolt",
+          "tm:thunderwave",
+          "tm:voltswitch",
+          "tm:wildcharge",
+          "tm:worryseed",
+          "tutor:chargebeam",
+          "tutor:electroweb",
+          "tutor:energyball",
+          "tutor:foulplay",
+          "tutor:gigadrain",
+          "tutor:gigaimpact",
+          "tutor:grassyglide",
+          "tutor:hyperbeam",
+          "tutor:iceball",
+          "tutor:recycle",
+          "tutor:rest",
+          "tutor:rollout",
+          "tutor:seedbomb",
+          "tutor:sleeptalk",
+          "tutor:swift",
+          "tutor:thunderbolt",
+          "tutor:wildcharge",
+          "tutor:worryseed"
+        ],
+        "preEvolution": "voltorb hisuian",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    ],
+    "riding": {
+      "stats": {
+        "SPEED": {
+          "ranges": "45-90"
+        },
+        "ACCELERATION": {
+          "ranges": "35-70"
+        },
+        "SKILL": {
+          "ranges": "35-70"
+        },
+        "JUMP": {
+          "ranges": "5-10"
+        },
+        "STAMINA": {
+          "ranges": "40-80"
+        }
+      },
+      "seats": [],
+      "behaviour": {
+        "key": "cobblemon:land/vehicle"
+      }
+    }
+  }
+}

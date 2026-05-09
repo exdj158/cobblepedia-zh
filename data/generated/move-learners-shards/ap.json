@@ -1,0 +1,41 @@
+{
+  "appleacid": {
+    "moveId": "appleacid",
+    "moveName": "苹果酸",
+    "type": "grass",
+    "category": "special",
+    "basePower": 80,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "使用从酸苹果中提取出来的酸性液体进行攻击。降低对手的特防。",
+    "description": "Has a 100% chance to lower the target's Special Defense by 1 stage.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。\n令目标的特防降低1级。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "appletun",
+        "name": "丰蜜龙",
+        "dexNumber": 842,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "grass"
+        ],
+        "levelUpLevels": [
+          28
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

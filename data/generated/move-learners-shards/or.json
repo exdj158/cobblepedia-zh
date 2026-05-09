@@ -1,0 +1,79 @@
+{
+  "orderup": {
+    "moveId": "orderup",
+    "moveName": "上菜",
+    "type": "dragon",
+    "category": "physical",
+    "basePower": 80,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "以潇洒的身手进行攻击。若口中有米立龙，会按其样子提高能力。",
+    "description": "If an ally Tatsugiri has activated its Commander Ability, this move raises the user's Attack by 1 stage if the Tatsugiri is Curly Form, Defense by 1 stage if Droopy Form, or Speed by 1 stage if Stretchy Form. The effect happens whether or not this move is successful, and even if the Tatsugiri that activated the effect has since fainted.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "不受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。\n若口中有米立龙，使用后会根据米立龙的姿势而提高能力。\n米立龙（上弓姿势）会令使用者的攻击提升1级。\n米立龙（下垂姿势）会令使用者的防御提升1级。\n米立龙（平挺姿势）会令使用者的速度提升1级。\n即使口中的米立龙此后陷入昏厥状态，使用上菜仍然会提高能力。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "dondozo",
+        "name": "吃吼霸",
+        "dexNumber": 977,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "water_2"
+        ],
+        "levelUpLevels": [
+          50
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  },
+  "originpulse": {
+    "moveId": "originpulse",
+    "moveName": "根源波动",
+    "type": "water",
+    "category": "special",
+    "basePower": 110,
+    "accuracy": 85,
+    "alwaysHits": false,
+    "shortDescription": "用无数青白色且闪耀的光线攻击对手。",
+    "description": "No additional effect.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。",
+    "range": "全部可以攻击到的对手宝可梦",
+    "learners": [
+      {
+        "slug": "kyogre",
+        "name": "盖欧卡",
+        "dexNumber": 382,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

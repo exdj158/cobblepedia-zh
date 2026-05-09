@@ -1,0 +1,2387 @@
+{
+  "slug": "eevee",
+  "name": "伊布",
+  "dexNumber": 133,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "normal"
+  ],
+  "abilities": [
+    {
+      "id": "runaway",
+      "hidden": false,
+      "label": "Runaway",
+      "slot": "first"
+    },
+    {
+      "id": "adaptability",
+      "hidden": false,
+      "label": "Adaptability",
+      "slot": "second"
+    },
+    {
+      "id": "anticipation",
+      "hidden": true,
+      "label": "Anticipation",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "field"
+  ],
+  "labels": [
+    "gen1"
+  ],
+  "aspects": [],
+  "aliases": [
+    "eevee",
+    "gmax",
+    "伊布",
+    "伊布 gmax",
+    "伊布 超极巨化",
+    "超极巨化"
+  ],
+  "maleRatio": 0.875,
+  "height": 3,
+  "weight": 65,
+  "catchRate": 45,
+  "baseExperienceYield": 65,
+  "baseFriendship": 50,
+  "eggCycles": 35,
+  "baseStats": {
+    "hp": 55,
+    "attack": 55,
+    "defence": 50,
+    "special_attack": 45,
+    "special_defence": 65,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 1,
+    "speed": 0
+  },
+  "preEvolution": null,
+  "evolutions": [
+    {
+      "id": "eevee_jolteon",
+      "variant": "item_interact",
+      "result": {
+        "raw": "jolteon",
+        "slug": "jolteon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "thundershock"
+      ],
+      "requirementText": [
+        "使用雷之石"
+      ],
+      "requirementItemIds": [
+        "thunder_stone"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:thunder_stone",
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_jolteon",
+        "variant": "item_interact",
+        "result": "jolteon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "thundershock"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:thunder_stone"
+      }
+    },
+    {
+      "id": "eevee_vaporeon",
+      "variant": "item_interact",
+      "result": {
+        "raw": "vaporeon",
+        "slug": "vaporeon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "watergun"
+      ],
+      "requirementText": [
+        "使用水之石"
+      ],
+      "requirementItemIds": [
+        "water_stone"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:water_stone",
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_vaporeon",
+        "variant": "item_interact",
+        "result": "vaporeon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "watergun"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:water_stone"
+      }
+    },
+    {
+      "id": "eevee_flareon",
+      "variant": "item_interact",
+      "result": {
+        "raw": "flareon",
+        "slug": "flareon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "ember"
+      ],
+      "requirementText": [
+        "使用火之石"
+      ],
+      "requirementItemIds": [
+        "fire_stone"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:fire_stone",
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_flareon",
+        "variant": "item_interact",
+        "result": "flareon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "ember"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:fire_stone"
+      }
+    },
+    {
+      "id": "eevee_espeon",
+      "variant": "level_up",
+      "result": {
+        "raw": "espeon",
+        "slug": "espeon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "confusion"
+      ],
+      "requirementText": [
+        "亲密度 160+",
+        "时间：Day"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "friendship",
+          "text": "亲密度 160+",
+          "raw": {
+            "variant": "friendship",
+            "amount": 160
+          }
+        },
+        {
+          "variant": "time_range",
+          "text": "时间：Day",
+          "raw": {
+            "variant": "time_range",
+            "range": "day"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_espeon",
+        "variant": "level_up",
+        "result": "espeon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "confusion"
+        ],
+        "requirements": [
+          {
+            "variant": "friendship",
+            "amount": 160
+          },
+          {
+            "variant": "time_range",
+            "range": "day"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eevee_umbreon",
+      "variant": "level_up",
+      "result": {
+        "raw": "umbreon",
+        "slug": "umbreon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "pursuit",
+        "snarl"
+      ],
+      "requirementText": [
+        "亲密度 160+",
+        "时间：Night"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "friendship",
+          "text": "亲密度 160+",
+          "raw": {
+            "variant": "friendship",
+            "amount": 160
+          }
+        },
+        {
+          "variant": "time_range",
+          "text": "时间：Night",
+          "raw": {
+            "variant": "time_range",
+            "range": "night"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_umbreon",
+        "variant": "level_up",
+        "result": "umbreon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "pursuit",
+          "snarl"
+        ],
+        "requirements": [
+          {
+            "variant": "friendship",
+            "amount": 160
+          },
+          {
+            "variant": "time_range",
+            "range": "night"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eevee_sylveon",
+      "variant": "level_up",
+      "result": {
+        "raw": "sylveon",
+        "slug": "sylveon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "fairywind",
+        "disarmingvoice"
+      ],
+      "requirementText": [
+        "亲密度 160+",
+        "已学妖精属性招式"
+      ],
+      "requirementItemIds": [
+        null,
+        null
+      ],
+      "requirements": [
+        {
+          "variant": "friendship",
+          "text": "亲密度 160+",
+          "raw": {
+            "variant": "friendship",
+            "amount": 160
+          }
+        },
+        {
+          "variant": "has_move_type",
+          "text": "已学妖精属性招式",
+          "raw": {
+            "variant": "has_move_type",
+            "type": "fairy"
+          }
+        }
+      ],
+      "requiredContext": null,
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_sylveon",
+        "variant": "level_up",
+        "result": "sylveon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "fairywind",
+          "disarmingvoice"
+        ],
+        "requirements": [
+          {
+            "variant": "friendship",
+            "amount": 160
+          },
+          {
+            "variant": "has_move_type",
+            "type": "fairy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eevee_leafeon",
+      "variant": "item_interact",
+      "result": {
+        "raw": "leafeon",
+        "slug": "leafeon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "razorleaf"
+      ],
+      "requirementText": [
+        "使用叶之石"
+      ],
+      "requirementItemIds": [
+        "leaf_stone"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:leaf_stone",
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_leafeon",
+        "variant": "item_interact",
+        "result": "leafeon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "razorleaf"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:leaf_stone"
+      }
+    },
+    {
+      "id": "eevee_glaceon",
+      "variant": "item_interact",
+      "result": {
+        "raw": "glaceon",
+        "slug": "glaceon",
+        "aspectTokens": []
+      },
+      "consumeHeldItem": false,
+      "learnableMoves": [
+        "icywind"
+      ],
+      "requirementText": [
+        "使用冰之石"
+      ],
+      "requirementItemIds": [
+        "ice_stone"
+      ],
+      "requirements": [],
+      "requiredContext": "cobblemon:ice_stone",
+      "fromForm": null,
+      "raw": {
+        "id": "eevee_glaceon",
+        "variant": "item_interact",
+        "result": "glaceon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "icywind"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:ice_stone"
+      }
+    }
+  ],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "eevee",
+        "slug": "eevee",
+        "name": "伊布",
+        "dexNumber": 133,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "vaporeon",
+        "slug": "vaporeon",
+        "name": "水伊布",
+        "dexNumber": 134,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "jolteon",
+        "slug": "jolteon",
+        "name": "雷伊布",
+        "dexNumber": 135,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "flareon",
+        "slug": "flareon",
+        "name": "火伊布",
+        "dexNumber": 136,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "espeon",
+        "slug": "espeon",
+        "name": "太阳伊布",
+        "dexNumber": 196,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "umbreon",
+        "slug": "umbreon",
+        "name": "月亮伊布",
+        "dexNumber": 197,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "leafeon",
+        "slug": "leafeon",
+        "name": "叶伊布",
+        "dexNumber": 470,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "glaceon",
+        "slug": "glaceon",
+        "name": "冰伊布",
+        "dexNumber": 471,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "sylveon",
+        "slug": "sylveon",
+        "name": "仙子伊布",
+        "dexNumber": 700,
+        "formSlug": null,
+        "formName": null
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "espeon",
+        "fromSlug": "eevee",
+        "toSlug": "espeon",
+        "method": "level_up",
+        "requirementText": [
+          "亲密度 160+",
+          "时间：Day"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "flareon",
+        "fromSlug": "eevee",
+        "toSlug": "flareon",
+        "method": "item_interact",
+        "requirementText": [
+          "使用火之石"
+        ],
+        "requirementItemIds": [
+          "fire_stone"
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "glaceon",
+        "fromSlug": "eevee",
+        "toSlug": "glaceon",
+        "method": "item_interact",
+        "requirementText": [
+          "使用冰之石"
+        ],
+        "requirementItemIds": [
+          "ice_stone"
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "jolteon",
+        "fromSlug": "eevee",
+        "toSlug": "jolteon",
+        "method": "item_interact",
+        "requirementText": [
+          "使用雷之石"
+        ],
+        "requirementItemIds": [
+          "thunder_stone"
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "leafeon",
+        "fromSlug": "eevee",
+        "toSlug": "leafeon",
+        "method": "item_interact",
+        "requirementText": [
+          "使用叶之石"
+        ],
+        "requirementItemIds": [
+          "leaf_stone"
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "sylveon",
+        "fromSlug": "eevee",
+        "toSlug": "sylveon",
+        "method": "level_up",
+        "requirementText": [
+          "亲密度 160+",
+          "已学妖精属性招式"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "umbreon",
+        "fromSlug": "eevee",
+        "toSlug": "umbreon",
+        "method": "level_up",
+        "requirementText": [
+          "亲密度 160+",
+          "时间：Night"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "eevee",
+        "toNodeId": "vaporeon",
+        "fromSlug": "eevee",
+        "toSlug": "vaporeon",
+        "method": "item_interact",
+        "requirementText": [
+          "使用水之石"
+        ],
+        "requirementItemIds": [
+          "water_stone"
+        ]
+      }
+    ],
+    "roots": [
+      "eevee"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "tm:shadowball",
+      "moveId": "shadowball",
+      "moveName": "暗影球",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:shadowball",
+      "moveId": "shadowball",
+      "moveName": "暗影球",
+      "type": "ghost",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:helpinghand",
+      "moveId": "helpinghand",
+      "moveName": "帮助",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:retaliate",
+      "moveId": "retaliate",
+      "moveName": "报仇",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:return",
+      "moveId": "return",
+      "moveName": "报恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:sing",
+      "moveId": "sing",
+      "moveName": "唱歌",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sunnyday",
+      "moveId": "sunnyday",
+      "moveName": "大晴天",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "10:quickattack",
+      "moveId": "quickattack",
+      "moveName": "电光一闪",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 10,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:doublekick",
+      "moveId": "doublekick",
+      "moveName": "二连踢",
+      "type": "fighting",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:reflect",
+      "moveId": "reflect",
+      "moveName": "反射壁",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "30:copycat",
+      "moveId": "copycat",
+      "moveName": "仿效",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 30,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:rage",
+      "moveId": "rage",
+      "moveName": "愤怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:storedpower",
+      "moveId": "storedpower",
+      "moveName": "辅助力量",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:yawn",
+      "moveId": "yawn",
+      "moveName": "哈欠",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:roar",
+      "moveId": "roar",
+      "moveName": "吼叫",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "20:refresh",
+      "moveId": "refresh",
+      "moveName": "焕然一新",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 20,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:echoedvoice",
+      "moveId": "echoedvoice",
+      "moveName": "回声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:skullbash",
+      "moveId": "skullbash",
+      "moveName": "火箭头锤",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:faketears",
+      "moveId": "faketears",
+      "moveName": "假哭",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:growl",
+      "moveId": "growl",
+      "moveName": "叫声",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "35:batonpass",
+      "moveId": "batonpass",
+      "moveName": "接棒",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 35,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:batonpass",
+      "moveId": "batonpass",
+      "moveName": "接棒",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hypervoice",
+      "moveId": "hypervoice",
+      "moveName": "巨声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hypervoice",
+      "moveId": "hypervoice",
+      "moveName": "巨声",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:toxic",
+      "moveId": "toxic",
+      "moveName": "剧毒",
+      "type": "poison",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:payday",
+      "moveId": "payday",
+      "moveName": "聚宝功",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:focusenergy",
+      "moveId": "focusenergy",
+      "moveName": "聚气",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:focusenergy",
+      "moveId": "focusenergy",
+      "moveName": "聚气",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:detect",
+      "moveId": "detect",
+      "moveName": "看穿",
+      "type": "fighting",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:covet",
+      "moveId": "covet",
+      "moveName": "渴望",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:round",
+      "moveId": "round",
+      "moveName": "轮唱",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:alluringvoice",
+      "moveId": "alluringvoice",
+      "moveName": "魅诱之声",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "40:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 40,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:takedown",
+      "moveId": "takedown",
+      "moveName": "猛撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:attract",
+      "moveId": "attract",
+      "moveName": "迷人",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:secretpower",
+      "moveId": "secretpower",
+      "moveName": "秘密之力",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:confide",
+      "moveId": "confide",
+      "moveName": "密语",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:calmmind",
+      "moveId": "calmmind",
+      "moveName": "冥想",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:calmmind",
+      "moveId": "calmmind",
+      "moveName": "冥想",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:mimic",
+      "moveId": "mimic",
+      "moveName": "模仿",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:tickle",
+      "moveId": "tickle",
+      "moveName": "挠痒",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "5:sandattack",
+      "moveId": "sandattack",
+      "moveName": "泼沙",
+      "type": "ground",
+      "sourceType": "level",
+      "sourceValue": 5,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:wish",
+      "moveId": "wish",
+      "moveName": "祈愿",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:trailblaze",
+      "moveId": "trailblaze",
+      "moveName": "起草",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:weatherball",
+      "moveId": "weatherball",
+      "moveName": "气象球",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:frustration",
+      "moveId": "frustration",
+      "moveName": "迁怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "special:celebrate",
+      "moveId": "celebrate",
+      "moveName": "庆祝",
+      "type": "normal",
+      "sourceType": "special",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:bide",
+      "moveId": "bide",
+      "moveName": "忍耐",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:charm",
+      "moveId": "charm",
+      "moveName": "撒娇",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "50:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 50,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:doubleedge",
+      "moveId": "doubleedge",
+      "moveName": "舍身冲撞",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bodyslam",
+      "moveId": "bodyslam",
+      "moveName": "泰山压顶",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irontail",
+      "moveId": "irontail",
+      "moveName": "铁尾",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:synchronoise",
+      "moveId": "synchronoise",
+      "moveName": "同步干扰",
+      "type": "psychic",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:headbutt",
+      "moveId": "headbutt",
+      "moveName": "头锤",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dig",
+      "moveId": "dig",
+      "moveName": "挖洞",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "45:trumpcard",
+      "moveId": "trumpcard",
+      "moveName": "王牌",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 45,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:swagger",
+      "moveId": "swagger",
+      "moveName": "虚张声势",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tailwhip",
+      "moveId": "tailwhip",
+      "moveName": "摇尾巴",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "25:bite",
+      "moveId": "bite",
+      "moveName": "咬住",
+      "type": "dark",
+      "sourceType": "level",
+      "sourceValue": 25,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:captivate",
+      "moveId": "captivate",
+      "moveName": "诱惑",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:captivate",
+      "moveId": "captivate",
+      "moveName": "诱惑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "15:babydolleyes",
+      "moveId": "babydolleyes",
+      "moveName": "圆瞳",
+      "type": "fairy",
+      "sourceType": "level",
+      "sourceValue": 15,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:babydolleyes",
+      "moveId": "babydolleyes",
+      "moveName": "圆瞳",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:babydolleyes",
+      "moveId": "babydolleyes",
+      "moveName": "圆瞳",
+      "type": "fairy",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "55:lastresort",
+      "moveId": "lastresort",
+      "moveName": "珍藏",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 55,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:lastresort",
+      "moveId": "lastresort",
+      "moveName": "珍藏",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:lastresort",
+      "moveId": "lastresort",
+      "moveName": "珍藏",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:healbell",
+      "moveId": "healbell",
+      "moveName": "治愈铃声",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:healbell",
+      "moveId": "healbell",
+      "moveName": "治愈铃声",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:mudslap",
+      "moveId": "mudslap",
+      "moveName": "掷泥",
+      "type": "ground",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:flail",
+      "moveId": "flail",
+      "moveName": "抓狂",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:naturalgift",
+      "moveId": "naturalgift",
+      "moveName": "自然之恩",
+      "type": "normal",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:naturalgift",
+      "moveId": "naturalgift",
+      "moveName": "自然之恩",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:workup",
+      "moveId": "workup",
+      "moveName": "自我激励",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:curse",
+      "moveId": "curse",
+      "moveName": "诅咒",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "eevee-1",
+      "sourceFile": "0133_eevee.json",
+      "pokemon": {
+        "raw": "eevee",
+        "slug": "eevee",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "ultra-rare",
+      "bucketWeight": 0.2,
+      "levelText": "5-33",
+      "levelMin": 5,
+      "levelMax": 33,
+      "weight": 4.8,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "biomes": [
+          "#cobblemon:is_ocean",
+          "#cobblemon:is_temperate"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "eevee-1",
+        "pokemon": "eevee",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "ultra-rare",
+        "level": "5-33",
+        "weight": 4.8,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ]
+        },
+        "anticondition": {
+          "biomes": [
+            "#cobblemon:is_ocean",
+            "#cobblemon:is_temperate"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eevee-2",
+      "sourceFile": "0133_eevee.json",
+      "pokemon": {
+        "raw": "eevee",
+        "slug": "eevee",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "rare",
+      "bucketWeight": 0.5,
+      "levelText": "5-33",
+      "levelMin": 5,
+      "levelMax": 33,
+      "weight": 10,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Aether",
+        "Is Temperate",
+        "Is Forest",
+        "Is Plains"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#aether:is_aether",
+          "#cobblemon:is_temperate"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "eevee-2",
+        "pokemon": "eevee",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "rare",
+        "level": "5-33",
+        "weight": 10,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#aether:is_aether",
+            "#cobblemon:is_temperate"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eevee-3",
+      "sourceFile": "0133_eevee.json",
+      "pokemon": {
+        "raw": "eevee",
+        "slug": "eevee",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "5-33",
+      "levelMin": 5,
+      "levelMax": 33,
+      "weight": 1.84,
+      "presets": [
+        "natural",
+        "urban"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:concrete_blocks"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village",
+          "minecraft:trail_ruins"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "eevee-3",
+        "pokemon": "eevee",
+        "presets": [
+          "natural",
+          "urban"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "5-33",
+        "weight": 1.84,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eevee-4",
+      "sourceFile": "0133_eevee.json",
+      "pokemon": {
+        "raw": "eevee",
+        "slug": "eevee",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "5-33",
+      "levelMin": 5,
+      "levelMax": 33,
+      "weight": 1.84,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "eevee-4",
+        "pokemon": "eevee",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "5-33",
+        "weight": 1.84,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eevee-5",
+      "sourceFile": "0133_eevee.json",
+      "pokemon": {
+        "raw": "eevee",
+        "slug": "eevee",
+        "aspectTokens": []
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "bucketWeight": 5,
+      "levelText": "5-33",
+      "levelMin": 5,
+      "levelMax": 33,
+      "weight": 9.2,
+      "presets": [
+        "mansion"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "structures": [
+          "minecraft:mansion",
+          "minecraft:woodland_mansion"
+        ],
+        "minY": 62,
+        "neededBaseBlocks": [
+          "minecraft:birch_planks",
+          "minecraft:double_smooth_stone_slab",
+          "minecraft:oak_planks",
+          "minecraft:polished_andesite",
+          "#minecraft:wool",
+          "#minecraft:wool_carpets"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:mansion_blocks"
+        ],
+        "canSeeSky": false,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ]
+      },
+      "anticondition": null,
+      "weightMultipliers": [],
+      "raw": {
+        "id": "eevee-5",
+        "pokemon": "eevee",
+        "presets": [
+          "mansion"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "uncommon",
+        "level": "5-33",
+        "weight": 9.2,
+        "condition": {
+          "canSeeSky": false,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "超极巨化",
+      "slug": "eevee-gmax",
+      "aspects": [
+        "gmax"
+      ],
+      "labels": [
+        "gen8",
+        "gmax"
+      ],
+      "types": [
+        "normal"
+      ],
+      "maleRatio": 0.875,
+      "height": 180,
+      "weight": 0,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {},
+      "evYield": {},
+      "battleOnly": true,
+      "abilities": [],
+      "moves": [],
+      "evolutions": [],
+      "raw": {
+        "name": "Gmax",
+        "primaryType": "normal",
+        "maleRatio": 0.875,
+        "height": 180,
+        "weight": 0,
+        "pokedex": [
+          "cobblemon.species.eevee-gmax.desc"
+        ],
+        "labels": [
+          "gen8",
+          "gmax"
+        ],
+        "aspects": [
+          "gmax"
+        ],
+        "dynamaxBlocked": true,
+        "evolutions": [],
+        "battleOnly": true
+      }
+    }
+  ],
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "item": "cobblemon:silk_scarf",
+        "percentage": 5
+      },
+      {
+        "item": "cobblemon:eviolite",
+        "percentage": 5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 133,
+    "name": "Eevee",
+    "primaryType": "normal",
+    "maleRatio": 0.875,
+    "height": 3,
+    "weight": 65,
+    "pokedex": [
+      "cobblemon.species.eevee.desc"
+    ],
+    "labels": [
+      "gen1"
+    ],
+    "aspects": [],
+    "abilities": [
+      "runaway",
+      "adaptability",
+      "h:anticipation"
+    ],
+    "eggGroups": [
+      "field"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "attack": 55,
+      "defence": 50,
+      "special_attack": 45,
+      "special_defence": 65,
+      "speed": 55
+    },
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 0,
+      "special_defence": 1,
+      "speed": 0
+    },
+    "baseExperienceYield": 65,
+    "experienceGroup": "medium_fast",
+    "catchRate": 45,
+    "eggCycles": 35,
+    "baseFriendship": 50,
+    "shoulderMountable": true,
+    "baseScale": 0.5,
+    "hitbox": {
+      "width": 0.9,
+      "height": 1,
+      "fixed": false
+    },
+    "drops": {
+      "amount": 2,
+      "entries": [
+        {
+          "item": "cobblemon:silk_scarf",
+          "percentage": 5
+        },
+        {
+          "item": "cobblemon:eviolite",
+          "percentage": 5
+        }
+      ]
+    },
+    "moves": [
+      "1:tailwhip",
+      "1:tackle",
+      "1:helpinghand",
+      "1:growl",
+      "1:covet",
+      "5:sandattack",
+      "10:quickattack",
+      "15:babydolleyes",
+      "20:refresh",
+      "25:bite",
+      "30:copycat",
+      "35:batonpass",
+      "40:takedown",
+      "45:trumpcard",
+      "50:doubleedge",
+      "55:lastresort",
+      "egg:captivate",
+      "egg:curse",
+      "egg:detect",
+      "egg:doublekick",
+      "egg:flail",
+      "egg:mudslap",
+      "egg:naturalgift",
+      "egg:synchronoise",
+      "egg:tickle",
+      "egg:wish",
+      "egg:yawn",
+      "tm:alluringvoice",
+      "tm:babydolleyes",
+      "tm:batonpass",
+      "tm:bodyslam",
+      "tm:calmmind",
+      "tm:captivate",
+      "tm:charm",
+      "tm:covet",
+      "tm:curse",
+      "tm:dig",
+      "tm:doubleedge",
+      "tm:echoedvoice",
+      "tm:endure",
+      "tm:facade",
+      "tm:faketears",
+      "tm:focusenergy",
+      "tm:headbutt",
+      "tm:healbell",
+      "tm:helpinghand",
+      "tm:hypervoice",
+      "tm:irontail",
+      "tm:laserfocus",
+      "tm:lastresort",
+      "tm:mudslap",
+      "tm:naturalgift",
+      "tm:payday",
+      "tm:protect",
+      "tm:raindance",
+      "tm:rest",
+      "tm:retaliate",
+      "tm:roar",
+      "tm:shadowball",
+      "tm:sleeptalk",
+      "tm:storedpower",
+      "tm:substitute",
+      "tm:sunnyday",
+      "tm:swift",
+      "tm:takedown",
+      "tm:terablast",
+      "tm:trailblaze",
+      "tm:weatherball",
+      "tm:workup",
+      "tutor:babydolleyes",
+      "tutor:calmmind",
+      "tutor:covet",
+      "tutor:focusenergy",
+      "tutor:healbell",
+      "tutor:helpinghand",
+      "tutor:hypervoice",
+      "tutor:irontail",
+      "tutor:laserfocus",
+      "tutor:lastresort",
+      "tutor:mudslap",
+      "tutor:rest",
+      "tutor:shadowball",
+      "tutor:sleeptalk",
+      "tutor:swift",
+      "legacy:attract",
+      "legacy:bide",
+      "legacy:confide",
+      "legacy:doubleteam",
+      "legacy:frustration",
+      "legacy:hiddenpower",
+      "legacy:mimic",
+      "legacy:rage",
+      "legacy:reflect",
+      "legacy:return",
+      "legacy:round",
+      "legacy:secretpower",
+      "legacy:skullbash",
+      "legacy:snore",
+      "legacy:swagger",
+      "legacy:toxic",
+      "special:celebrate",
+      "special:sing"
+    ],
+    "evolutions": [
+      {
+        "id": "eevee_jolteon",
+        "variant": "item_interact",
+        "result": "jolteon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "thundershock"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:thunder_stone"
+      },
+      {
+        "id": "eevee_vaporeon",
+        "variant": "item_interact",
+        "result": "vaporeon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "watergun"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:water_stone"
+      },
+      {
+        "id": "eevee_flareon",
+        "variant": "item_interact",
+        "result": "flareon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "ember"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:fire_stone"
+      },
+      {
+        "id": "eevee_espeon",
+        "variant": "level_up",
+        "result": "espeon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "confusion"
+        ],
+        "requirements": [
+          {
+            "variant": "friendship",
+            "amount": 160
+          },
+          {
+            "variant": "time_range",
+            "range": "day"
+          }
+        ]
+      },
+      {
+        "id": "eevee_umbreon",
+        "variant": "level_up",
+        "result": "umbreon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "pursuit",
+          "snarl"
+        ],
+        "requirements": [
+          {
+            "variant": "friendship",
+            "amount": 160
+          },
+          {
+            "variant": "time_range",
+            "range": "night"
+          }
+        ]
+      },
+      {
+        "id": "eevee_sylveon",
+        "variant": "level_up",
+        "result": "sylveon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "fairywind",
+          "disarmingvoice"
+        ],
+        "requirements": [
+          {
+            "variant": "friendship",
+            "amount": 160
+          },
+          {
+            "variant": "has_move_type",
+            "type": "fairy"
+          }
+        ]
+      },
+      {
+        "id": "eevee_leafeon",
+        "variant": "item_interact",
+        "result": "leafeon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "razorleaf"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:leaf_stone"
+      },
+      {
+        "id": "eevee_glaceon",
+        "variant": "item_interact",
+        "result": "glaceon",
+        "consumeHeldItem": false,
+        "learnableMoves": [
+          "icywind"
+        ],
+        "requirements": [],
+        "requiredContext": "cobblemon:ice_stone"
+      }
+    ],
+    "forms": [
+      {
+        "name": "Gmax",
+        "primaryType": "normal",
+        "maleRatio": 0.875,
+        "height": 180,
+        "weight": 0,
+        "pokedex": [
+          "cobblemon.species.eevee-gmax.desc"
+        ],
+        "labels": [
+          "gen8",
+          "gmax"
+        ],
+        "aspects": [
+          "gmax"
+        ],
+        "dynamaxBlocked": true,
+        "evolutions": [],
+        "battleOnly": true
+      }
+    ],
+    "behaviour": {
+      "herd": {
+        "maxSize": "2",
+        "toleratedLeaders": [
+          {
+            "pokemon": "vaporeon",
+            "tier": 1
+          },
+          {
+            "pokemon": "jolteon",
+            "tier": 1
+          },
+          {
+            "pokemon": "flareon",
+            "tier": 1
+          },
+          {
+            "pokemon": "espeon",
+            "tier": 1
+          },
+          {
+            "pokemon": "umbreon",
+            "tier": 1
+          },
+          {
+            "pokemon": "leafeon",
+            "tier": 1
+          },
+          {
+            "pokemon": "glaceon",
+            "tier": 1
+          },
+          {
+            "pokemon": "sylveon",
+            "tier": 1
+          }
+        ]
+      },
+      "resting": {
+        "willSleepOnBed": true,
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "moving": {
+        "swim": {
+          "avoidsWater": true
+        }
+      },
+      "combat": {
+        "willDefendOwner": true
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "ivycudgel": {
+    "moveId": "ivycudgel",
+    "moveName": "棘藤棒",
+    "type": "grass",
+    "category": "physical",
+    "basePower": 100,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "用缠有藤蔓的棍棒殴打。属性会随所戴的面具而改变。容易击中要害。",
+    "description": "Has a higher chance for a critical hit. If the user is an Ogerpon holding a mask, this move's type changes to match. Water type for Wellspring Mask, Fire type for Hearthflame Mask, and Rock type for Cornerstone Mask.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。击中要害率比大部分招式高1级。\n该招式的属性会根据使用者的形态而改变：\n厄诡椪（水井面具）使用时，会变为水属性。\n厄诡椪（火灶面具）使用时，会变为火属性。\n厄诡椪（础石面具）使用时，会变为岩石属性。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "ogerpon",
+        "name": "厄鬼椪",
+        "dexNumber": 1017,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          30
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

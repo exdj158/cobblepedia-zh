@@ -1,0 +1,3298 @@
+{
+  "slug": "vivillon",
+  "name": "彩粉蝶",
+  "dexNumber": 666,
+  "implemented": true,
+  "isBaseCobblemonImplemented": true,
+  "isCobbleverseProvided": false,
+  "providedByMods": [],
+  "provenanceEvidence": [],
+  "provenanceStatus": "base-implemented",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "abilities": [
+    {
+      "id": "shielddust",
+      "hidden": false,
+      "label": "Shielddust",
+      "slot": "first"
+    },
+    {
+      "id": "compoundeyes",
+      "hidden": false,
+      "label": "Compoundeyes",
+      "slot": "second"
+    },
+    {
+      "id": "friendguard",
+      "hidden": true,
+      "label": "Friendguard",
+      "slot": "hidden"
+    }
+  ],
+  "eggGroups": [
+    "bug"
+  ],
+  "labels": [
+    "gen6"
+  ],
+  "aspects": [],
+  "aliases": [
+    "pokeball",
+    "vivillon",
+    "彩粉蝶",
+    "彩粉蝶 pokeball",
+    "彩粉蝶 球球花纹",
+    "球球花纹"
+  ],
+  "maleRatio": 0.5,
+  "height": 12,
+  "weight": 170,
+  "catchRate": 45,
+  "baseExperienceYield": 206,
+  "baseFriendship": 50,
+  "eggCycles": 15,
+  "baseStats": {
+    "hp": 80,
+    "attack": 52,
+    "defence": 50,
+    "special_attack": 90,
+    "special_defence": 50,
+    "speed": 89
+  },
+  "evYield": {
+    "hp": 1,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 1,
+    "special_defence": 0,
+    "speed": 1
+  },
+  "preEvolution": {
+    "raw": "spewpa",
+    "slug": "spewpa",
+    "aspectTokens": []
+  },
+  "evolutions": [],
+  "evolutionFamily": {
+    "members": [
+      {
+        "nodeId": "scatterbug",
+        "slug": "scatterbug",
+        "name": "粉蝶虫",
+        "dexNumber": 664,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "spewpa",
+        "slug": "spewpa",
+        "name": "粉蝶蛹",
+        "dexNumber": 665,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "vivillon",
+        "slug": "vivillon",
+        "name": "彩粉蝶",
+        "dexNumber": 666,
+        "formSlug": null,
+        "formName": null
+      },
+      {
+        "nodeId": "vivillon-pokeball",
+        "slug": "vivillon",
+        "name": "彩粉蝶",
+        "dexNumber": 666,
+        "formSlug": "vivillon-pokeball",
+        "formName": "球球花纹"
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "scatterbug",
+        "toNodeId": "spewpa",
+        "fromSlug": "scatterbug",
+        "toSlug": "spewpa",
+        "method": "level_up",
+        "requirementText": [
+          "9级以上"
+        ],
+        "requirementItemIds": [
+          null
+        ]
+      },
+      {
+        "fromNodeId": "spewpa",
+        "toNodeId": "vivillon-pokeball",
+        "fromSlug": "spewpa",
+        "toSlug": "vivillon",
+        "method": "level_up",
+        "requirementText": [
+          "12级以上",
+          "建筑：Village"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "spewpa",
+        "toNodeId": "vivillon-pokeball",
+        "fromSlug": "spewpa",
+        "toSlug": "vivillon",
+        "method": "level_up",
+        "requirementText": [
+          "12级以上",
+          "群系：Evolution Vivillon Inferno"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "spewpa",
+        "toNodeId": "vivillon-pokeball",
+        "fromSlug": "spewpa",
+        "toSlug": "vivillon",
+        "method": "level_up",
+        "requirementText": [
+          "12级以上",
+          "群系：Evolution Vivillon Void"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "spewpa",
+        "toNodeId": "vivillon-pokeball",
+        "fromSlug": "spewpa",
+        "toSlug": "vivillon",
+        "method": "level_up",
+        "requirementText": [
+          "12级以上",
+          "群系：Evolution Vivillon Forsaken"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      },
+      {
+        "fromNodeId": "spewpa",
+        "toNodeId": "vivillon-pokeball",
+        "fromSlug": "spewpa",
+        "toSlug": "vivillon",
+        "method": "level_up",
+        "requirementText": [
+          "12级以上",
+          "成就：Catching/collect All Vivillon"
+        ],
+        "requirementItemIds": [
+          null,
+          null
+        ]
+      }
+    ],
+    "roots": [
+      "scatterbug",
+      "vivillon"
+    ]
+  },
+  "moves": [
+    {
+      "raw": "legacy:return",
+      "moveId": "return",
+      "moveName": "报恩",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "50:hurricane",
+      "moveId": "hurricane",
+      "moveName": "暴风",
+      "type": "flying",
+      "sourceType": "level",
+      "sourceValue": 50,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hurricane",
+      "moveId": "hurricane",
+      "moveName": "暴风",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:harden",
+      "moveId": "harden",
+      "moveName": "变硬",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "21:supersonic",
+      "moveId": "supersonic",
+      "moveName": "超音波",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 21,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "35:bugbuzz",
+      "moveId": "bugbuzz",
+      "moveName": "虫鸣",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 35,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bugbuzz",
+      "moveId": "bugbuzz",
+      "moveName": "虫鸣",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:pounce",
+      "moveId": "pounce",
+      "moveName": "虫扑",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:bugbite",
+      "moveId": "bugbite",
+      "moveName": "虫咬",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:strugglebug",
+      "moveId": "strugglebug",
+      "moveName": "虫之抵抗",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:strugglebug",
+      "moveId": "strugglebug",
+      "moveName": "虫之抵抗",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:sleeppowder",
+      "moveId": "sleeppowder",
+      "moveName": "催眠粉",
+      "type": "grass",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:snore",
+      "moveId": "snore",
+      "moveName": "打鼾",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sunnyday",
+      "moveId": "sunnyday",
+      "moveName": "大晴天",
+      "type": "fire",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:electroweb",
+      "moveId": "electroweb",
+      "moveName": "电网",
+      "type": "electric",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "45:quiverdance",
+      "moveId": "quiverdance",
+      "moveName": "蝶舞",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 45,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:poisonpowder",
+      "moveId": "poisonpowder",
+      "moveName": "毒粉",
+      "type": "poison",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:poisonpowder",
+      "moveId": "poisonpowder",
+      "moveName": "毒粉",
+      "type": "poison",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:aromatherapy",
+      "moveId": "aromatherapy",
+      "moveName": "芳香治疗",
+      "type": "grass",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:powder",
+      "moveId": "powder",
+      "moveName": "粉尘",
+      "type": "bug",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:ragepowder",
+      "moveId": "ragepowder",
+      "moveName": "愤怒粉",
+      "type": "bug",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:swift",
+      "moveId": "swift",
+      "moveName": "高速星星",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "12:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 12,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:lightscreen",
+      "moveId": "lightscreen",
+      "moveName": "光墙",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:pollenpuff",
+      "moveId": "pollenpuff",
+      "moveName": "花粉团",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "17:psybeam",
+      "moveId": "psybeam",
+      "moveName": "幻象光线",
+      "type": "psychic",
+      "sourceType": "level",
+      "sourceValue": 17,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psybeam",
+      "moveId": "psybeam",
+      "moveName": "幻象光线",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:uturn",
+      "moveId": "uturn",
+      "moveName": "急速折返",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:psychic",
+      "moveId": "psychic",
+      "moveName": "精神强念",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:psychic",
+      "moveId": "psychic",
+      "moveName": "精神强念",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:toxic",
+      "moveId": "toxic",
+      "moveName": "剧毒",
+      "type": "poison",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:hiddenpower",
+      "moveId": "hiddenpower",
+      "moveName": "觉醒力量",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:aircutter",
+      "moveId": "aircutter",
+      "moveName": "空气利刃",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:aircutter",
+      "moveId": "aircutter",
+      "moveName": "空气利刃",
+      "type": "flying",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:airslash",
+      "moveId": "airslash",
+      "moveName": "空气斩",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:round",
+      "moveId": "round",
+      "moveName": "轮唱",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "egg:stunspore",
+      "moveId": "stunspore",
+      "moveName": "麻痹粉",
+      "type": "grass",
+      "sourceType": "egg",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:stunspore",
+      "moveId": "stunspore",
+      "moveName": "麻痹粉",
+      "type": "grass",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:endeavor",
+      "moveId": "endeavor",
+      "moveName": "蛮干",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:sleeptalk",
+      "moveId": "sleeptalk",
+      "moveName": "梦话",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:attract",
+      "moveId": "attract",
+      "moveName": "迷人",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:secretpower",
+      "moveId": "secretpower",
+      "moveName": "秘密之力",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:confide",
+      "moveId": "confide",
+      "moveName": "密语",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:calmmind",
+      "moveId": "calmmind",
+      "moveName": "冥想",
+      "type": "psychic",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:laserfocus",
+      "moveId": "laserfocus",
+      "moveName": "磨砺",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:energyball",
+      "moveId": "energyball",
+      "moveName": "能量球",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:energyball",
+      "moveId": "energyball",
+      "moveName": "能量球",
+      "type": "grass",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:skittersmack",
+      "moveId": "skittersmack",
+      "moveName": "爬击",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:skittersmack",
+      "moveId": "skittersmack",
+      "moveName": "爬击",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:hyperbeam",
+      "moveId": "hyperbeam",
+      "moveName": "破坏光线",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:confuseray",
+      "moveId": "confuseray",
+      "moveName": "奇异之光",
+      "type": "ghost",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:gust",
+      "moveId": "gust",
+      "moveName": "起风",
+      "type": "flying",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:weatherball",
+      "moveId": "weatherball",
+      "moveName": "气象球",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:frustration",
+      "moveId": "frustration",
+      "moveName": "迁怒",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:defog",
+      "moveId": "defog",
+      "moveName": "清除浓雾",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:defog",
+      "moveId": "defog",
+      "moveName": "清除浓雾",
+      "type": "flying",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:raindance",
+      "moveId": "raindance",
+      "moveName": "求雨",
+      "type": "water",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:solarbeam",
+      "moveId": "solarbeam",
+      "moveName": "日光束",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:flash",
+      "moveId": "flash",
+      "moveName": "闪光",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "31:safeguard",
+      "moveId": "safeguard",
+      "moveName": "神秘守护",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 31,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:safeguard",
+      "moveId": "safeguard",
+      "moveName": "神秘守护",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:dreameater",
+      "moveId": "dreameater",
+      "moveName": "食梦",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:protect",
+      "moveId": "protect",
+      "moveName": "守住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:rest",
+      "moveId": "rest",
+      "moveName": "睡觉",
+      "type": "psychic",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:tailwind",
+      "moveId": "tailwind",
+      "moveName": "顺风",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:tailwind",
+      "moveId": "tailwind",
+      "moveName": "顺风",
+      "type": "flying",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:infestation",
+      "moveId": "infestation",
+      "moveName": "死缠烂打",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:terablast",
+      "moveId": "terablast",
+      "moveName": "太晶爆发",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:substitute",
+      "moveId": "substitute",
+      "moveName": "替身",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:irondefense",
+      "moveId": "irondefense",
+      "moveName": "铁壁",
+      "type": "steel",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:irondefense",
+      "moveId": "irondefense",
+      "moveName": "铁壁",
+      "type": "steel",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:endure",
+      "moveId": "endure",
+      "moveName": "挺住",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "25:drainingkiss",
+      "moveId": "drainingkiss",
+      "moveName": "吸取之吻",
+      "type": "fairy",
+      "sourceType": "level",
+      "sourceValue": 25,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:drainingkiss",
+      "moveId": "drainingkiss",
+      "moveName": "吸取之吻",
+      "type": "fairy",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:thief",
+      "moveId": "thief",
+      "moveName": "小偷",
+      "type": "dark",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:signalbeam",
+      "moveId": "signalbeam",
+      "moveName": "信号光束",
+      "type": "bug",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:swagger",
+      "moveId": "swagger",
+      "moveName": "虚张声势",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:aerialace",
+      "moveId": "aerialace",
+      "moveName": "燕返",
+      "type": "flying",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:doubleteam",
+      "moveId": "doubleteam",
+      "moveName": "影子分身",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:facade",
+      "moveId": "facade",
+      "moveName": "硬撑",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:roost",
+      "moveId": "roost",
+      "moveName": "羽栖",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:roost",
+      "moveId": "roost",
+      "moveName": "羽栖",
+      "type": "flying",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:acrobatics",
+      "moveId": "acrobatics",
+      "moveName": "杂技",
+      "type": "flying",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:gigaimpact",
+      "moveId": "gigaimpact",
+      "moveName": "终极冲击",
+      "type": "normal",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tm:gigadrain",
+      "moveId": "gigadrain",
+      "moveName": "终极吸取",
+      "type": "grass",
+      "sourceType": "tm",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "tutor:gigadrain",
+      "moveId": "gigadrain",
+      "moveName": "终极吸取",
+      "type": "grass",
+      "sourceType": "tutor",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "1:tackle",
+      "moveId": "tackle",
+      "moveName": "撞击",
+      "type": "normal",
+      "sourceType": "level",
+      "sourceValue": 1,
+      "fromForm": null,
+      "fromFormSlug": null
+    },
+    {
+      "raw": "legacy:psychup",
+      "moveId": "psychup",
+      "moveName": "自我暗示",
+      "type": "normal",
+      "sourceType": "legacy",
+      "sourceValue": null,
+      "fromForm": null,
+      "fromFormSlug": null
+    }
+  ],
+  "spawnEntries": [
+    {
+      "id": "vivillon-archipelago-13",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=archipelago",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=archipelago"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Mushroom",
+        "Dark Forest",
+        "Mushroom Fields"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_mushroom"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_magical",
+          "#cobblemon:is_spooky",
+          "#cobblemon:is_swamp"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-archipelago-13",
+        "pokemon": "vivillon vivillon_wings=archipelago",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_mushroom"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_magical",
+            "#cobblemon:is_spooky",
+            "#cobblemon:is_swamp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-continental-16",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=continental",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=continental"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Plains",
+        "Plains",
+        "Sunflower Plains"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_plains"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_floral",
+          "#cobblemon:is_mushroom",
+          "#cobblemon:is_savanna",
+          "minecraft:sunflower_plains"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-continental-16",
+        "pokemon": "vivillon vivillon_wings=continental",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_plains"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_floral",
+            "#cobblemon:is_mushroom",
+            "#cobblemon:is_savanna",
+            "minecraft:sunflower_plains"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-elegant-19",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=elegant",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=elegant"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Magical",
+        "Dark Forest",
+        "Is Spooky"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_magical",
+          "#cobblemon:is_spooky"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_mountain"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-elegant-19",
+        "pokemon": "vivillon vivillon_wings=elegant",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_magical",
+            "#cobblemon:is_spooky"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_mountain"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-fancy-2",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=fancy",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=fancy"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Cherry Blossom",
+        "Cherry Grove",
+        "Snowy Cherry Grove"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_cherry_blossom"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-fancy-2",
+        "pokemon": "vivillon vivillon_wings=fancy",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_cherry_blossom"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-fancy-21",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=fancy",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=fancy"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Aether"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#aether:is_aether"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-fancy-21",
+        "pokemon": "vivillon vivillon_wings=fancy",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#aether:is_aether"
+          ],
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-garden-7",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=garden",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=garden"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Forest",
+        "Cherry Grove"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_forest"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_cherry_blossom",
+          "#cobblemon:is_floral",
+          "#cobblemon:is_jungle",
+          "#cobblemon:is_magical",
+          "#cobblemon:is_mountain",
+          "#cobblemon:is_mushroom",
+          "#cobblemon:is_plains",
+          "#cobblemon:is_spooky",
+          "#cobblemon:is_swamp"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-garden-7",
+        "pokemon": "vivillon vivillon_wings=garden",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_forest"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_cherry_blossom",
+            "#cobblemon:is_floral",
+            "#cobblemon:is_jungle",
+            "#cobblemon:is_magical",
+            "#cobblemon:is_mountain",
+            "#cobblemon:is_mushroom",
+            "#cobblemon:is_plains",
+            "#cobblemon:is_spooky",
+            "#cobblemon:is_swamp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-high-plains-1",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=high-plains",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=high-plains"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Badlands"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_badlands"
+        ],
+        "timeRange": "day",
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-high-plains-1",
+        "pokemon": "vivillon vivillon_wings=high-plains",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_badlands"
+          ],
+          "timeRange": "day",
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-icy-snow-20",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=icy-snow",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=icy-snow"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Taiga",
+        "Is Snowy Taiga"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_taiga"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_mountain"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-icy-snow-20",
+        "pokemon": "vivillon vivillon_wings=icy-snow",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_taiga"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_mountain"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-jungle-11",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=jungle",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=jungle"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Jungle"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_jungle"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_mountain"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-jungle-11",
+        "pokemon": "vivillon vivillon_wings=jungle",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_jungle"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_mountain"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-marine-14",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=marine",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=marine"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Ocean",
+        "Is Cold Ocean"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_ocean"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_frozen_ocean",
+          "#cobblemon:is_warm_ocean"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-marine-14",
+        "pokemon": "vivillon vivillon_wings=marine",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_ocean"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_frozen_ocean",
+            "#cobblemon:is_warm_ocean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-meadow-5",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=meadow",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=meadow"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Floral",
+        "Cherry Grove",
+        "Flower Forest"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_floral"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_cherry_blossom",
+          "#cobblemon:is_magical",
+          "minecraft:sunflower_plains"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-meadow-5",
+        "pokemon": "vivillon vivillon_wings=meadow",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_floral"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_cherry_blossom",
+            "#cobblemon:is_magical",
+            "minecraft:sunflower_plains"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-meadow-6",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=meadow",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=meadow"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 5,
+      "presets": [],
+      "biomeHints": [
+        "Floral Meadow"
+      ],
+      "condition": {
+        "biomes": [
+          "the_bumblezone:floral_meadow"
+        ]
+      },
+      "anticondition": {
+        "structures": [
+          "#the_bumblezone:sempiternal_sanctums"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-meadow-6",
+        "pokemon": "vivillon vivillon_wings=meadow",
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 5,
+        "condition": {
+          "biomes": [
+            "the_bumblezone:floral_meadow"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#the_bumblezone:sempiternal_sanctums"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-modern-15",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=modern",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=modern"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-modern-15",
+        "pokemon": "vivillon vivillon_wings=modern",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-modern-15",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=modern",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=modern"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural",
+        "urban"
+      ],
+      "biomeHints": [
+        "Is Overworld"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "neededNearbyBlocks": [
+          "#cobblemon:concrete_blocks"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_overworld"
+        ],
+        "timeRange": "day",
+        "isRaining": false
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village",
+          "minecraft:trail_ruins"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-modern-15",
+        "pokemon": "vivillon vivillon_wings=modern",
+        "presets": [
+          "natural",
+          "urban"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_overworld"
+          ],
+          "timeRange": "day",
+          "isRaining": false
+        }
+      }
+    },
+    {
+      "id": "vivillon-monsoon-12",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=monsoon",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=monsoon"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Mountain",
+        "Is Hills"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_mountain"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_badlands",
+          "#cobblemon:is_desert",
+          "#cobblemon:is_floral",
+          "#cobblemon:is_mushroom",
+          "#cobblemon:is_tropical_island",
+          "#cobblemon:is_volcanic"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-monsoon-12",
+        "pokemon": "vivillon vivillon_wings=monsoon",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_mountain"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_badlands",
+            "#cobblemon:is_desert",
+            "#cobblemon:is_floral",
+            "#cobblemon:is_mushroom",
+            "#cobblemon:is_tropical_island",
+            "#cobblemon:is_volcanic"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-ocean-3",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=ocean",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=ocean"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Coast",
+        "Stony Shore",
+        "Is Beach",
+        "Is Warm Ocean",
+        "Warm Ocean",
+        "Tidepools"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_coast",
+          "#cobblemon:is_warm_ocean"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_cold_ocean",
+          "#cobblemon:is_frozen_ocean",
+          "#cobblemon:is_lukewarm_ocean",
+          "#cobblemon:is_temperate_ocean"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-ocean-3",
+        "pokemon": "vivillon vivillon_wings=ocean",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_coast",
+            "#cobblemon:is_warm_ocean"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_cold_ocean",
+            "#cobblemon:is_frozen_ocean",
+            "#cobblemon:is_lukewarm_ocean",
+            "#cobblemon:is_temperate_ocean"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-polar-9",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=polar",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=polar"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Frozen Ocean",
+        "Deep Frozen Ocean",
+        "Frozen Ocean"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_frozen_ocean"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-polar-9",
+        "pokemon": "vivillon vivillon_wings=polar",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_frozen_ocean"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-river-8",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=river",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=river"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Freshwater",
+        "Is River",
+        "Is Swamp"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_freshwater"
+        ],
+        "timeRange": "day",
+        "isRaining": false
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_forest",
+          "#cobblemon:is_jungle",
+          "#cobblemon:is_magical",
+          "#cobblemon:is_spooky"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-river-8",
+        "pokemon": "vivillon vivillon_wings=river",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_freshwater"
+          ],
+          "timeRange": "day",
+          "isRaining": false
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_forest",
+            "#cobblemon:is_jungle",
+            "#cobblemon:is_magical",
+            "#cobblemon:is_spooky"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-sandstorm-4",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=sandstorm",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=sandstorm"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Desert",
+        "Desert"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_desert"
+        ],
+        "timeRange": "day",
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_badlands"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-sandstorm-4",
+        "pokemon": "vivillon vivillon_wings=sandstorm",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_desert"
+          ],
+          "timeRange": "day",
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_badlands"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-savanna-17",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=savanna",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=savanna"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Savanna"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_savanna"
+        ],
+        "timeRange": "day",
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_badlands",
+          "#cobblemon:is_desert",
+          "#cobblemon:is_floral",
+          "#cobblemon:is_mountain"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-savanna-17",
+        "pokemon": "vivillon vivillon_wings=savanna",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_savanna"
+          ],
+          "timeRange": "day",
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_badlands",
+            "#cobblemon:is_desert",
+            "#cobblemon:is_floral",
+            "#cobblemon:is_mountain"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-sun-18",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=sun",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=sun"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Sunflower Plains",
+        "Is Sky",
+        "Skylands Autumn",
+        "Skylands Spring",
+        "Is Tropical Island",
+        "Tropics"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "minecraft:sunflower_plains",
+          "#cobblemon:is_sky",
+          "#cobblemon:is_tropical_island"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-sun-18",
+        "pokemon": "vivillon vivillon_wings=sun",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "minecraft:sunflower_plains",
+            "#cobblemon:is_sky",
+            "#cobblemon:is_tropical_island"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vivillon-tundra-10",
+      "sourceFile": "0666_vivillon.json",
+      "pokemon": {
+        "raw": "vivillon vivillon_wings=tundra",
+        "slug": "vivillon",
+        "aspectTokens": [
+          "vivillon_wings=tundra"
+        ]
+      },
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "bucketWeight": 94.3,
+      "levelText": "12-41",
+      "levelMin": 12,
+      "levelMax": 41,
+      "weight": 2,
+      "presets": [
+        "natural"
+      ],
+      "biomeHints": [
+        "Is Glacial",
+        "Frozen Peaks",
+        "Ice Spikes",
+        "Is Snowy Forest",
+        "Auroral Garden",
+        "Muskeg"
+      ],
+      "condition": {
+        "neededBaseBlocks": [
+          "#cobblemon:natural"
+        ],
+        "minSkyLight": 8,
+        "maxSkyLight": 15,
+        "biomes": [
+          "#cobblemon:is_glacial",
+          "#cobblemon:is_snowy_forest",
+          "#cobblemon:is_tundra"
+        ],
+        "timeRange": "day",
+        "isRaining": false,
+        "neededNearbyBlocks": [
+          "#cobblemon:flowers"
+        ]
+      },
+      "anticondition": {
+        "neededBaseBlocks": [
+          "minecraft:farmland"
+        ],
+        "structures": [
+          "#minecraft:village"
+        ],
+        "biomes": [
+          "#cobblemon:is_mountain"
+        ]
+      },
+      "weightMultipliers": [],
+      "raw": {
+        "id": "vivillon-tundra-10",
+        "pokemon": "vivillon vivillon_wings=tundra",
+        "presets": [
+          "natural"
+        ],
+        "type": "pokemon",
+        "spawnablePositionType": "grounded",
+        "bucket": "common",
+        "level": "12-41",
+        "weight": 2,
+        "condition": {
+          "minSkyLight": 8,
+          "maxSkyLight": 15,
+          "biomes": [
+            "#cobblemon:is_glacial",
+            "#cobblemon:is_snowy_forest",
+            "#cobblemon:is_tundra"
+          ],
+          "timeRange": "day",
+          "isRaining": false,
+          "neededNearbyBlocks": [
+            "#cobblemon:flowers"
+          ]
+        },
+        "anticondition": {
+          "structures": [
+            "#minecraft:village"
+          ],
+          "biomes": [
+            "#cobblemon:is_mountain"
+          ]
+        }
+      }
+    }
+  ],
+  "forms": [
+    {
+      "name": "球球花纹",
+      "slug": "vivillon-pokeball",
+      "aspects": [
+        "vivillon-wings-poke-ball"
+      ],
+      "labels": [
+        "gen6"
+      ],
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "maleRatio": 0.5,
+      "height": 12,
+      "weight": 170,
+      "catchRate": null,
+      "baseExperienceYield": null,
+      "baseFriendship": null,
+      "eggCycles": null,
+      "baseStats": {},
+      "evYield": {},
+      "battleOnly": false,
+      "abilities": [],
+      "moves": [],
+      "evolutions": [],
+      "raw": {
+        "name": "Pokeball",
+        "primaryType": "bug",
+        "secondaryType": "flying",
+        "maleRatio": 0.5,
+        "height": 12,
+        "weight": 170,
+        "pokedex": [
+          "cobblemon.species.vivillon-pokeball.desc"
+        ],
+        "labels": [
+          "gen6"
+        ],
+        "aspects": [
+          "vivillon-wings-poke-ball"
+        ],
+        "preEvolution": "spewpa",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    }
+  ],
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "cobblemon:bright_powder",
+        "percentage": 5
+      },
+      {
+        "item": "cobblemon:shed_shell",
+        "percentage": 5
+      },
+      {
+        "item": "cobblemon:cheri_berry",
+        "percentage": 5
+      }
+    ]
+  },
+  "rawSpecies": {
+    "implemented": true,
+    "nationalPokedexNumber": 666,
+    "name": "Vivillon",
+    "primaryType": "bug",
+    "secondaryType": "flying",
+    "maleRatio": 0.5,
+    "height": 12,
+    "weight": 170,
+    "pokedex": [
+      "cobblemon.species.vivillon.desc"
+    ],
+    "labels": [
+      "gen6"
+    ],
+    "aspects": [],
+    "abilities": [
+      "shielddust",
+      "compoundeyes",
+      "h:friendguard"
+    ],
+    "eggGroups": [
+      "bug"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "attack": 52,
+      "defence": 50,
+      "special_attack": 90,
+      "special_defence": 50,
+      "speed": 89
+    },
+    "evYield": {
+      "hp": 1,
+      "attack": 0,
+      "defence": 0,
+      "special_attack": 1,
+      "special_defence": 0,
+      "speed": 1
+    },
+    "baseExperienceYield": 206,
+    "experienceGroup": "medium_fast",
+    "catchRate": 45,
+    "eggCycles": 15,
+    "baseFriendship": 50,
+    "baseScale": 0.7,
+    "hitbox": {
+      "width": 0.4,
+      "height": 1.2,
+      "fixed": false
+    },
+    "behaviour": {
+      "resting": {
+        "canSleep": true,
+        "light": "0-4",
+        "willSleepOnBed": true,
+        "drowsyChance": 0.0333,
+        "rouseChance": 0.0042
+      },
+      "moving": {
+        "swim": {
+          "avoidsWater": true
+        },
+        "fly": {
+          "canFly": true
+        },
+        "walk": {
+          "walkSpeed": 0.4,
+          "canWalk": false
+        }
+      },
+      "combat": {
+        "willDefendOwner": true
+      }
+    },
+    "drops": {
+      "amount": 3,
+      "entries": [
+        {
+          "item": "cobblemon:bright_powder",
+          "percentage": 5
+        },
+        {
+          "item": "cobblemon:shed_shell",
+          "percentage": 5
+        },
+        {
+          "item": "cobblemon:cheri_berry",
+          "percentage": 5
+        }
+      ]
+    },
+    "moves": [
+      "1:powder",
+      "1:sleeppowder",
+      "1:poisonpowder",
+      "1:stunspore",
+      "1:gust",
+      "1:strugglebug",
+      "1:aromatherapy",
+      "1:tackle",
+      "1:harden",
+      "12:lightscreen",
+      "17:psybeam",
+      "21:supersonic",
+      "25:drainingkiss",
+      "31:safeguard",
+      "35:bugbuzz",
+      "45:quiverdance",
+      "50:hurricane",
+      "egg:poisonpowder",
+      "egg:ragepowder",
+      "egg:stunspore",
+      "tm:acrobatics",
+      "tm:aircutter",
+      "tm:airslash",
+      "tm:bugbite",
+      "tm:bugbuzz",
+      "tm:confuseray",
+      "tm:defog",
+      "tm:drainingkiss",
+      "tm:dreameater",
+      "tm:endure",
+      "tm:energyball",
+      "tm:facade",
+      "tm:flash",
+      "tm:gigadrain",
+      "tm:gigaimpact",
+      "tm:hurricane",
+      "tm:hyperbeam",
+      "tm:infestation",
+      "tm:irondefense",
+      "tm:laserfocus",
+      "tm:lightscreen",
+      "tm:pollenpuff",
+      "tm:pounce",
+      "tm:protect",
+      "tm:psybeam",
+      "tm:psychic",
+      "tm:raindance",
+      "tm:rest",
+      "tm:roost",
+      "tm:safeguard",
+      "tm:signalbeam",
+      "tm:skittersmack",
+      "tm:sleeptalk",
+      "tm:solarbeam",
+      "tm:strugglebug",
+      "tm:substitute",
+      "tm:sunnyday",
+      "tm:swift",
+      "tm:tailwind",
+      "tm:terablast",
+      "tm:thief",
+      "tm:uturn",
+      "tm:weatherball",
+      "tutor:aircutter",
+      "tutor:bugbite",
+      "tutor:defog",
+      "tutor:energyball",
+      "tutor:gigadrain",
+      "tutor:gigaimpact",
+      "tutor:hyperbeam",
+      "tutor:irondefense",
+      "tutor:laserfocus",
+      "tutor:psychic",
+      "tutor:rest",
+      "tutor:roost",
+      "tutor:signalbeam",
+      "tutor:skittersmack",
+      "tutor:sleeptalk",
+      "tutor:swift",
+      "tutor:tailwind",
+      "legacy:aerialace",
+      "legacy:attract",
+      "legacy:calmmind",
+      "legacy:confide",
+      "legacy:doubleteam",
+      "legacy:electroweb",
+      "legacy:endeavor",
+      "legacy:frustration",
+      "legacy:hiddenpower",
+      "legacy:psychup",
+      "legacy:return",
+      "legacy:round",
+      "legacy:secretpower",
+      "legacy:snore",
+      "legacy:swagger",
+      "legacy:toxic"
+    ],
+    "preEvolution": "spewpa",
+    "evolutions": [],
+    "forms": [
+      {
+        "name": "Pokeball",
+        "primaryType": "bug",
+        "secondaryType": "flying",
+        "maleRatio": 0.5,
+        "height": 12,
+        "weight": 170,
+        "pokedex": [
+          "cobblemon.species.vivillon-pokeball.desc"
+        ],
+        "labels": [
+          "gen6"
+        ],
+        "aspects": [
+          "vivillon-wings-poke-ball"
+        ],
+        "preEvolution": "spewpa",
+        "evolutions": [],
+        "battleOnly": false
+      }
+    ]
+  }
+}

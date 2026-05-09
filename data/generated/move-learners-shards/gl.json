@@ -1,0 +1,417 @@
+{
+  "glaciallance": {
+    "moveId": "glaciallance",
+    "moveName": "雪矛",
+    "type": "ice",
+    "category": "physical",
+    "basePower": 120,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "向对手投掷掀起暴风雪的冰矛进行攻击。",
+    "description": "No additional effect.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。",
+    "range": "全部可以攻击到的对手宝可梦",
+    "learners": [
+      {
+        "slug": "calyrex",
+        "name": "蕾冠王",
+        "dexNumber": 898,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": false,
+        "forms": [
+          {
+            "name": "Ice",
+            "slug": "calyrex-ice"
+          }
+        ]
+      }
+    ]
+  },
+  "glaciate": {
+    "moveId": "glaciate",
+    "moveName": "冰封世界",
+    "type": "ice",
+    "category": "special",
+    "basePower": 65,
+    "accuracy": 95,
+    "alwaysHits": false,
+    "shortDescription": "将冰冻的冷气吹向对手进行攻击。会降低对手的速度。",
+    "description": "Has a 100% chance to lower the target's Speed by 1 stage.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。\n100%几率令目标的速度降低1级。\n酋雷姆转换为焰白形态/暗黑形态后，招式会转换成极寒冷焰/冰冻伏特。",
+    "range": "全部可以攻击到的对手宝可梦",
+    "learners": [
+      {
+        "slug": "victini",
+        "name": "比克提尼",
+        "dexNumber": 494,
+        "methods": [
+          "special"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "kyurem",
+        "name": "酋雷姆",
+        "dexNumber": 646,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          80
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  },
+  "glaiverush": {
+    "moveId": "glaiverush",
+    "moveName": "巨剑突击",
+    "type": "dragon",
+    "category": "physical",
+    "basePower": 120,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "有勇无谋的舍身突击。使出招式后，对手的攻击必定会命中，且伤害会变成２倍。",
+    "description": "If this move is successful, moves targeted at the user deal double damage and do not check accuracy until the user's next turn.",
+    "effect": [
+      "是接触类招式",
+      "受守住影响",
+      "不受魔法反射影响",
+      "受鹦鹉学舌影响",
+      "受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "攻击目标造成伤害。如果成功使出该招式，则在使用者下次使出其他招式之前，任何以使用者为目标（或之一）的招式对使用者造成的伤害翻倍，并且一定会命中（包括一击必杀的招式）。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "baxcalibur",
+        "name": "戟脊龙",
+        "dexNumber": 998,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "mineral"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  },
+  "glare": {
+    "moveId": "glare",
+    "moveName": "大蛇瞪眼",
+    "type": "normal",
+    "category": "status",
+    "basePower": 0,
+    "accuracy": 100,
+    "alwaysHits": false,
+    "shortDescription": "用腹部的花纹使对手害怕，从而让其陷入麻痹状态。",
+    "description": "Paralyzes the target.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "不受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "大蛇瞪眼会使目标陷入麻痹状态。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "ekans",
+        "name": "阿柏蛇",
+        "dexNumber": 23,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "field"
+        ],
+        "levelUpLevels": [
+          12
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "arbok",
+        "name": "阿柏怪",
+        "dexNumber": 24,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "field"
+        ],
+        "levelUpLevels": [
+          12
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "dunsparce",
+        "name": "土龙弟弟",
+        "dexNumber": 206,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          12
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "seviper",
+        "name": "饭匙蛇",
+        "dexNumber": 336,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "field"
+        ],
+        "levelUpLevels": [
+          19
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "snivy",
+        "name": "藤藤蛇",
+        "dexNumber": 495,
+        "methods": [
+          "egg"
+        ],
+        "eggGroups": [
+          "field",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "servine",
+        "name": "青藤蛇",
+        "dexNumber": 496,
+        "methods": [
+          "egg"
+        ],
+        "eggGroups": [
+          "field",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "serperior",
+        "name": "君主蛇",
+        "dexNumber": 497,
+        "methods": [
+          "egg"
+        ],
+        "eggGroups": [
+          "field",
+          "grass"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "druddigon",
+        "name": "赤面龙",
+        "dexNumber": 621,
+        "methods": [
+          "egg"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "helioptile",
+        "name": "伞电蜥",
+        "dexNumber": 694,
+        "methods": [
+          "egg"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "heliolisk",
+        "name": "光电伞蜥",
+        "dexNumber": 695,
+        "methods": [
+          "egg"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "zygarde",
+        "name": "基格尔德",
+        "dexNumber": 718,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "undiscovered"
+        ],
+        "levelUpLevels": [
+          56
+        ],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "10%",
+            "slug": "zygarde-10"
+          },
+          {
+            "name": "10%-C",
+            "slug": "zygarde-10c"
+          },
+          {
+            "name": "50%-C",
+            "slug": "zygarde-50c"
+          },
+          {
+            "name": "Complete",
+            "slug": "zygarde-complete"
+          }
+        ]
+      },
+      {
+        "slug": "drampa",
+        "name": "老翁龙",
+        "dexNumber": 780,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "monster"
+        ],
+        "levelUpLevels": [
+          15
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "silicobra",
+        "name": "沙包蛇",
+        "dexNumber": 843,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "field"
+        ],
+        "levelUpLevels": [
+          25
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "sandaconda",
+        "name": "沙螺蟒",
+        "dexNumber": 844,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "dragon",
+          "field"
+        ],
+        "levelUpLevels": [
+          25
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "dudunsparce",
+        "name": "土龙节节",
+        "dexNumber": 982,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "field"
+        ],
+        "levelUpLevels": [
+          12
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  }
+}

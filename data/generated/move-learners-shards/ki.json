@@ -1,0 +1,94 @@
+{
+  "kinesis": {
+    "moveId": "kinesis",
+    "moveName": "折弯汤匙",
+    "type": "psychic",
+    "category": "status",
+    "basePower": 0,
+    "accuracy": 80,
+    "alwaysHits": false,
+    "shortDescription": "折弯汤匙引开注意，从而降低对手的命中率。",
+    "description": "Lowers the target's accuracy by 1 stage.",
+    "effect": [
+      "不是接触类招式",
+      "受守住影响",
+      "受魔法反射影响",
+      "不可以被化为己用",
+      "受鹦鹉学舌影响",
+      "不受王者之证等类似道具影响"
+    ],
+    "additionalEffect": "令目标的命中率降低1级。",
+    "range": "除自身以外场上一只可以攻击到的宝可梦",
+    "learners": [
+      {
+        "slug": "kadabra",
+        "name": "勇基拉",
+        "dexNumber": 64,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      },
+      {
+        "slug": "alakazam",
+        "name": "胡地",
+        "dexNumber": 65,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "human_like"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": []
+      }
+    ]
+  },
+  "kingsshield": {
+    "moveId": "kingsshield",
+    "moveName": "王者盾牌",
+    "type": "steel",
+    "category": "status",
+    "basePower": 0,
+    "accuracy": null,
+    "alwaysHits": true,
+    "shortDescription": "Protects from damaging attacks. Contact: -1 Atk.",
+    "description": "The user is protected from most attacks made by other Pokemon during this turn, and Pokemon trying to make contact with the user have their Attack lowered by 1 stage. Non-damaging moves go through this protection. This move has a 1/X chance of being successful, where X starts at 1 and triples each time this move is successfully used. X resets to 1 if this move fails, if the user's last move used is not Baneful Bunker, Burning Bulwark, Detect, Endure, King's Shield, Max Guard, Obstruct, Protect, Quick Guard, Silk Trap, Spiky Shield, or Wide Guard, or if it was one of those moves and the user's protection was broken. Fails if the user moves last this turn.",
+    "effect": null,
+    "additionalEffect": null,
+    "range": null,
+    "learners": [
+      {
+        "slug": "aegislash",
+        "name": "坚盾剑怪",
+        "dexNumber": 681,
+        "methods": [
+          "level"
+        ],
+        "eggGroups": [
+          "mineral"
+        ],
+        "levelUpLevels": [
+          1
+        ],
+        "baseAvailable": true,
+        "forms": [
+          {
+            "name": "Blade",
+            "slug": "aegislash-blade"
+          }
+        ]
+      }
+    ]
+  }
+}
